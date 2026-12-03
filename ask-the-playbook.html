@@ -296,6 +296,28 @@
           </ul>
         </div>
         <p><strong>Where it runs:</strong> ingest and the daily check run in n8n on my computer. The chat runs on n8n Cloud, so the live demo works any time.</p>
+        <div class="stack gap-12" id="n8n-workflows">
+          <h3 class="h-sub">The real workflows in n8n</h3>
+          <p>Screenshots of the three workflows in the working prototype. Click any image to see it full size.</p>
+          <figure class="fig">
+            <button class="frame" type="button" data-zoom="assets/img/atp/n8n-ingest.png" data-alt="Ingest workflow in n8n" aria-label="Open the ingest workflow in n8n screenshot full size">
+              <img src="assets/img/atp/n8n-ingest.png" width="1635" height="742" alt="n8n ingest workflow: Run ingest, Read knowledge-base files, Extract text, Read owner and review dates, then Store in Pinecone, using Gemini embeddings and a text splitter that adds article metadata to each chunk." loading="lazy">
+            </button>
+            <figcaption><strong>1. Ingest.</strong> Reads the 12 articles, pulls out each owner and review date, splits the text into chunks and stores them in Pinecone with Gemini embeddings.</figcaption>
+          </figure>
+          <figure class="fig">
+            <button class="frame" type="button" data-zoom="assets/img/atp/n8n-chat.png" data-alt="Chat workflow in n8n" aria-label="Open the chat workflow in n8n screenshot full size">
+              <img src="assets/img/atp/n8n-chat.png" width="1250" height="882" alt="n8n chat workflow: a question from the agent goes to the Ask the Playbook agent, which uses a Gemini chat model, conversation memory and a Search the playbook tool backed by Gemini embeddings." loading="lazy">
+            </button>
+            <figcaption><strong>2. Chat.</strong> The Ask the Playbook agent searches the articles and answers only from what it finds, with the source, owner and review date. If the articles don't cover it, it says "I don't know."</figcaption>
+          </figure>
+          <figure class="fig">
+            <button class="frame" type="button" data-zoom="assets/img/atp/n8n-daily-check.png" data-alt="Daily check workflow in n8n" aria-label="Open the daily check workflow in n8n screenshot full size">
+              <img src="assets/img/atp/n8n-daily-check.png" width="1861" height="927" alt="n8n daily check workflow: runs every morning at 8:05 or on demand, reads the articles, owner register and change feed, runs rule checks and a Gemini AI review for conflicts and change impact, builds owner digests and saves a report." loading="lazy">
+            </button>
+            <figcaption><strong>3. Daily check.</strong> Runs every morning at 8:05. It checks the articles, owner register and change feed for missing owners, overdue reviews and conflicts, then sends each owner a to-do list. Nothing changes until an owner approves.</figcaption>
+          </figure>
+        </div>
       </div>
     </details>
 
