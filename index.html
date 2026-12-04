@@ -154,20 +154,23 @@
     </div>
     <div class="tiles">
 
-      <!-- Quick read: Prompt like a Pro (real result) -->
+      <!-- Prompt like a Pro: 3-minute video training (real result) -->
       <article class="tile tile-white tile-wide" id="t-prompt" data-reveal>
-        <a class="cover" href="assets/docs/Prompt-like-a-Pro.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/cover-prompt.jpg" width="1280" height="956" alt="" loading="lazy">
-        </a>
+        <div class="cover cover-video" id="prompt-video">
+          <button type="button" class="video-start" aria-label="Play the 3-minute Prompt like a Pro training" hidden></button>
+          <video controls preload="none" playsinline poster="assets/img/prompt-pro-poster.jpg" width="1280" height="720" aria-label="Prompt like a Pro: a 3-minute video training on the CRAFTED prompt method, presented by an AI-generated avatar">
+            <source src="assets/video/prompt-like-a-pro.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/prompt-like-a-pro.vtt" srclang="en" label="English" default>
+          </video>
+        </div>
         <div class="tile-text">
-          <p class="eyebrow coral">Quick read · AI enablement · Real-world result</p>
+          <p class="eyebrow coral">Video training · 3 min · AI enablement · Real-world result</p>
           <h3 class="h-card-lg">Prompt like a Pro</h3>
-          <p class="desc">One prompt template marked up every terminology change for a rebrand. The team wanted to learn how, so I turned the method into a training for other departments.</p>
+          <p class="desc">One prompt template marked up every terminology change for a rebrand. The team wanted to learn how, so I turned the method into a training for other departments. This version teaches the CRAFTED method in three minutes, presented by Vai, my AI-generated avatar, in my own cloned voice.</p>
           <div class="stats">
             <div><p class="stat-num">~17%</p><p class="stat-label">less drafting time</p></div>
             <div><p class="stat-num">250+</p><p class="stat-label">pages marked up</p></div>
           </div>
-          <div class="go-row"><a class="go" href="assets/docs/Prompt-like-a-Pro.pdf" target="_blank" rel="noopener">View the training (PDF) <span class="arrow" aria-hidden="true">→</span></a></div>
         </div>
       </article>
 
@@ -288,14 +291,14 @@
 
 <script src="js/main.js" defer></script>
 <script>
-  // Brightline video: show the custom thumbnail cleanly, then hand over to the native controls on play
-  (function () {
-    var box = document.getElementById('story-video');
+  // Homepage videos: show the custom thumbnail cleanly, then hand over to the native controls on play
+  ['story-video', 'prompt-video'].forEach(function (id) {
+    var box = document.getElementById(id);
     if (!box) return;
     var v = box.querySelector('video'), b = box.querySelector('.video-start');
     v.controls = false; b.hidden = false;
     b.addEventListener('click', function () { b.hidden = true; v.controls = true; v.play(); v.focus(); });
-  })();
+  });
 </script>
 </body>
 </html>
