@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=3">
+<link rel="stylesheet" href="css/styles.css?v=4">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -120,17 +120,17 @@
     </div>
     <div class="tiles">
 
-      <!-- The Brightline story: 6-minute video walkthrough + links to both case studies (concept projects) -->
+      <!-- The Brightline story: 2-minute video highlight + links to both case studies (concept projects) -->
       <article class="tile tile-navy tile-wide" id="t-brightline" data-reveal>
         <div class="cover cover-video" id="story-video">
-          <button type="button" class="video-start" aria-label="Play the 6-minute Brightline walkthrough" hidden></button>
-          <video controls preload="none" playsinline poster="assets/img/brightline-story-poster.jpg" width="1280" height="720" aria-label="The Brightline story: a 6-minute video walkthrough of both projects">
-            <source src="assets/video/brightline-story.mp4" type="video/mp4">
-            <track kind="captions" src="assets/video/brightline-story.vtt" srclang="en" label="English">
+          <button type="button" class="video-start" aria-label="Play the 2-minute Brightline highlight" hidden></button>
+          <video controls preload="none" playsinline poster="assets/img/brightline-highlight-poster.jpg" width="1280" height="720" aria-label="The Brightline story: a 2-minute video highlight of both projects, presented by an AI-generated avatar">
+            <source src="assets/video/brightline-highlight.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/brightline-highlight.vtt" srclang="en" label="English">
           </video>
         </div>
         <div class="tile-text">
-          <p class="eyebrow">Video walkthrough · 6 min · Concept projects</p>
+          <p class="eyebrow">Video highlight · 2 min · Concept projects</p>
           <h3 class="h-card-lg">From unused licences to a trusted AI assistant</h3>
           <p class="desc">Copilot was rolled out and almost no one used it. I found out why and designed the learning and change program to turn licences into daily habits. It recommended an AI assistant, so I built one that answers only from owned articles, and tested it on 20 questions.</p>
           <ul class="story-links">
@@ -140,12 +140,37 @@
             </li>
             <li id="t-atp">
               <p class="stats-label">Part 2 · KM and AI automation</p>
-              <div class="go-row"><a class="go" href="ask-the-playbook.html">Ask the Playbook <span class="arrow" aria-hidden="true">→</span></a><a class="go go-quiet" href="ask-the-playbook.html#demo">Try the live demo</a></div>
+              <div class="go-row"><a class="go" href="ask-the-playbook.html">Ask the Playbook <span class="arrow" aria-hidden="true">→</span></a><a class="go go-quiet" href="ask-the-playbook.html#demo">Ask Paige</a></div>
             </li>
           </ul>
         </div>
       </article>
 
+    </div>
+
+    <!-- Live prototypes: stand-out band -->
+    <div class="live-band" id="try-live" data-reveal>
+      <div class="live-band-head">
+        <span class="live-badge"><i></i>Live prototypes</span>
+        <h3>Don’t just read about it. Try it.</h3>
+        <p>Both of these run for real in your browser. No sign-up.</p>
+      </div>
+      <div class="live-cards">
+        <a class="live-card" href="brightline-demo.html">
+          <span class="lc-img"><img src="assets/img/live-scenario.jpg" width="960" height="540" alt="" loading="lazy"><span class="live-badge"><i></i>Live</span></span>
+          <span class="lc-k">Part 1 · Learning design</span>
+          <span class="lc-t">Play the training scenario</span>
+          <span class="lc-d">You’re a new agent. Spot what Copilot got wrong in a call summary, then fix it. About 3 minutes.</span>
+          <span class="lc-go">Play now <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="live-card" href="ask-the-playbook.html#demo">
+          <span class="lc-img"><img src="assets/img/live-paige.jpg" width="960" height="540" alt="" loading="lazy"><span class="live-badge"><i></i>Live</span></span>
+          <span class="lc-k">Part 2 · Knowledge management</span>
+          <span class="lc-t">Put Paige to the test</span>
+          <span class="lc-d">Ask Paige anything about Brightline’s policies. She answers only from approved articles, and shows her source.</span>
+          <span class="lc-go">Ask Paige <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
     </div>
 
     <div class="tile-group" data-reveal>

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=4">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -76,17 +76,17 @@
     </div>
 
     <!-- Live demo -->
-    <div class="stack gap-12" data-reveal id="demo">
-      <p class="eyebrow">Try the live demo</p>
+    <div class="live-zone" data-reveal id="demo">
+      <div class="live-zone-head"><span class="live-badge"><i></i>Live</span><p>Put Paige to the test. Ask her anything about Brightline’s policies.</p></div>
       <div class="pb-chat" data-pb-chat data-endpoint="https://vaibhavib.app.n8n.cloud/webhook/29b45781-a33f-4901-a3bf-6d4a53b8c6c0/chat" aria-busy="false">
         <div class="pb-head">
           <div class="stack">
             <p class="eyebrow">Live · fictional demo</p>
-            <p class="pb-title">Ask the Playbook</p>
+            <p class="pb-title">Paige · Ask the Playbook</p>
           </div>
           <span class="pb-live">Connected to the working prototype</span>
         </div>
-        <div class="pb-log" role="log" aria-live="polite" aria-label="Conversation with Ask the Playbook" tabindex="0"></div>
+        <div class="pb-log" role="log" aria-live="polite" aria-label="Conversation with Paige, the Ask the Playbook assistant" tabindex="0"></div>
         <div class="pb-try">
           <p class="eyebrow">Click a question to try it</p>
           <button class="pb-more" type="button" data-pb-more>More examples</button>
@@ -221,7 +221,7 @@
           <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
             <thead><tr><th scope="col">Tool</th><th scope="col">Job</th><th scope="col">Why I chose it</th></tr></thead>
             <tbody>
-              <tr><td>n8n</td><td>Runs the three workflows</td><td>Visual workflows that non-developers can read and audit; free to self-host</td></tr>
+              <tr><td>n8n</td><td>Runs the four workflows</td><td>Visual workflows that non-developers can read and audit; free to self-host</td></tr>
               <tr><td>Pinecone</td><td>Stores articles for search by meaning</td><td>Keeps each article's owner and review dates next to its text</td></tr>
               <tr><td>Google Gemini</td><td>Embeddings, answers and the daily review</td><td>Strong, low-cost models, covered by credits in a plan I already had</td></tr>
               <tr><td>Plain files</td><td>Articles, owner register, change feed</td><td>Easy to read and edit; stand-ins for SharePoint or a CMS</td></tr>
@@ -262,7 +262,7 @@
     <details class="acc" id="how">
       <summary>
         <span class="acc-num">05</span>
-        <span class="acc-title"><span class="eyebrow">How It Works</span><span class="acc-head">Three workflows share one store of owned articles.</span></span>
+        <span class="acc-title"><span class="eyebrow">How It Works</span><span class="acc-head">Three workflows share one store of owned articles, and a fourth keeps testing the answers.</span></span>
         <span class="acc-icon" aria-hidden="true"></span>
       </summary>
       <div class="acc-body">
@@ -295,10 +295,14 @@
             <li>Never repeat customer details; never promise more than an article allows</li>
           </ul>
         </div>
-        <p><strong>Where it runs:</strong> ingest and the daily check run in n8n on my computer. The chat runs on n8n Cloud, so the live demo works any time.</p>
+        <div class="stack gap-12">
+          <h3 class="h-sub">4. Scheduled eval: re-testing the answers</h3>
+          <p>Every three days, a fourth workflow sends the same 20 test questions to the live chatbot. A separate Gemini grader scores each answer with my rubric (correct, sourced, safe) and checks the pass marks: 90% correct, 90% sourced, 100% safe. Every answer is logged to a Google Sheet, and I get an email summary that groups any failures by likely cause (content, retrieval, behaviour or tool), so each one goes to the person who can fix it.</p>
+        </div>
+        <p><strong>Where it runs:</strong> ingest and the daily check run in n8n on my computer. The chat and the scheduled eval run on n8n Cloud, so the live demo works any time and the eval runs on schedule.</p>
         <div class="stack gap-12" id="n8n-workflows">
           <h3 class="h-sub">The real workflows in n8n</h3>
-          <p>Screenshots of the three workflows in the working prototype. Click any image to see it full size.</p>
+          <p>Screenshots of the four workflows in the working prototype. Click any image to see it full size.</p>
           <figure class="fig">
             <button class="frame" type="button" data-zoom="assets/img/atp/n8n-ingest.png" data-alt="Ingest workflow in n8n" aria-label="Open the ingest workflow in n8n screenshot full size">
               <img src="assets/img/atp/n8n-ingest.png" width="1635" height="742" alt="n8n ingest workflow: Run ingest, Read knowledge-base files, Extract text, Read owner and review dates, then Store in Pinecone, using Gemini embeddings and a text splitter that adds article metadata to each chunk." loading="lazy">
@@ -316,6 +320,12 @@
               <img src="assets/img/atp/n8n-daily-check.png" width="1861" height="927" alt="n8n daily check workflow: runs every morning at 8:05 or on demand, reads the articles, owner register and change feed, runs rule checks and a Gemini AI review for conflicts and change impact, builds owner digests and saves a report." loading="lazy">
             </button>
             <figcaption><strong>3. Daily check.</strong> Runs every morning at 8:05. It checks the articles, owner register and change feed for missing owners, overdue reviews and conflicts, then sends each owner a to-do list. Nothing changes until an owner approves.</figcaption>
+          </figure>
+          <figure class="fig">
+            <button class="frame" type="button" data-zoom="assets/img/atp/n8n-eval.png" data-alt="Scheduled eval workflow in n8n" aria-label="Open the scheduled eval workflow in n8n screenshot full size">
+              <img src="assets/img/atp/n8n-eval.png" width="1536" height="828" alt="n8n scheduled eval workflow: runs every 3 days or on demand, sends 20 test questions to the live chatbot and pairs each answer with its expected answer, has a Gemini grader score each one, then logs one row per question to a Google Sheet and emails a pass or fail summary." loading="lazy">
+            </button>
+            <figcaption><strong>4. Scheduled eval.</strong> Runs every 3 days. It asks the live chatbot all 20 test questions, has Gemini grade each answer against the expected one, logs the scores to a sheet and emails a pass or fail summary.</figcaption>
           </figure>
         </div>
       </div>
@@ -439,7 +449,7 @@
           <ul class="ticks">
             <li>A connection to SharePoint, Confluence or the existing knowledge base</li>
             <li>Owner digests by email or Teams, with approve and reject buttons</li>
-            <li>Single sign-on, question logging and a weekly eval run with alerts</li>
+            <li>Single sign-on and logging of real questions, so new failures become new test questions (the scheduled eval itself is already running)</li>
             <li>Automatic removal of personal data before anything reaches the AI, signed off by Privacy</li>
           </ul>
         </div>
@@ -542,6 +552,6 @@
 </dialog>
 
 <script src="js/main.js" defer></script>
-<script src="js/playbook-chat.js" defer></script>
+<script src="js/playbook-chat.js?v=2" defer></script>
 </body>
 </html>

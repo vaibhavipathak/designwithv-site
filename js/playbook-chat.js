@@ -64,7 +64,7 @@
     msg.className = 'pb-msg pb-' + role;
     var who = document.createElement('p');
     who.className = 'pb-who';
-    who.textContent = role === 'user' ? 'You' : 'Ask the Playbook';
+    who.textContent = role === 'user' ? 'You' : 'Paige';
     var body = document.createElement('div');
     body.className = 'pb-body';
     body.innerHTML = html;
@@ -145,6 +145,6 @@
   form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
   if (moreBtn) moreBtn.addEventListener('click', showChips);
 
-  add('bot', render("Hi! I'm a demo assistant for Brightline Support, a fictional company. I answer only from its 12 support articles, and show the source and owner for every answer.\nPick a question below, or type your own."));
+  add('bot', render("Hi! I'm Paige, the demo assistant for Brightline Support, a fictional company. I answer only from its 12 approved support articles, and show the source and owner for every answer.\nPick a question below, or type your own."));
   showChips();
 })();
