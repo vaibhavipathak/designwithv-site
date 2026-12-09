@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=5">
+<link rel="stylesheet" href="css/styles.css?v=6">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -138,7 +138,7 @@
         <div class="callout">
           <p><strong>The real problem:</strong> a change gap, not just a training gap. People needed a reason, permission and support to change habits, not only a course. I planned the fixes with the ADKAR change model (see <a href="#rollout">Rollout</a>).</p>
         </div>
-        <p><strong>What leadership asked me:</strong> "Why isn't anyone using it, and where should we focus?"</p>
+        <p><strong>What leadership asked me:</strong> "Can you train the agents to use Copilot?" Before building a course, I set out to find out why no one was using it, and where AI could really help.</p>
       </div>
     </details>
 
@@ -177,13 +177,19 @@
         </div>
 
         <div class="stack gap-12">
-          <h3 class="h-sub">Top 3 AI use cases</h3>
-          <p class="muted small">Scored on value, frequency, risk and readiness.</p>
-          <ol class="rank">
-            <li><span>Call summaries</span></li>
-            <li><span>Policy and knowledge lookups <span class="muted">(I recommended an AI assistant; training shows agents how to use it)</span></span></li>
-            <li><span>Customer email drafts</span></li>
-          </ol>
+          <h3 class="h-sub">Top 3 AI use cases, scored</h3>
+          <p>Instead of forcing AI into every task, I scored each candidate use case from 1 to 5 on four criteria. For risk, 5 means safest. The top three became the program's focus. Policy lookups scored lowest on readiness, which is why I recommended an AI assistant for them instead of a course.</p>
+          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Use-case scoring table, scrolls sideways on small screens"><table class="tbl">
+            <thead><tr><th scope="col">Criterion</th><th scope="col">What it measures</th><th scope="col">Call summaries</th><th scope="col">Policy lookups</th><th scope="col">Email drafts</th></tr></thead>
+            <tbody>
+              <tr><td>Value</td><td>How much time or quality is at stake each time</td><td>5: notes take about 3 min after every call</td><td>4: about 90 sec per lookup, mid-call</td><td>4: about 6 min per email</td></tr>
+              <tr><td>Frequency</td><td>How often agents do the task</td><td>5: after every call</td><td>4: several times a shift</td><td>3: a few times a day</td></tr>
+              <tr><td>Risk (5 = safest)</td><td>What happens if the AI gets it wrong</td><td>4: the agent checks it before saving</td><td>3: a wrong policy could reach a customer, so every answer needs a source</td><td>4: the agent edits it before sending</td></tr>
+              <tr><td>Readiness</td><td>Whether the tool, content and people are ready today</td><td>5: Copilot already does this well</td><td>2: needs one trusted source first</td><td>4: Copilot drafts well; tone needs coaching</td></tr>
+              <tr><td><strong>Total (out of 20)</strong></td><td></td><td><strong>19</strong></td><td><strong>13</strong></td><td><strong>15</strong></td></tr>
+            </tbody>
+          </table></div>
+          <p class="muted small">Scenario scores for a fictional company.</p>
         </div>
 
         <div class="stack gap-12">
@@ -689,5 +695,6 @@
 </footer>
 
 <script src="js/main.js" defer></script>
+<script src="js/video-player.js?v=1" defer></script>
 </body>
 </html>

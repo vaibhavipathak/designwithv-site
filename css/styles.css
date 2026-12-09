@@ -706,3 +706,7 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .pb-head > .stack { flex: 1; }
 .lc-t-mark { display: flex; align-items: center; gap: 10px; }
 .lc-t-mark img { width: 40px; height: 40px; border-radius: 50%; flex: none; }
+.cs-video { max-width: 960px; }
+.cs-video .cover-video { background: #000; border-radius: 14px; overflow: hidden; }
+.cs-video .cover-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+.cs-video > p { margin-top: 10px; }
