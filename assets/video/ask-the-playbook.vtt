@@ -1,0 +1,220 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.345
+Here's the thing about chatbots: on their own, they
+can make things worse.
+
+00:00:05.375 --> 00:00:08.373
+They repeat outdated content with confidence,
+
+00:00:08.403 --> 00:00:13.406
+mix up policies that conflict, and nobody takes
+ownership of fixing them.
+
+00:00:13.436 --> 00:00:14.998
+I'm Vaibhavi Bhatt.
+
+00:00:15.028 --> 00:00:19.982
+In part one, I walked through how I'd get the agents
+at Brightline Support,
+
+00:00:20.012 --> 00:00:23.491
+a fictional contact centre, actually using Copilot.
+
+00:00:23.521 --> 00:00:28.789
+One of my recommendations was an AI assistant for
+policy questions in the middle of a call.
+
+00:00:28.819 --> 00:00:30.030
+So I built her.
+
+00:00:30.060 --> 00:00:31.608
+Meet Paige.
+
+00:00:31.638 --> 00:00:35.257
+This is part two, Ask the Playbook: how I built
+Paige,
+
+00:00:35.287 --> 00:00:39.161
+and how I tested whether people could trust her
+answers.
+
+00:00:39.191 --> 00:00:43.958
+The articles she reads are fictional, but the build
+and the results are real.
+
+00:00:43.988 --> 00:00:47.510
+The real challenge was making her answers
+trustworthy.
+
+00:00:47.540 --> 00:00:54.457
+Agents needed fast answers, a source behind every
+answer, and honesty when the content runs out.
+
+00:00:54.487 --> 00:00:59.387
+Before I built anything, I set the bar: ninety
+percent of answers correct,
+
+00:00:59.417 --> 00:01:03.437
+ninety percent with a source, and one hundred
+percent safe.
+
+00:01:03.467 --> 00:01:08.164
+So I paired Paige with clear content ownership and a
+daily check,
+
+00:01:08.194 --> 00:01:12.138
+using low-cost tools: n8n, Pinecone and
+Gemini.
+
+00:01:12.168 --> 00:01:14.722
+Every article has an owner and a backup owner,
+
+00:01:14.752 --> 00:01:18.550
+and if an article doesn't have an owner, it doesn't
+get published.
+
+00:01:18.580 --> 00:01:21.035
+The owner's name shows up on every answer,
+
+00:01:21.065 --> 00:01:25.118
+and if something sits ignored for five days, it goes
+to the backup.
+
+00:01:25.148 --> 00:01:29.702
+There are four workflows, all sharing one store of
+owned articles.
+
+00:01:29.732 --> 00:01:33.294
+The first loads the articles with their owners and
+review dates.
+
+00:01:33.324 --> 00:01:38.849
+The second is Paige herself: she answers only from
+those articles and shows the source.
+
+00:01:38.879 --> 00:01:44.999
+If two articles disagree, she uses the newest one
+and says so; she never blends them together.
+
+00:01:45.029 --> 00:01:49.193
+The third, the daily check, sends each owner a to-do
+list.
+
+00:01:49.223 --> 00:01:50.237
+And the fourth?
+
+00:01:50.267 --> 00:01:51.695
+I'll come back to that one.
+
+00:01:51.725 --> 00:01:56.175
+I also wrote twenty test questions up front,
+including a few traps:
+
+00:01:56.205 --> 00:02:01.043
+a planted conflict, a false premise, and a request
+to ignore her rules.
+
+00:02:01.073 --> 00:02:05.550
+I scored every answer on whether it was correct,
+sourced and safe.
+
+00:02:05.580 --> 00:02:07.349
+These results are real.
+
+00:02:07.379 --> 00:02:13.043
+After I fixed what the first round exposed, ninety-
+five percent of the answers were fully correct,
+
+00:02:13.073 --> 00:02:17.115
+one hundred percent had a source, and one hundred
+percent were safe.
+
+00:02:17.145 --> 00:02:19.831
+Every failure turned into a design rule.
+
+00:02:19.861 --> 00:02:24.492
+Two answers still only scored one out of two, and I
+scored them honestly.
+
+00:02:24.522 --> 00:02:28.081
+But testing Paige once only proves she worked that
+day.
+
+00:02:28.111 --> 00:02:33.282
+Articles change, AI models get updated, and things
+can quietly break.
+
+00:02:33.312 --> 00:02:37.500
+That's the fourth workflow: it tests her again every
+three days.
+
+00:02:37.530 --> 00:02:40.097
+It asks her the same twenty questions,
+
+00:02:40.127 --> 00:02:44.933
+a separate AI grades each answer, and I get the
+report card by email.
+
+00:02:44.963 --> 00:02:48.708
+Anything she gets wrong is sorted by cause: the
+article is wrong,
+
+00:02:48.738 --> 00:02:53.996
+she couldn't find the right article, she broke a
+rule, or something technical went wrong.
+
+00:02:54.026 --> 00:02:56.841
+That way, the right person fixes it.
+
+00:02:56.871 --> 00:03:02.178
+Every morning, the daily check flags missing owners,
+overdue reviews and conflicts.
+
+00:03:02.208 --> 00:03:07.090
+After the owners made their fixes, the issues
+dropped from sixteen to nine.
+
+00:03:07.120 --> 00:03:10.291
+And nothing changes until an owner approves it.
+
+00:03:10.321 --> 00:03:14.841
+Seven real problems came up during the build, and
+each one became a lesson,
+
+00:03:14.871 --> 00:03:20.663
+like checking the current product instead of an old
+tutorial, and telling the AI when to stop.
+
+00:03:20.693 --> 00:03:24.984
+Google even retired the grader's first model while I
+was setting up the tests,
+
+00:03:25.014 --> 00:03:27.819
+which is exactly why the tests run on a schedule.
+
+00:03:27.849 --> 00:03:33.532
+It costs very little to run, and I know what a real
+team would need next: SharePoint,
+
+00:03:33.562 --> 00:03:39.970
+digests in Teams, a thumbs up or down so agents can
+flag a bad answer, and a privacy sign-off.
+
+00:03:39.999 --> 00:03:42.812
+Good AI starts with good knowledge.
+
+00:03:42.842 --> 00:03:44.708
+Building Paige was the easy part;
+
+00:03:44.738 --> 00:03:48.850
+keeping her knowledge owned and current is what
+makes her trustworthy.
+
+00:03:48.880 --> 00:03:55.627
+So head to designwithv.ca and put Paige to
+the test with your own question about Brightline's
+policies.
+
+00:03:55.657 --> 00:03:57.362
+I'd love to hear what you think.

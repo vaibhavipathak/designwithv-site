@@ -1,0 +1,329 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:01.689
+"Here's Copilot.
+
+00:00:01.719 --> 00:00:05.799
+Use it and work smarter." That was the whole rollout
+plan,
+
+00:00:05.829 --> 00:00:09.533
+and three months later, almost nobody was using it.
+
+00:00:09.563 --> 00:00:15.122
+Leadership's first instinct was to ask me for
+training to get agents using Copilot.
+
+00:00:15.152 --> 00:00:18.142
+But I wasn't sure training alone would fix it.
+
+00:00:18.172 --> 00:00:19.697
+I'm Vaibhavi Bhatt.
+
+00:00:19.727 --> 00:00:23.389
+I lead knowledge management and learning in contact
+centres,
+
+00:00:23.419 --> 00:00:28.740
+and this is Brightline Support, a fictional one
+based on my seven years in real ones.
+
+00:00:28.770 --> 00:00:30.811
+The story comes in two parts.
+
+00:00:30.841 --> 00:00:35.116
+This first one is about learning design, change and
+AI enablement:
+
+00:00:35.146 --> 00:00:39.019
+getting people to actually use the tool they already
+have.
+
+00:00:39.049 --> 00:00:44.257
+The second is about knowledge management, and the AI
+assistant I built and tested.
+
+00:00:44.287 --> 00:00:47.998
+Welcome to part one: From Licences to Habits.
+
+00:00:48.028 --> 00:00:52.278
+Before building a course, I wanted to know why
+nobody was using it.
+
+00:00:52.308 --> 00:00:56.457
+So I ran interviews, a survey and a walk-through of
+a real shift.
+
+00:00:56.487 --> 00:01:04.056
+Four things were holding agents back: they were
+afraid of being replaced, the rules for using AI
+with customer data weren't clear,
+
+00:01:04.086 --> 00:01:09.203
+they couldn't see why it was worth the time to
+learn, and no one was showing them how.
+
+00:01:09.233 --> 00:01:11.444
+Even their managers weren't using it.
+
+00:01:11.474 --> 00:01:15.554
+Training could help with the skill gaps, like
+knowing how to use the tool,
+
+00:01:15.584 --> 00:01:18.118
+but the rest needed a different kind of fix.
+
+00:01:18.148 --> 00:01:22.276
+I also wanted to turn 'work smarter' into something
+specific:
+
+00:01:22.306 --> 00:01:25.669
+the exact tasks where Copilot could really help.
+
+00:01:25.699 --> 00:01:32.150
+So I looked at where the agents' time actually went
+and scored each possible use case on value,
+
+00:01:32.180 --> 00:01:34.316
+frequency, risk and readiness.
+
+00:01:34.346 --> 00:01:43.602
+From those scores, I proposed clear targets to
+leadership for the three highest-scoring use cases:
+after-call notes down from three minutes to two,
+
+00:01:43.632 --> 00:01:53.640
+policy lookups from ninety seconds to thirty, and
+emails from six minutes to four, with seventy
+percent of agents using AI every week and no drop in
+quality.
+
+00:01:53.670 --> 00:02:00.542
+With the targets set, I built an action map to test
+leadership's training request before anyone started
+on a course.
+
+00:02:00.572 --> 00:02:02.902
+It works backwards from the business goal:
+
+00:02:02.932 --> 00:02:06.618
+what do people need to do, and why aren't they doing
+it already?
+
+00:02:06.648 --> 00:02:08.353
+The answer was clear.
+
+00:02:08.383 --> 00:02:11.803
+This was a change problem as much as a training
+problem.
+
+00:02:11.833 --> 00:02:18.638
+That changed the question from "what course do we
+build?" to "who fixes what?" Training took on the
+practice,
+
+00:02:18.668 --> 00:02:21.079
+with every activity tied to the goal.
+
+00:02:21.109 --> 00:02:25.199
+Leaders owned the data rules, since only they can
+say what's allowed.
+
+00:02:25.229 --> 00:02:31.348
+Managers owned the habit and used AI in their own
+huddles, since agents copy what their managers do.
+
+00:02:31.378 --> 00:02:35.782
+And for answers in the middle of a call, I
+recommended an AI assistant.
+
+00:02:35.812 --> 00:02:38.446
+I made three design choices for the build.
+
+00:02:38.476 --> 00:02:46.919
+First, the process: SAM, the Successive
+Approximation Model, because AI tools change too
+fast for a linear process like ADDIE,
+
+00:02:46.949 --> 00:02:51.679
+where the content can be out of date before the
+course even launches.
+
+00:02:51.709 --> 00:02:57.801
+SAM's short prototype-and-test rounds would keep the
+course current and let agents shape it early.
+
+00:02:57.831 --> 00:03:02.454
+Second, the lessons: Gagné's nine events gave
+each one its flow,
+
+00:03:02.484 --> 00:03:06.671
+and Merrill's principles kept them built around real
+tasks.
+
+00:03:06.701 --> 00:03:17.669
+Third, the teaching approach, matched to the level
+of thinking each skill needed: quick quizzes with
+instant feedback for the safe-use rules,
+
+00:03:17.699 --> 00:03:24.420
+real cases for judging AI drafts, and peers and
+champions modelling the daily habits.
+
+00:03:24.450 --> 00:03:28.714
+The result was a five-step blended pathway: safe-use
+rules, the AI assistant,
+
+00:03:28.744 --> 00:03:33.017
+checking AI summaries, drafting emails, and an
+optional path for champions.
+
+00:03:33.047 --> 00:03:36.923
+Each step builds on the last, from safest to
+hardest,
+
+00:03:36.953 --> 00:03:40.802
+and it ends with agents handling a full, real task.
+
+00:03:40.832 --> 00:03:44.351
+Every objective comes with practice and a way to
+prove it.
+
+00:03:44.381 --> 00:03:49.548
+For example, agents have to score eighty percent
+across four branching cases.
+
+00:03:49.578 --> 00:03:54.043
+I also designed it for every kind of agent: the AI-
+skeptical veteran,
+
+00:03:54.073 --> 00:03:57.486
+the new hire, and the person using a screen reader.
+
+00:03:57.516 --> 00:04:03.761
+So it meets WCAG AA, uses plain language, and
+covers AI bias.
+
+00:04:03.791 --> 00:04:08.341
+From there, I built four pieces to take it from plan
+to practice.
+
+00:04:08.371 --> 00:04:13.809
+Agents got a one-page job aid that keeps the safe-
+use rules within reach on every call.
+
+00:04:13.839 --> 00:04:18.986
+Stakeholders got a storyboard of the branching
+scenario, four calls from easy to hard,
+
+00:04:19.016 --> 00:04:23.079
+so they could review and sign off on it before
+anything was built.
+
+00:04:23.109 --> 00:04:28.926
+Agents also got a workshop deck and prompt cards for
+a live session to practise prompting together.
+
+00:04:28.956 --> 00:04:33.481
+And leaders and managers got a comms pack, with a
+coaching guide for champions,
+
+00:04:33.511 --> 00:04:37.233
+to explain the why and keep the habit going after
+the training.
+
+00:04:37.263 --> 00:04:42.100
+You can even play one of those calls yourself: spot
+what the AI got wrong,
+
+00:04:42.130 --> 00:04:45.837
+then decide whether to trust it, edit it, or reject
+it.
+
+00:04:45.867 --> 00:04:48.161
+I planned the rollout with ADKAR.
+
+00:04:48.191 --> 00:04:52.631
+Training only covers two of its five steps,
+knowledge and ability,
+
+00:04:52.661 --> 00:04:57.830
+and ADKAR makes sure awareness, desire and
+reinforcement get planned too.
+
+00:04:57.860 --> 00:05:04.347
+The rollout opens with a message from leadership and
+an FAQ about job fears,
+
+00:05:04.377 --> 00:05:11.988
+then the learning goes live in the LMS, and
+champions and managers help the habit stick.
+
+00:05:12.018 --> 00:05:16.103
+Finishing a course doesn't prove anything changed on
+the floor,
+
+00:05:16.133 --> 00:05:23.539
+so success is measured at all four of Kirkpatrick's
+levels, from reaction and learning to behaviour and
+results.
+
+00:05:23.569 --> 00:05:26.663
+If quiz scores are high but usage is still low,
+
+00:05:26.693 --> 00:05:30.570
+the action map shows that the problem isn't the
+training.
+
+00:05:30.600 --> 00:05:35.817
+And because AI tools and policies change constantly,
+the course teaches lasting skills,
+
+00:05:35.847 --> 00:05:42.632
+while the facts live in one governed source, with a
+weekly freshness check and an owner approving every
+change.
+
+00:05:42.661 --> 00:05:45.768
+Of course, I had to lead by example.
+
+00:05:45.798 --> 00:05:51.625
+I used AI to draft at every stage, but every
+decision was mine, not the AI's.
+
+00:05:51.655 --> 00:05:56.548
+It's the same rule I taught the agents: AI drafts,
+and people decide.
+
+00:05:56.578 --> 00:06:01.293
+About that AI assistant: agents were losing time
+hunting through an old policy manual during calls.
+
+00:06:01.323 --> 00:06:04.388
+It lived in an old system with unreliable search,
+
+00:06:04.418 --> 00:06:09.498
+so one answer could mean checking three or more
+places while a customer waited.
+
+00:06:09.527 --> 00:06:14.316
+An assistant could at least make the manual fast to
+search, and show its source.
+
+00:06:14.346 --> 00:06:16.914
+… And to prove it could work, I built it.
+
+00:06:16.944 --> 00:06:21.572
+Her name is Paige, and she's part two: Ask the
+Playbook.
+
+00:06:21.602 --> 00:06:26.693
+Until then, head to designwithv.ca to explore
+the full project.
+
+00:06:26.723 --> 00:06:31.551
+And don't just read about it, try it: play the
+training scenario yourself.
+
+00:06:31.581 --> 00:06:33.150
+I'd love to hear what you think.
