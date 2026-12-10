@@ -626,7 +626,7 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .journey a + a { margin-top: 2px; }
 .journey a:hover { color: var(--coral-text); }
 .tile-group { display: flex; flex-direction: column; gap: 4px; margin: 0 0 18px; }
-.tiles + .tile-group { margin-top: clamp(40px, 5vw, 64px); }
+.tiles + .tile-group, .live-band + .tile-group { margin-top: clamp(40px, 5vw, 64px); }
 .group-head { font-family: var(--font-head); font-size: clamp(1.5rem, 2.4vw, 1.875rem); font-weight: 600; color: var(--navy); line-height: 1.15; }
 .group-sub { color: var(--ink-2); max-width: 640px; }
 .story-line { font-size: 0.9375rem; font-style: italic; padding-left: 12px; border-left: 2px solid var(--coral); }
