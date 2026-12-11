@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=8">
+<link rel="stylesheet" href="css/styles.css?v=9">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -69,6 +69,25 @@
         </video>
       </div>
       <p class="small muted">Video walkthrough · about 4 min · presented by an AI-generated avatar of me, in my cloned voice</p>
+      <details class="transcript">
+        <summary>Read the transcript</summary>
+        <div class="transcript-body">
+          <p>Here's the thing about chatbots: on their own, they can make things worse. They repeat outdated content with confidence, mix up policies that conflict, and nobody takes ownership of fixing them.</p>
+          <p>I'm Vaibhavi Bhatt. In part one, I walked through how I'd get the agents at Brightline Support, a fictional contact centre, actually using Copilot. One of my recommendations was an AI assistant for policy questions in the middle of a call. So I built her. Meet Paige. This is part two, Ask the Playbook: how I built Paige, and how I tested whether people could trust her answers. The articles she reads are fictional, but the build and the results are real.</p>
+          <p>The real challenge was making her answers trustworthy. Agents needed fast answers, a source behind every answer, and honesty when the content runs out. Before I built anything, I set the bar: ninety percent of answers correct, ninety percent with a source, and one hundred percent safe.</p>
+          <p>So I paired Paige with clear content ownership and a daily check, using low-cost tools: n8n, Pinecone and Gemini.</p>
+          <p>Every article has an owner and a backup owner, and if an article doesn't have an owner, it doesn't get published. The owner's name shows up on every answer, and if something sits ignored for five days, it goes to the backup.</p>
+          <p>There are four workflows, all sharing one store of owned articles. The first loads the articles with their owners and review dates. The second is Paige herself: she answers only from those articles and shows the source. If two articles disagree, she uses the newest one and says so; she never blends them together. The third, the daily check, sends each owner a to-do list. And the fourth? I'll come back to that one.</p>
+          <p>I also wrote twenty test questions up front, including a few traps: a planted conflict, a false premise, and a request to ignore her rules. I scored every answer on whether it was correct, sourced and safe.</p>
+          <p>These results are real. After I fixed what the first round exposed, ninety-five percent of the answers were fully correct, one hundred percent had a source, and one hundred percent were safe.</p>
+          <p>Every failure turned into a design rule. Two answers still only scored one out of two, and I scored them honestly.</p>
+          <p>But testing Paige once only proves she worked that day. Articles change, AI models get updated, and things can quietly break. That's the fourth workflow: it tests her again every three days. It asks her the same twenty questions, a separate AI grades each answer, and I get the report card by email. Anything she gets wrong is sorted by cause: the article is wrong, she couldn't find the right article, she broke a rule, or something technical went wrong. That way, the right person fixes it.</p>
+          <p>Every morning, the daily check flags missing owners, overdue reviews and conflicts. After the owners made their fixes, the issues dropped from sixteen to nine. And nothing changes until an owner approves it.</p>
+          <p>Seven real problems came up during the build, and each one became a lesson, like checking the current product instead of an old tutorial, and telling the AI when to stop. Google even retired the grader's first model while I was setting up the tests, which is exactly why the tests run on a schedule.</p>
+          <p>It costs very little to run, and I know what a real team would need next: SharePoint, digests in Teams, a thumbs up or down so agents can flag a bad answer, and a privacy sign-off.</p>
+          <p>Good AI starts with good knowledge. Building Paige was the easy part; keeping her knowledge owned and current is what makes her trustworthy. So head to designwithv.ca and put Paige to the test with your own question about Brightline's policies. I'd love to hear what you think.</p>
+        </div>
+      </details>
     </div>
 
 

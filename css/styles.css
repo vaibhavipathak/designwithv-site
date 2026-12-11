@@ -717,3 +717,13 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .chapters button:hover, .chapters button:focus-visible { background: var(--white); border-color: var(--navy); }
 .tile-tint .story-links li { border-top-color: rgba(31, 43, 71, 0.14); }
 .tile-tint .story-links .stats-label { color: var(--coral-text-deep); }
+/* Open-to line in the hero */
+.open-to { display: inline-flex; align-items: center; gap: 10px; margin-top: 4px; font-size: 0.95rem; font-weight: 600; color: var(--coral-light); }
+.open-to i { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.2); }
+/* Video transcripts */
+.transcript { margin-top: 12px; font-size: 0.9rem; }
+.transcript summary { cursor: pointer; font-weight: 600; width: max-content; max-width: 100%; }
+.transcript summary:hover { text-decoration: underline; }
+.transcript-body { max-height: 340px; overflow: auto; margin-top: 10px; padding: 16px 18px; border-radius: 10px; background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(31, 43, 71, 0.12); line-height: 1.6; }
+.transcript-body p + p { margin-top: 0.7em; }
+.tile-navy .transcript-body { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.16); color: var(--on-navy); }
