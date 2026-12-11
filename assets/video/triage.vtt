@@ -1,49 +1,49 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:03.820
+00:00:00.400 --> 00:00:03.710
 Support inboxes are where urgent problems hide.
 
 2
-00:00:03.820 --> 00:00:05.847
+00:00:03.710 --> 00:00:05.895
 So I built a triage bot.
 
 3
-00:00:05.847 --> 00:00:13.312
+00:00:05.895 --> 00:00:13.357
 Here, a customer named Priya reports that the export feature has been broken for two days, and it's costing her clients.
 
 4
-00:00:13.312 --> 00:00:17.991
+00:00:13.357 --> 00:00:17.881
 The moment she submits, an AI agent in n8n reads the message.
 
 5
-00:00:17.991 --> 00:00:22.343
+00:00:17.881 --> 00:00:22.143
 It summarizes it, sorts it into a category, and rates the urgency.
 
 6
-00:00:22.343 --> 00:00:24.207
+00:00:22.143 --> 00:00:24.109
 Then it does the busywork.
 
 7
-00:00:24.207 --> 00:00:26.656
+00:00:24.109 --> 00:00:26.356
 It logs the request in a Google Sheet.
 
 8
-00:00:26.656 --> 00:00:32.657
+00:00:26.356 --> 00:00:32.413
 Because this one is urgent, it escalates to the team, with the full details and the reason it was flagged.
 
 9
-00:00:32.657 --> 00:00:36.873
+00:00:32.413 --> 00:00:36.134
 And Priya gets a personal reply, so she knows she's been heard.
 
 10
-00:00:36.873 --> 00:00:39.652
+00:00:36.134 --> 00:00:38.791
 Routine requests get logged and answered.
 
 11
-00:00:39.652 --> 00:00:42.157
+00:00:38.791 --> 00:00:41.058
 Only the urgent ones reach the team.
 
 12
-00:00:42.157 --> 00:00:47.081
+00:00:41.058 --> 00:00:45.910
 I built it with Lovable, n8n, OpenAI, Google Sheets and Gmail.
