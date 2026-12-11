@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.297
+Every meeting ends with action items, and half of
+them quietly disappear.
+
+00:00:05.327 --> 00:00:07.204
+So I built TaskIt.
+
+00:00:07.234 --> 00:00:11.518
+Paste in your meeting notes, and it drafts the
+action items for you:
+
+00:00:11.548 --> 00:00:15.255
+a task, an owner, a deadline and a priority for each
+one.
+
+00:00:15.285 --> 00:00:16.979
+But it doesn't just guess.
+
+00:00:17.009 --> 00:00:20.997
+Every task links back to the exact line in the notes
+it came from.
+
+00:00:21.027 --> 00:00:24.989
+And when the notes don't name an owner or a date,
+TaskIt flags it.
+
+00:00:25.019 --> 00:00:30.203
+It gives the task to the team lead with a default
+deadline, and asks you to check it first.
+
+00:00:30.233 --> 00:00:33.338
+Nothing goes on the board until a person confirms
+it.
+
+00:00:33.368 --> 00:00:36.785
+Then the tasks land on a board you can filter by
+owner,
+
+00:00:36.815 --> 00:00:40.667
+drag from To do to Done, and see what's overdue at a
+glance.
+
+00:00:40.697 --> 00:00:45.508
+I built it in about five hours, with Claude, Google
+Antigravity and Gemini.
+
+00:00:45.538 --> 00:00:47.996
+The live app is linked right here on my site.
+
+00:00:48.026 --> 00:00:48.871
+Give it a try.

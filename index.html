@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=9">
+<link rel="stylesheet" href="css/styles.css?v=10">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -304,8 +304,26 @@
       </article>
 
       <article class="proto" data-reveal>
-        <a class="thumb" href="https://taskit-82lcfqt8a-vaibhavi-e64d.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-taskit-light.jpg" width="1280" height="714" alt="" loading="lazy"></a>
-        <p class="eyebrow rule">AI app</p>
+        <div class="proto-media">
+          <div class="cover cover-video" id="taskit-video">
+            <button type="button" class="video-start" aria-label="Play the 1-minute TaskIt walkthrough" hidden></button>
+            <video controls preload="none" playsinline poster="assets/img/taskit-poster.jpg" width="1280" height="720" aria-label="TaskIt: a 1-minute narrated walkthrough of the live app">
+              <source src="assets/video/taskit.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/taskit.vtt" srclang="en" label="English">
+            </video>
+          </div>
+          <details class="transcript">
+            <summary>Read the transcript</summary>
+            <div class="transcript-body">
+            <p>Every meeting ends with action items, and half of them quietly disappear. So I built TaskIt.</p>
+            <p>Paste in your meeting notes, and it drafts the action items for you: a task, an owner, a deadline and a priority for each one.</p>
+            <p>But it doesn't just guess. Every task links back to the exact line in the notes it came from. And when the notes don't name an owner or a date, TaskIt flags it. It gives the task to the team lead with a default deadline, and asks you to check it first. Nothing goes on the board until a person confirms it.</p>
+            <p>Then the tasks land on a board you can filter by owner, drag from To do to Done, and see what's overdue at a glance.</p>
+            <p>I built it in about five hours, with Claude, Google Antigravity and Gemini. The live app is linked right here on my site. Give it a try.</p>
+            </div>
+          </details>
+        </div>
+        <p class="eyebrow rule">AI app · 1-min walkthrough</p>
         <h3 class="h-card">TaskIt</h3>
         <p class="desc">Turns meeting notes into owned, dated tasks, flags unclear items for a team lead to review, and tracks them on a board. Built in about five hours.</p>
         <p class="tools">Claude · Google Antigravity · Gemini · GitHub · Vercel</p>
@@ -400,7 +418,7 @@
     function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + (t % 60)).slice(-2); }
     function btn(cls, label, html) { var b = document.createElement('button'); b.type = 'button'; b.className = cls; b.setAttribute('aria-label', label); b.innerHTML = html; return b; }
 
-    ['km-video', 'story-video', 'prompt-video'].forEach(function (id) {
+    ['km-video', 'story-video', 'prompt-video', 'taskit-video'].forEach(function (id) {
       var box = document.getElementById(id);
       if (!box) return;
       var v = box.querySelector('video'), start = box.querySelector('.video-start');

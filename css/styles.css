@@ -727,3 +727,7 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .transcript-body { max-height: 340px; overflow: auto; margin-top: 10px; padding: 16px 18px; border-radius: 10px; background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(31, 43, 71, 0.12); line-height: 1.6; }
 .transcript-body p + p { margin-top: 0.7em; }
 .tile-navy .transcript-body { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.16); color: var(--on-navy); }
+/* Video in a prototype card */
+.proto-media { margin-bottom: 14px; }
+.proto-media .cover-video { margin-bottom: 0; border-radius: 12px; overflow: hidden; background: #000; }
+.proto-media .cover-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
