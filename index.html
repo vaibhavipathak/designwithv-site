@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=7">
+<link rel="stylesheet" href="css/styles.css?v=8">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -83,33 +83,43 @@
     </div>
     <div class="tiles">
 
-      <!-- Case study: KM Modernization (real work) -->
-      <article class="tile tile-tint" id="t-km" data-reveal>
-        <a class="cover" href="km-modernization.html" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/cover-km.jpg" width="1280" height="956" alt="" loading="lazy">
-        </a>
-        <p class="eyebrow">Case study · Information architecture</p>
-        <h3 class="h-card-lg">KM Modernization</h3>
-        <p class="desc">A permission-based knowledge base where each agent sees every process they follow in one place. Proven in a 16-agent pilot.</p>
-        <div class="stats">
-          <div><p class="stat-num">4.3 → 2</p><p class="stat-label">clicks to a topic</p></div>
-          <div><p class="stat-num">~$22.5K</p><p class="stat-label">saved a year in the pilot</p></div>
+      <!-- KM Modernization + AI Maturity Roadmap: 7-minute video walkthrough + links (real work) -->
+      <article class="tile tile-tint tile-wide" id="t-km" data-reveal>
+        <div>
+          <div class="cover cover-video" id="km-video">
+            <button type="button" class="video-start" aria-label="Play the KM Modernization video walkthrough" hidden></button>
+            <video controls preload="none" playsinline poster="assets/img/km-poster.jpg" width="1280" height="720" aria-label="KM Modernization and the AI Maturity Roadmap: a 7-minute video walkthrough, presented by an AI-generated avatar">
+              <source src="assets/video/km-modernization.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/km-modernization.vtt" srclang="en" label="English">
+            </video>
+          </div>
+          <div class="chapters" data-chapters="km-video" aria-label="Jump to a chapter">
+            <button type="button" data-t="30">The problem <span>0:30</span></button>
+            <button type="button" data-t="98.5">The fix <span>1:38</span></button>
+            <button type="button" data-t="219.5">Results <span>3:39</span></button>
+            <button type="button" data-t="272">AI roadmap <span>4:32</span></button>
+          </div>
         </div>
-        <p class="story-line">The foundation for the AI Maturity Roadmap</p>
-        <div class="go-row"><a class="go" href="km-modernization.html">Read case study <span class="arrow" aria-hidden="true">→</span></a></div>
-      </article>
-
-      <!-- Quick read: AI Maturity Roadmap -->
-      <article class="tile tile-coral" id="t-roadmap" data-reveal style="--d: 100ms">
-        <a class="cover" href="assets/docs/AI-Maturity-Roadmap.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/cover-roadmap.jpg" width="1280" height="956" alt="" loading="lazy">
-        </a>
-        <p class="eyebrow">Quick read · AI strategy</p>
-        <h3 class="h-card-lg">AI Maturity Roadmap</h3>
-        <p class="desc">A phased plan from content repository to real-time decision support, with governance and human oversight built in.</p>
-        <p class="phases"><span class="phases-label">Three phases:</span> Crawl <span aria-hidden="true">→</span> Walk <span aria-hidden="true">→</span> Run</p>
-        <p class="story-line">Builds on KM Modernization. The Brightline projects show Crawl and Walk in action.</p>
-        <div class="go-row"><a class="go" href="assets/docs/AI-Maturity-Roadmap.pdf" target="_blank" rel="noopener">View the roadmap (PDF) <span class="arrow" aria-hidden="true">→</span></a></div>
+        <div class="tile-text">
+          <p class="eyebrow">Video walkthrough · 7 min · Real project</p>
+          <h3 class="h-card-lg">From a team-by-team manual to an AI-ready knowledge base</h3>
+          <p class="desc">Agents were guessing which section held the answer, and the copies didn’t always match. I audited 1,000+ assets, rebuilt the knowledge base around how agents actually work, proved it in a pilot, then designed a governance-first AI roadmap on top of it.</p>
+          <div class="stats">
+            <div><p class="stat-num">4.3 → 2</p><p class="stat-label">clicks to a topic</p></div>
+            <div><p class="stat-num">~$22.5K</p><p class="stat-label">saved a year in the pilot</p></div>
+            <div><p class="stat-num">$100K+</p><p class="stat-label">projected at full scale</p></div>
+          </div>
+          <ul class="story-links">
+            <li>
+              <p class="stats-label">Case study · Information architecture</p>
+              <div class="go-row"><a class="go" href="km-modernization.html">KM Modernization <span class="arrow" aria-hidden="true">→</span></a></div>
+            </li>
+            <li id="t-roadmap">
+              <p class="stats-label">Quick read · AI strategy</p>
+              <div class="go-row"><a class="go" href="assets/docs/AI-Maturity-Roadmap.pdf" target="_blank" rel="noopener">AI Maturity Roadmap (PDF) <span class="arrow" aria-hidden="true">→</span></a></div>
+            </li>
+          </ul>
+        </div>
       </article>
 
     </div>
@@ -308,6 +318,7 @@
 </dialog>
 
 <script src="js/main.js" defer></script>
+<script src="js/chapters.js" defer></script>
 <script>
   // Homepage videos: custom thumbnail, then a custom control bar with a CC toggle (captions start off)
   (function () {
@@ -322,7 +333,7 @@
     function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + (t % 60)).slice(-2); }
     function btn(cls, label, html) { var b = document.createElement('button'); b.type = 'button'; b.className = cls; b.setAttribute('aria-label', label); b.innerHTML = html; return b; }
 
-    ['story-video', 'prompt-video'].forEach(function (id) {
+    ['km-video', 'story-video', 'prompt-video'].forEach(function (id) {
       var box = document.getElementById(id);
       if (!box) return;
       var v = box.querySelector('video'), start = box.querySelector('.video-start');

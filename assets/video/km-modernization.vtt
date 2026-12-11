@@ -1,0 +1,376 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.872
+Every wrong click in a contact centre has a price.
+
+00:00:03.902 --> 00:00:05.152
+A longer call.
+
+00:00:05.182 --> 00:00:06.602
+A wrong answer.
+
+00:00:06.632 --> 00:00:09.665
+A customer who trusts you a little less.
+
+00:00:09.695 --> 00:00:13.035
+I redesigned a knowledge base to stop paying it.
+
+00:00:13.065 --> 00:00:14.674
+I'm Vaibhavi Bhatt.
+
+00:00:14.704 --> 00:00:18.338
+I lead knowledge management and learning in contact
+centres,
+
+00:00:18.368 --> 00:00:22.672
+and this is a real project from a high-volume
+loyalty contact centre.
+
+00:00:22.702 --> 00:00:26.545
+I led it from research through the pilot to rollout
+planning.
+
+00:00:26.575 --> 00:00:30.185
+The company stays anonymous; everything else is
+real.
+
+00:00:30.215 --> 00:00:35.379
+The knowledge base lived on an old SharePoint 2010
+site, organized by team.
+
+00:00:35.409 --> 00:00:38.193
+That's fine if you only work in one section.
+
+00:00:38.223 --> 00:00:42.094
+But our specialized and expert teams worked across
+several.
+
+00:00:42.124 --> 00:00:46.395
+So mid-call, they had to remember which team owned
+each process,
+
+00:00:46.425 --> 00:00:49.808
+open that section, and hope they'd guessed right.
+
+00:00:49.838 --> 00:00:56.191
+Worse, the same information often lived in more than
+one place, and the copies didn't always match.
+
+00:00:56.221 --> 00:00:58.195
+On the floor, it showed.
+
+00:00:58.225 --> 00:01:02.077
+Agents no longer trusted the manual, so they went
+around it:
+
+00:01:02.107 --> 00:01:05.432
+their own notes, often out of date, or a coworker.
+
+00:01:05.462 --> 00:01:07.505
+Avoidable errors followed.
+
+00:01:07.535 --> 00:01:13.687
+The company lost money, and customers lost
+confidence, because the answer depended on who
+picked up.
+
+00:01:13.717 --> 00:01:18.545
+To understand why this was happening, I listened,
+watched and checked the data.
+
+00:01:18.575 --> 00:01:23.370
+I ran interviews, focus groups and surveys, and sat
+in on live calls.
+
+00:01:23.400 --> 00:01:27.240
+I dug into the manual's top searches, and tracked
+handle time,
+
+00:01:27.270 --> 00:01:31.855
+first-contact resolution and customer satisfaction
+across every channel.
+
+00:01:31.885 --> 00:01:35.928
+The picture was clear: agents couldn't find answers
+fast enough,
+
+00:01:35.958 --> 00:01:38.658
+and they were juggling too much mid-call.
+
+00:01:38.688 --> 00:01:41.819
+A move to a new platform was already on the table.
+
+00:01:41.849 --> 00:01:45.571
+The easy option was to lift everything across as it
+was.
+
+00:01:45.601 --> 00:01:49.438
+Instead, I pitched using that moment to rebuild.
+
+00:01:49.468 --> 00:01:52.200
+The content itself wasn't the core problem.
+
+00:01:52.230 --> 00:01:55.474
+Where it lived, and who looked after it, was.
+
+00:01:55.504 --> 00:01:57.496
+So first, I took stock.
+
+00:01:57.526 --> 00:02:02.460
+I inventoried more than a thousand assets by type,
+owner, team and location,
+
+00:02:02.490 --> 00:02:08.785
+then worked through them with the stakeholders to
+decide what to keep, update, merge or retire.
+
+00:02:08.815 --> 00:02:11.541
+Every process ended up with one home.
+
+00:02:11.571 --> 00:02:20.506
+Next, I mapped the content and designed a new
+information architecture to match how agents
+actually think: by task, not by team.
+
+00:02:20.536 --> 00:02:23.553
+Open card sorts showed me how agents group their
+work,
+
+00:02:23.583 --> 00:02:27.455
+and tree tests checked they could find things in the
+new structure.
+
+00:02:27.485 --> 00:02:33.898
+Every agent sees the same navigation, and every
+label is consistent and starts with the action,
+
+00:02:33.928 --> 00:02:36.392
+like Update Profile or Book Travel.
+
+00:02:36.422 --> 00:02:42.377
+The key word comes first, so agents can scan a list
+at a glance instead of reading every line.
+
+00:02:42.407 --> 00:02:47.071
+That's less mental load at the exact moment they
+have the least to spare.
+
+00:02:47.101 --> 00:02:50.857
+What shows up under each heading depends on their
+access level.
+
+00:02:50.887 --> 00:02:53.707
+Nobody has to remember who owns what.
+
+00:02:53.737 --> 00:02:57.858
+And when someone moves into a specialized role, the
+labels stay the same.
+
+00:02:57.888 --> 00:03:00.118
+Only the pages underneath grow.
+
+00:03:00.148 --> 00:03:07.592
+I also flattened the hierarchy, so major tasks are
+three clicks away or less, and gave every page one
+topic,
+
+00:03:07.622 --> 00:03:14.356
+a template, an owner and a review date, so someone
+is always accountable for keeping it current.
+
+00:03:14.386 --> 00:03:18.257
+A structure only holds if people agree to keep it
+that way.
+
+00:03:18.287 --> 00:03:24.105
+I co-chaired working sessions with more than fifty
+business and legal stakeholders to set the
+standards.
+
+00:03:24.135 --> 00:03:26.741
+Our writing standard, Information Mapping,
+
+00:03:26.771 --> 00:03:33.513
+had been getting skipped as stakeholders pushed
+their own preferences, and the manual had slid into
+chaos.
+
+00:03:33.543 --> 00:03:39.620
+So I reinforced it, with refresher training and
+wording my team could use to hold the line.
+
+00:03:39.650 --> 00:03:41.977
+Then I tested it where it was hardest:
+
+00:03:42.007 --> 00:03:45.942
+the back-office team that every travel booking
+passed through.
+
+00:03:45.972 --> 00:03:48.906
+If it worked there, it would work anywhere.
+
+00:03:48.936 --> 00:03:50.613
+The pilot delivered.
+
+00:03:50.643 --> 00:03:57.796
+Clicks to reach a topic dropped from 4.3 to 2, which
+is about fifty seconds back on every lookup.
+
+00:03:57.826 --> 00:03:59.784
+For the sixteen-agent pilot team,
+
+00:03:59.814 --> 00:04:05.447
+that came to about twenty-two thousand five hundred
+dollars and eleven hundred hours a year.
+
+00:04:05.477 --> 00:04:10.940
+The guesswork disappeared, and leaders asked for the
+same pattern in every other section.
+
+00:04:10.970 --> 00:04:13.767
+I planned and costed the full rollout.
+
+00:04:13.797 --> 00:04:18.883
+Then the company was acquired, priorities shifted,
+and the project was paused.
+
+00:04:18.913 --> 00:04:27.586
+The case was already strong: saving just one click
+per lookup across the contact centre would save more
+than a hundred thousand dollars a year,
+
+00:04:27.616 --> 00:04:32.270
+and the pilot saved more than two clicks, so that
+estimate is conservative.
+
+00:04:32.300 --> 00:04:36.108
+Now picture an agent mid-call, with an AI assistant.
+
+00:04:36.138 --> 00:04:41.202
+If the knowledge underneath is scattered and out of
+date, the AI doesn't fix it.
+
+00:04:41.232 --> 00:04:43.642
+It just gives the wrong answer faster.
+
+00:04:43.672 --> 00:04:47.123
+AI is only as good as the knowledge it stands on.
+
+00:04:47.153 --> 00:04:52.510
+The redesign fixed one part of the journey: how
+agents find and use knowledge.
+
+00:04:52.539 --> 00:04:59.526
+But for AI to work, the whole loop has to work:
+where knowledge is created, how it's curated and
+kept current,
+
+00:04:59.556 --> 00:05:06.471
+how it's used on the floor and in self-serve, and
+how feedback makes its way back to the people who
+own it.
+
+00:05:06.501 --> 00:05:10.933
+So I took that foundation and designed what comes
+next:
+
+00:05:10.963 --> 00:05:15.515
+an AI maturity roadmap, which I proposed to
+leadership.
+
+00:05:15.545 --> 00:05:17.230
+It hasn't been built.
+
+00:05:17.260 --> 00:05:23.346
+It's governance-first: the knowledge and its owners
+come before the tools.
+
+00:05:23.376 --> 00:05:26.827
+Here's how it unfolds, in three stages.
+
+00:05:26.856 --> 00:05:29.631
+Crawl: one intake process for every team,
+
+00:05:29.661 --> 00:05:34.402
+one writing standard built for answers, and AI to
+speed up drafting.
+
+00:05:34.432 --> 00:05:40.309
+Walk: replace the old platform, tune the taxonomy
+and metadata for AI, and add an internal chatbot.
+
+00:05:40.339 --> 00:05:43.406
+Run: connect live customer context, and use RAG,
+
+00:05:43.436 --> 00:05:48.429
+so the AI looks up verified articles before it
+answers and shows its source.
+
+00:05:48.459 --> 00:05:54.265
+Then bring in AI agents, with clear limits on what
+they can and can't do on their own.
+
+00:05:54.295 --> 00:05:57.273
+And every channel draws from the same place.
+
+00:05:57.303 --> 00:06:00.194
+The knowledge base becomes the single source of
+truth,
+
+00:06:00.224 --> 00:06:05.886
+whether the question comes through the agents'
+internal chatbot or the customer chatbot on the
+website.
+
+00:06:05.916 --> 00:06:07.972
+One answer, everywhere.
+
+00:06:08.002 --> 00:06:10.401
+Two things run through every stage.
+
+00:06:10.431 --> 00:06:13.755
+The higher the stakes, the more a person stays
+involved.
+
+00:06:13.784 --> 00:06:19.663
+Routine tasks get checked automatically, and
+anything high-risk needs a human to sign off.
+
+00:06:19.693 --> 00:06:22.373
+And the feedback loop is built in from the start,
+
+00:06:22.403 --> 00:06:26.862
+so gaps spotted on the floor go straight back to the
+people who own the policy.
+
+00:06:26.892 --> 00:06:29.674
+That's the piece most knowledge bases are missing.
+
+00:06:29.704 --> 00:06:32.365
+Want to see a small working version of this idea?
+
+00:06:32.395 --> 00:06:34.950
+Meet Paige, in my Brightline project.
+
+00:06:34.980 --> 00:06:37.501
+The goal isn't to automate people out.
+
+00:06:37.531 --> 00:06:42.329
+It's to scale what your best agents know and help
+everyone decide faster,
+
+00:06:42.359 --> 00:06:44.499
+with humans firmly in the loop.
+
+00:06:44.529 --> 00:06:47.114
+Good knowledge doesn't happen by accident.
+
+00:06:47.144 --> 00:06:48.374
+It's designed.
+
+00:06:48.404 --> 00:06:53.105
+You'll find the full case study and the roadmap at
+designwithv.ca.
+
+00:06:53.135 --> 00:06:54.904
+I'd love to hear what you think.

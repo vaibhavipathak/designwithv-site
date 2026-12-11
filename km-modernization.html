@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=7">
+<link rel="stylesheet" href="css/styles.css?v=8">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -48,10 +48,31 @@
     <p class="lede" data-reveal style="--d: 140ms">From content repository to decision support: a legacy knowledge base redesigned so frontline agents reach the right answer in seconds. Planned end to end and proven in a pilot.</p>
     <dl class="meta" data-reveal style="--d: 220ms">
       <div><dt class="mono">Role</dt><dd>Knowledge Management Lead and information architect</dd></div>
-      <div><dt class="mono">Methods</dt><dd>Agent interviews, call shadowing, surveys, open card sorting, tree testing, affinity mapping, usage and call analytics</dd></div>
-      <div><dt class="mono">Status</dt><dd>Research, design and pilot completed. Full rollout planned, then halted by a company acquisition.</dd></div>
+      <div><dt class="mono">Methods</dt><dd>Agent interviews, focus groups, call shadowing, surveys, a content inventory and audit of 1,000+ assets, open card sorting, tree testing, affinity mapping, search, usage and call analytics</dd></div>
+      <div><dt class="mono">Status</dt><dd>Research, design and pilot completed. Full rollout planned and costed, then paused after a company acquisition.</dd></div>
       <div><dt class="mono">Tools</dt><dd>SharePoint, Confluence, Lucidchart, Figma, SurveyMonkey, Optimal Workshop, Tableau, Genesys and SpeechMiner</dd></div>
     </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cs-video" data-reveal>
+      <div class="cover cover-video" id="km-video">
+        <button type="button" class="video-start" aria-label="Play the KM Modernization video walkthrough" hidden></button>
+        <video controls preload="none" playsinline poster="assets/img/km-poster.jpg" width="1280" height="720" aria-label="KM Modernization and the AI Maturity Roadmap: a 7-minute video walkthrough, presented by an AI-generated avatar">
+          <source src="assets/video/km-modernization.mp4" type="video/mp4">
+          <track kind="captions" src="assets/video/km-modernization.vtt" srclang="en" label="English">
+        </video>
+      </div>
+      <div class="chapters" data-chapters="km-video" aria-label="Jump to a chapter">
+        <button type="button" data-t="30">The problem <span>0:30</span></button>
+        <button type="button" data-t="98.5">The fix <span>1:38</span></button>
+        <button type="button" data-t="219.5">Results <span>3:39</span></button>
+        <button type="button" data-t="272">AI roadmap <span>4:32</span></button>
+      </div>
+      <p class="small muted">Video walkthrough · about 7 min · presented by an AI-generated avatar of me, in my cloned voice</p>
+    </div>
   </div>
 </section>
 
@@ -192,7 +213,7 @@
           <div><p class="stat-num" data-count="22500" data-prefix="~$">~$22,500</p><p class="stat-label">saved a year by the 16-agent pilot team, roughly 1,100 hours</p></div>
           <div><p class="stat-num" data-count="100" data-prefix="$" data-suffix="K+">$100K+</p><p class="stat-label">projected yearly savings at full scale, if each lookup saved just one click</p></div>
         </div>
-        <p class="cs-text" data-reveal>In the back-office pilot, navigation guesswork disappeared, and leaders asked for the same landing-page pattern in every other section. The full rollout was planned and costed: across all contact-centre teams, saving just one click per lookup would save more than $100K a year. The pilot saved more than two clicks per lookup, so that projection is conservative. A company acquisition ended the program before it could be implemented.</p>
+        <p class="cs-text" data-reveal>In the back-office pilot, navigation guesswork disappeared, and leaders asked for the same landing-page pattern in every other section. The full rollout was planned and costed: across all contact-centre teams, saving just one click per lookup would save more than $100K a year. The pilot saved more than two clicks per lookup, so that projection is conservative. A company acquisition paused the program before it could be implemented.</p>
         <div class="pair" data-reveal>
           <figure>
             <button class="frame" type="button" data-zoom="assets/img/nav-before.png" data-alt="Before: topics buried inside pages" aria-label="Enlarge the before navigation">
@@ -253,5 +274,7 @@
 </dialog>
 
 <script src="js/main.js" defer></script>
+<script src="js/video-player.js?v=1" defer></script>
+<script src="js/chapters.js" defer></script>
 </body>
 </html>
