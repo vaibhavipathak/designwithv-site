@@ -291,13 +291,30 @@
 
     <div class="grid-2" data-stagger="110">
       <article class="proto" data-reveal>
-        <a class="thumb" href="https://youtu.be/Uotx5hMHLIM" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-triage.jpg" width="1215" height="759" alt="" loading="lazy"></a>
-        <p class="eyebrow rule">AI automation</p>
+        <div class="proto-media">
+          <div class="cover cover-video" id="triage-video">
+            <button type="button" class="video-start" aria-label="Play the 48-second Triage Bot walkthrough" hidden></button>
+            <video controls preload="none" playsinline poster="assets/img/triage-poster.jpg" width="1280" height="720" aria-label="Triage Bot: a 48-second narrated walkthrough of the automation">
+              <source src="assets/video/triage.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/triage.vtt" srclang="en" label="English">
+            </video>
+          </div>
+          <details class="transcript">
+            <summary>Read the transcript</summary>
+            <div class="transcript-body">
+            <p>Support inboxes are where urgent problems hide. So I built a triage bot.</p>
+            <p>Here, a customer named Priya reports that the export feature has been broken for two days, and it's costing her clients.</p>
+            <p>The moment she submits, an AI agent in n8n reads the message. It summarizes it, sorts it into a category, and rates the urgency.</p>
+            <p>Then it does the busywork. It logs the request in a Google Sheet. Because this one is urgent, it escalates to the team, with the full details and the reason it was flagged. And Priya gets a personal reply, so she knows she's been heard.</p>
+            <p>Routine requests get logged and answered. Only the urgent ones reach the team. I built it with Lovable, n8n, OpenAI, Google Sheets and Gmail.</p>
+            </div>
+          </details>
+        </div>
+        <p class="eyebrow rule">AI automation · 1-min walkthrough</p>
         <h3 class="h-card">Triage Bot</h3>
         <p class="desc">Summarizes, categorizes and rates the urgency of support requests, then logs, replies and escalates.</p>
         <p class="tools">Lovable · n8n · OpenAI · Google Sheets · Gmail</p>
         <div class="go-row">
-          <a class="go" href="https://youtu.be/Uotx5hMHLIM" target="_blank" rel="noopener">Demo video <span class="arrow" aria-hidden="true">→</span></a>
           <button class="go" type="button" data-zoom="assets/img/triage-flowchart.png" data-alt="Flowchart of the Triage Bot, end to end">How it works <span class="arrow" aria-hidden="true">→</span></button>
           <button class="go" type="button" data-zoom="assets/img/triage-workflow.png" data-alt="The Triage Bot automation workflow">Workflow <span class="arrow" aria-hidden="true">→</span></button>
         </div>
@@ -418,7 +435,7 @@
     function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + (t % 60)).slice(-2); }
     function btn(cls, label, html) { var b = document.createElement('button'); b.type = 'button'; b.className = cls; b.setAttribute('aria-label', label); b.innerHTML = html; return b; }
 
-    ['km-video', 'story-video', 'prompt-video', 'taskit-video'].forEach(function (id) {
+    ['km-video', 'story-video', 'prompt-video', 'taskit-video', 'triage-video'].forEach(function (id) {
       var box = document.getElementById(id);
       if (!box) return;
       var v = box.querySelector('video'), start = box.querySelector('.video-start');
