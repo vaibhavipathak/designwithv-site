@@ -751,3 +751,4 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .proto-media { margin-bottom: 14px; }
 .proto-media .cover-video { margin-bottom: 0; border-radius: 12px; overflow: hidden; background: #000; }
 .proto-media .cover-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.tbl td.nowrap { white-space: nowrap; }

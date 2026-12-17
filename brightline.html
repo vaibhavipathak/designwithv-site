@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=13">
+<link rel="stylesheet" href="css/styles.css?v=14">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -375,6 +375,21 @@
         <p><strong>How I picked each format:</strong> how complex the skill is, how risky a mistake is, how often it changes, and whether it's needed mid-call.</p>
 
         <div class="stack gap-12">
+          <h3 class="h-sub">Role-based paths at scale</h3>
+          <p>Everyone takes the same short core first: what AI is, what's allowed and the safe-use rules. Then each role gets a short path built from its own tasks.</p>
+          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
+            <thead><tr><th scope="col">Role</th><th scope="col">Key tasks covered</th><th scope="col">Format and length</th><th scope="col">Guardrail included</th><th scope="col">How it's measured</th></tr></thead>
+            <tbody>
+              <tr><td>Frontline staff</td><td>Call summaries, policy lookups, customer emails</td><td>Scenario practice · about 30 min</td><td>No customer details in prompts; check every draft before it's saved or sent</td><td>Weekly AI use, after-call time, QA scores</td></tr>
+              <tr><td>Team leads</td><td>Coaching with AI in huddles, reviewing AI-assisted work in QA</td><td>Huddle guide and practice · about 20 min</td><td>How to spot misuse and who to escalate a data issue to</td><td>Huddles held, team adoption, QA trends</td></tr>
+              <tr><td>Managers</td><td>Drafting reports and updates, summarizing team feedback</td><td>Live session · about 30 min</td><td>No employee personal data in prompts; people decisions stay with people</td><td>Own weekly use, team adoption by wave</td></tr>
+              <tr><td>Executives</td><td>Summarizing briefs, sponsoring the change, approving the use rules</td><td>Briefing · about 20 min</td><td>Approved tools only; signs off on the data rules</td><td>Rules approved on time, sponsor messages sent, adoption reviewed each wave</td></tr>
+            </tbody>
+          </table></div>
+          <p class="small muted">Concept design for a fictional client. Lengths are planned, not tested.</p>
+        </div>
+
+        <div class="stack gap-12">
           <h3 class="h-sub">Every objective has matching practice and proof</h3>
           <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
             <thead><tr><th scope="col">Agents will…</th><th scope="col">Practice</th><th scope="col">Proof</th></tr></thead>
@@ -530,9 +545,9 @@
             <tbody>
               <tr><td>Week 0</td><td>Awareness</td><td>Leader message: why AI, and how it cuts after-call writing</td></tr>
               <tr><td>Week 0</td><td>Desire</td><td>FAQ on job fears: the agent always decides; AI only drafts</td></tr>
-              <tr><td>Week 1</td><td>Knowledge</td><td>AI Basics opens; data rules published after privacy and compliance sign-off</td></tr>
+              <tr><td class="nowrap">Week 1</td><td>Knowledge</td><td>AI Basics opens; data rules published after privacy and compliance sign-off</td></tr>
               <tr><td>Week 2</td><td>Ability</td><td>Everyday AI, the live email workshop, and job aids pinned in Teams</td></tr>
-              <tr><td>Weeks 2–3</td><td>Reinforcement</td><td>Champion tips each week, manager check-ins in huddles</td></tr>
+              <tr><td class="nowrap">Weeks 2–3</td><td>Reinforcement</td><td>Champion tips each week, manager check-ins in huddles</td></tr>
             </tbody>
           </table></div>
         </div>
@@ -678,7 +693,7 @@
     <details class="acc" id="scale">
       <summary>
         <span class="acc-num">11</span>
-        <span class="acc-title"><span class="eyebrow">How This Scales</span><span class="acc-head">How I would run this for a company of 5,000.</span></span>
+        <span class="acc-title"><span class="eyebrow">How This Scales</span><span class="acc-head">How I would run this for 5,000 people, on a tight timeline, with busy experts.</span></span>
         <span class="acc-icon" aria-hidden="true"></span>
       </summary>
       <div class="acc-body">
@@ -690,6 +705,30 @@
           <li><strong>Partners:</strong> A change lead, learning experience designers and data colleagues for the larger build, IT and Security, and HR for role definitions.</li>
           <li><strong>Measure:</strong> The same four Kirkpatrick levels, plus adoption data by role, reviewed after each wave.</li>
         </ul>
+        <div class="stack gap-12">
+          <h3 class="h-sub">If the timeline is 6 weeks</h3>
+          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
+            <thead><tr><th scope="col">When</th><th scope="col">What happens</th></tr></thead>
+            <tbody>
+              <tr><td class="nowrap">Week 1</td><td>Fast diagnosis: agree the outcome with the sponsor, run a short survey and 3 to 5 interviews by role, and agree the guardrails with Legal and Risk.</td></tr>
+              <tr><td class="nowrap">Weeks 2–3</td><td>Design and build the shared core and short role-based paths, reusing existing content wherever I can.</td></tr>
+              <tr><td class="nowrap">Weeks 3–4</td><td>Pilot with one or two teams, fix what the pilot shows, and recruit champions.</td></tr>
+              <tr><td class="nowrap">Weeks 4–6</td><td>Roll out in waves, with manager huddles and office hours. Measure adoption and task-level results, like after-call time.</td></tr>
+            </tbody>
+          </table></div>
+          <p>To be honest about it: six weeks gets everyone to a safe baseline, where they know the rules and have used the tool on real tasks. Habits take longer, so a 90-day reinforcement plan follows, with champion tips, manager check-ins and monthly usage reviews.</p>
+        </div>
+        <div class="stack gap-12">
+          <h3 class="h-sub">Working with SMEs and senior stakeholders</h3>
+          <ul class="ticks">
+            <li><strong>Draft first, then ask:</strong> I draft from existing documents and recordings, then ask for 20 to 30 minutes to correct it, not hours to explain it.</li>
+            <li><strong>One-page brief:</strong> 3 to 5 decisions, each with my recommended answer, so a leader can approve or change it quickly.</li>
+            <li><strong>Predictable reviews:</strong> fixed review slots, with async review for anyone who can't make them.</li>
+            <li><strong>Clear roles:</strong> executives sign off on outcomes and guardrails, SMEs check accuracy, and champions and managers handle the day-to-day.</li>
+            <li><strong>AI drafts, experts verify:</strong> I use AI to draft from SME material, and the SME checks it.</li>
+            <li><strong>Short weekly update:</strong> a short written update each week instead of more meetings.</li>
+          </ul>
+        </div>
         <p>The method stays the same at any size: find the real barriers first, fix what training can fix, and give the rest to the people who own it.</p>
       </div>
     </details>
