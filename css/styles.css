@@ -150,20 +150,23 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 500; line-height: 1.05;
 .hero-photo .ph { background: var(--grey-2); height: clamp(380px, 42vw, 520px); overflow: hidden; display: flex; align-items: flex-end; justify-content: center; }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .after-hero { padding-top: clamp(170px, 16vw, 200px); }
-/* Hero fits the first screen: one-line greeting, photo starts near the top and shrinks on short screens */
+/* Hero fits the first screen: one-line greeting, photo starts near the top and shrinks on short screens.
+   The frame keeps the photo's own 720x800 shape, so the photo is never cropped. */
+.hero-photo .ph { aspect-ratio: 720 / 800; width: auto; }
+.hero-photo .ph img { object-fit: contain; }
 .hero-hi { font-size: clamp(2.75rem, 5.4vw, 5rem); line-height: 1.02; }
 @media (min-width: 861px) {
   .hero-hi { white-space: nowrap; }
   .hero-inner { align-items: start; padding-top: clamp(32px, 5vh, 72px); }
   .hero-text { gap: 20px; padding-bottom: clamp(48px, 6vw, 80px); }
   .hero-text .lede { margin-bottom: 4px; }
-  .hero-photo { align-self: start; }
-  .hero-photo .ph { height: clamp(300px, min(42vw, 100vh - 230px), 520px); height: clamp(300px, min(42vw, 100svh - 230px), 520px); }
+  .hero-photo { align-self: start; justify-self: end; width: auto; }
+  .hero-photo .ph { height: clamp(300px, min(46vw, 100vh - 200px), 600px); height: clamp(300px, min(46vw, 100svh - 200px), 600px); }
 }
 @media (max-width: 860px) {
   .hero-inner { grid-template-columns: minmax(0, 1fr); padding-top: 24px; gap: 28px; }
-  .hero-photo { order: -1; margin-bottom: 0; max-width: 300px; width: 100%; padding: 10px; }
-  .hero-photo .ph { height: clamp(240px, min(72vw, 100svh - 330px), 340px); }
+  .hero-photo { order: -1; margin-bottom: 0; justify-self: start; width: auto; padding: 10px; }
+  .hero-photo .ph { height: clamp(260px, min(80vw, 100svh - 330px), 380px); }
   .hero-text { gap: 18px; padding-bottom: 56px; }
   .after-hero { padding-top: clamp(56px, 10vw, 80px); }
 }
