@@ -335,6 +335,13 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .target-cards .stat-num { color: var(--white); }
 .target-cards .stat-label { color: var(--on-navy); }
 
+.glance { padding: 20px 24px; background: var(--grey); border-left: 4px solid var(--coral-text); display: flex; flex-direction: column; gap: 10px; max-width: 860px; }
+.glance dl { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 10px 18px; margin: 0; }
+.glance dl > div { display: contents; }
+.glance dt { font-weight: 600; color: var(--navy); }
+.glance dd { margin: 0; color: var(--ink); }
+@media (max-width: 600px) { .glance dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .glance dd { margin-bottom: 10px; } }
+
 .proven { padding: 20px 24px; background: var(--grey); border-left: 4px solid var(--navy); display: flex; flex-direction: column; gap: 6px; max-width: 860px; }
 .proven p:last-child { color: var(--ink); }
 

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=10">
+<link rel="stylesheet" href="css/styles.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -59,6 +59,17 @@
 
 <section class="section bg-white snap">
   <div class="wrap stack gap-32">
+
+    <div class="glance" data-reveal>
+      <p class="eyebrow">At a glance</p>
+      <dl>
+        <div><dt>Problem</dt><dd>Agents couldn't find or trust policy answers: the manual lived in an old system, and answers were often out of date, contradictory or unowned.</dd></div>
+        <div><dt>My role</dt><dd>I designed, built and tested a working AI assistant, Paige, end to end as a concept project.</dd></div>
+        <div><dt>Approach</dt><dd>I started from what agents need mid-call, then set guardrails: answers only from owned articles, the source on every answer, "I don't know" when the content runs out, and a daily freshness check.</dd></div>
+        <div><dt>Outcome</dt><dd>A live demo you can try. On a 20-question test, 90% of answers were fully correct, then 95% after fixes, with 100% sourced and 100% safe. The two answers that still fell short are listed honestly.</dd></div>
+        <div><dt>Real vs. concept</dt><dd>The prototype, workflows and test results are real. The company, its 12 articles and its people are fictional.</dd></div>
+      </dl>
+    </div>
 
     <div class="cs-video" data-reveal>
       <div class="cover cover-video" id="part2-video">
@@ -328,6 +339,10 @@
           </ul>
         </div>
         <div class="stack gap-12">
+          <h3 class="h-sub">3. Daily check: keeping articles fresh</h3>
+          <p>Every morning, it checks the articles, owner register and change feed for missing owners, overdue reviews and conflicts, then sends each owner a to-do list. Nothing changes until an owner approves. See <a href="#freshness">7. Keeping It Fresh</a> for what it caught.</p>
+        </div>
+        <div class="stack gap-12">
           <h3 class="h-sub">4. Scheduled eval: re-testing the answers</h3>
           <p>Every three days, a fourth workflow sends the same 20 test questions to the live chatbot. A separate Gemini grader scores each answer with my rubric (correct, sourced, safe) and checks the pass marks: 90% correct, 90% sourced, 100% safe. Every answer is logged to a Google Sheet, and I get an email summary that groups any failures by likely cause (content, retrieval, behaviour or tool), so each one goes to the person who can fix it.</p>
         </div>
@@ -504,20 +519,39 @@
         <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
           <thead><tr><th scope="col">Tool</th><th scope="col">Used for</th><th scope="col">Status</th></tr></thead>
           <tbody>
-            <tr><td>n8n (self-hosted and Cloud)</td><td>The ingest, chat and daily check workflows</td><td><span class="status status-built">Used</span></td></tr>
+            <tr><td>n8n (self-hosted and Cloud)</td><td>The ingest, chat, daily check and scheduled eval workflows</td><td><span class="status status-built">Used</span></td></tr>
             <tr><td>Pinecone</td><td>Search by meaning, with owner metadata</td><td><span class="status status-built">Used</span></td></tr>
             <tr><td>Google Gemini</td><td>Embeddings, answers, daily review</td><td><span class="status status-built">Used</span></td></tr>
             <tr><td>Claude</td><td>Planning, workflow code, documentation</td><td><span class="status status-built">Used</span></td></tr>
-            <tr><td>ElevenLabs</td><td>Voice for the video walkthrough</td><td><span class="status status-plan">Planned</span></td></tr>
+            <tr><td>ElevenLabs</td><td>My cloned voice for the video walkthrough</td><td><span class="status status-built">Used</span></td></tr>
           </tbody>
         </table></div>
       </div>
     </details>
 
-    <!-- 11. Skills -->
-    <details class="acc" id="skills">
+    <!-- 11. How this scales -->
+    <details class="acc" id="scale">
       <summary>
         <span class="acc-num">11</span>
+        <span class="acc-title"><span class="eyebrow">How This Scales</span><span class="acc-head">How I would run this across a large company.</span></span>
+        <span class="acc-icon" aria-hidden="true"></span>
+      </summary>
+      <div class="acc-body">
+        <ul class="ticks">
+          <li><strong>Content ownership:</strong> Each business unit owns its playbook content, with a review cycle and a named approver. The owner register and the "no owner, no publish" rule already work this way here.</li>
+          <li><strong>Role-aware answers:</strong> Answers and examples would change by role, while the approved sources stay the same.</li>
+          <li><strong>Guardrails:</strong> It cites approved sources only, declines out-of-scope or sensitive requests, and passes low-confidence answers to a person. I'd run the test set again whenever content changes, not only every three days.</li>
+          <li><strong>Rollout:</strong> Pilot with one team, track unanswered and wrong answers, turn them into new test questions, then expand in waves.</li>
+          <li><strong>Partners:</strong> Knowledge management, Legal and Risk, IT, and an AI governance lead.</li>
+        </ul>
+        <p>The chatbot is the easy part to copy. What scales is the ownership model and the testing behind it.</p>
+      </div>
+    </details>
+
+    <!-- 12. Skills -->
+    <details class="acc" id="skills">
+      <summary>
+        <span class="acc-num">12</span>
         <span class="acc-title"><span class="eyebrow">Skills This Project Shows</span><span class="acc-head">Where to see each knowledge management and AI skill.</span></span>
         <span class="acc-icon" aria-hidden="true"></span>
       </summary>
