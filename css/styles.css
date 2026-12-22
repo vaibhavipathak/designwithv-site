@@ -160,7 +160,7 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 500; line-height: 1.05;
   .hero-inner { align-items: start; padding-top: clamp(32px, 5vh, 72px); }
   .hero-text { gap: 20px; padding-bottom: 40px; }
   .hero-text .lede { margin-bottom: 4px; }
-  .hero-photo { align-self: start; justify-self: end; width: auto; }
+  .hero-photo { align-self: end; justify-self: end; width: auto; }
   .hero-photo .ph { height: clamp(300px, min(38vw, 100vh - 280px), 540px); height: clamp(300px, min(38vw, 100svh - 280px), 540px); }
 }
 @media (max-width: 860px) {
