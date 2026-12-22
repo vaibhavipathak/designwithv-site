@@ -790,3 +790,5 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .journey li { padding-right: 32px; }
 .journey li:not(:last-child)::after { right: 9px; }
 .play-cards .eyebrow { color: var(--coral-light); }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .shots { grid-template-columns: minmax(0, 1fr); } }

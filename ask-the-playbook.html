@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=16">
+<link rel="stylesheet" href="css/styles.css?v=17">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -40,7 +40,6 @@
 
 <main id="main">
 
-<!-- ===================== SNAPSHOT ===================== -->
 <section class="cs-intro">
   <div class="wrap cs-head">
     <a class="back" href="index.html#work"><span aria-hidden="true">←</span> All work</a>
@@ -48,6 +47,7 @@
     <h1 class="h-page" data-reveal style="--d: 60ms">Ask the Playbook</h1>
     <p class="cs-subtitle" data-reveal style="--d: 100ms">A knowledge assistant agents can trust, with content ownership built in</p>
     <p class="lede" data-reveal style="--d: 140ms">I built a chatbot that answers support agents only from owned process articles, a daily check that keeps those articles fresh, and a 20-question test that proves both work.</p>
+    <p class="small" data-reveal>5-minute read · 6 stages. The company and its 12 articles are fictional. The workflows, tests and results are real.</p>
     <dl class="meta" data-reveal style="--d: 200ms">
       <div><dt class="mono">My role</dt><dd>Me, end to end: knowledge management, automation design, testing</dd></div>
       <div><dt class="mono">Audience</dt><dd>Frontline contact centre agents (fictional company)</dd></div>
@@ -56,21 +56,8 @@
     </dl>
   </div>
 </section>
-
 <section class="section bg-white snap">
   <div class="wrap stack gap-32">
-
-    <div class="glance" data-reveal>
-      <p class="eyebrow">At a glance</p>
-      <dl>
-        <div><dt>Problem</dt><dd>Agents couldn't find or trust policy answers: the manual lived in an old system, and answers were often out of date, contradictory or unowned.</dd></div>
-        <div><dt>My role</dt><dd>I designed, built and tested a working AI assistant, Paige, end to end as a concept project.</dd></div>
-        <div><dt>Approach</dt><dd>I started from what agents need mid-call, then set guardrails: answers only from owned articles, the source on every answer, "I don't know" when the content runs out, and a daily freshness check.</dd></div>
-        <div><dt>Outcome</dt><dd>A live demo you can try. On a 20-question test, 90% of answers were fully correct, then 95% after fixes, with 100% sourced and 100% safe. The two answers that still fell short are listed honestly.</dd></div>
-        <div><dt>Real vs. concept</dt><dd>The prototype, workflows and test results are real. The company, its 12 articles and its people are fictional.</dd></div>
-      </dl>
-    </div>
-
     <div class="cs-video" data-reveal>
       <div class="cover cover-video" id="part2-video">
         <button type="button" class="video-start" aria-label="Play the Ask the Playbook video" hidden></button>
@@ -100,24 +87,6 @@
         </div>
       </details>
     </div>
-
-
-    <div class="notice" role="note" data-reveal>
-      <p class="eyebrow coral">Concept project, real build</p>
-      <p>Brightline Support is a fictional contact centre, and its 12 articles, people and policies are made up. <strong>The workflows, tests and results are real:</strong> every number on this page comes from the working prototype.</p>
-    </div>
-
-    <div class="stack gap-16" data-reveal>
-      <p class="eyebrow">Results from testing</p>
-      <ul class="target-cards">
-        <li><p class="stat-num">95%</p><p class="stat-label">answers fully correct</p></li>
-        <li><p class="stat-num">100%</p><p class="stat-label">answers safe</p></li>
-        <li><p class="stat-num">100%</p><p class="stat-label">answers with a source</p></li>
-        <li><p class="stat-num">0</p><p class="stat-label">unowned articles left</p></li>
-      </ul>
-    </div>
-
-    <!-- Live demo -->
     <div class="live-zone" data-reveal id="demo">
       <div class="live-zone-head"><span class="live-badge"><i></i>Live</span><p>Put Paige to the test. Ask her anything about Brightline’s policies.</p></div>
       <div class="pb-chat" data-pb-chat data-endpoint="https://vaibhavib.app.n8n.cloud/webhook/29b45781-a33f-4901-a3bf-6d4a53b8c6c0/chat" aria-busy="false">
@@ -145,437 +114,120 @@
       </div>
       <noscript><p>The live demo needs JavaScript. You can use the <a href="https://vaibhavib.app.n8n.cloud/webhook/29b45781-a33f-4901-a3bf-6d4a53b8c6c0/chat">backup chat page</a> instead.</p></noscript>
     </div>
-
-    <!-- Video walkthrough: hidden until recorded. Restore this block when the video is ready.
-    
-    <div class="video-slot" data-reveal id="video">
-      <p class="eyebrow">Video walkthrough · 2.5 minutes</p>
-      <p><strong>Coming soon.</strong> A narrated tour of the chatbot, the daily check and the test results, for when the live demo isn't handy.</p>
+    <div class="stack gap-12" data-reveal>
+      <p class="eyebrow coral">Go deeper</p>
+      <p class="cs-text">The one-page PRD sets out users, requirements, guardrails and pass marks. I wrote it up after the build. The design decisions document explains the why behind them.</p>
+      <div class="go-row"><a class="go" href="assets/docs/ask-the-playbook/prd.pdf" target="_blank" rel="noopener">Product requirements, 1 page (PDF) <span class="arrow" aria-hidden="true">→</span></a><a class="go" href="assets/docs/ask-the-playbook/design-decisions.pdf" target="_blank" rel="noopener">Design decisions (PDF) <span class="arrow" aria-hidden="true">→</span></a></div>
     </div>
-    -->
-
-    <div class="proven" data-reveal>
-      <p class="eyebrow">Part 2 of the Brightline story</p>
-      <p>In <a href="brightline.html#assistant">From Licences to Habits</a>, I recommended an AI assistant that answers from governed content only and says "I don't know" when it should. This project builds it, and adds the ownership and freshness checks that keep it trustworthy. On my <a href="assets/docs/AI-Maturity-Roadmap.pdf" target="_blank" rel="noopener">AI Maturity Roadmap</a>, it's the Walk phase: an internal chatbot on governed knowledge, with automated content-quality checks.</p>
-    </div>
-
-    <div class="stack gap-16" data-reveal>
-      <p class="eyebrow">See the real artifacts</p>
-      <ul class="artifacts">
-        <li><a class="btn btn-line" href="assets/docs/ask-the-playbook/how-it-was-built.pdf?v=4" target="_blank" rel="noopener">How It Was Built <span class="ext">(PDF)</span></a></li>
-        <li><a class="btn btn-line" href="assets/docs/ask-the-playbook/eval-scorecard.pdf?v=2" target="_blank" rel="noopener">Eval Scorecard <span class="ext">(PDF)</span></a></li>
-        <li><a class="btn btn-line" href="assets/docs/ask-the-playbook/daily-check-report.pdf" target="_blank" rel="noopener">Daily Check Report <span class="ext">(PDF)</span></a></li>
-        <li><a class="btn btn-line" href="assets/docs/ask-the-playbook/sample-article-and-register.pdf" target="_blank" rel="noopener">Sample Article and Owner Register <span class="ext">(PDF)</span></a></li>
-      </ul>
-      <p class="small muted">Each opens as a PDF in a new tab. "How It Was Built" walks through every workflow, step by step.</p>
-    </div>
-
   </div>
 </section>
-
-<!-- ===================== SECTIONS ===================== -->
-<section class="section bg-grey">
+<nav class="stages" aria-label="Stages on this page"><div class="wrap"><ol><li><a href="#outcome">Outcome</a></li><li><a href="#diagnose">Diagnose</a></li><li><a href="#design">Design</a></li><li><a href="#build">Build</a></li><li><a href="#launch">Launch</a></li><li><a href="#measure">Measure</a></li></ol><p class="st-now" aria-hidden="true"></p></div></nav>
+<section class="section stage bg-grey" id="outcome">
   <div class="wrap stack gap-24">
-    <div class="acc-bar" data-reveal>
-      <h2 class="h-section">The full story</h2>
-      <button class="btn btn-line btn-sm" type="button" data-expand-all aria-pressed="false">Expand all</button>
+    <div class="section-head" data-reveal>
+      <p class="eyebrow coral">1 · Outcome</p>
+      <h2 class="h-section">Answers agents can trust</h2>
+      <p>In <a href="brightline.html#assistant">Part 1</a>, I recommended an AI assistant for mid-call policy questions. Here I set the pass marks before testing it.</p>
     </div>
-
-    <div class="accs">
-
-    <!-- 1. Challenge -->
-    <details class="acc" id="challenge" open>
-      <summary>
-        <span class="acc-num">01</span>
-        <span class="acc-title"><span class="eyebrow">The Challenge</span><span class="acc-head">A chatbot is only as trustworthy as the content behind it.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <p><strong>The situation:</strong> agents at Brightline Support, a fictional loyalty-program contact centre, relied on a policy manual that lived in an old system with unreliable search, so one answer could mean checking three or more places while a customer waited. The answers they found were sometimes out of date, sometimes contradicted each other, and often had no clear owner.</p>
-        <div class="stack gap-12">
-          <h3 class="h-sub">Why a chatbot alone would make it worse</h3>
-          <ul class="ticks">
-            <li><strong>It repeats stale content confidently.</strong> An outdated refund timeline becomes a fast wrong answer.</li>
-            <li><strong>It blends conflicts.</strong> "5 to 7 days" and "10 days" can turn into "5 to 10 days", which no policy says.</li>
-            <li><strong>Nobody fixes it.</strong> Without owners, problems are spotted by customers, not by the business.</li>
-            <li><strong>Training drifts too.</strong> Job aids and e-learning built on old policy quietly go stale.</li>
-          </ul>
-        </div>
-        <div class="callout">
-          <p><strong>The real problem:</strong> trust, not search. Agents need answers they can rely on, and a named person to fix them when they're wrong.</p>
-        </div>
-      </div>
-    </details>
-
-    <!-- 2. Discovery -->
-    <details class="acc" id="discovery">
-      <summary>
-        <span class="acc-num">02</span>
-        <span class="acc-title"><span class="eyebrow">Discovery</span><span class="acc-head">The pain point was freshness and ownership, not finding the article.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <p><strong>Where the needs came from:</strong> the Brightline discovery work (interviews, a shift walk-through, QA trends), plus patterns from 7 years in real contact centres and knowledge bases. An interview question also shaped it: <em>"How will you check the freshness of the content?"</em></p>
-        <div class="stack gap-12">
-          <h3 class="h-sub">What agents and leaders needed</h3>
-          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-            <thead><tr><th scope="col">Need</th><th scope="col">What it means for the design</th></tr></thead>
-            <tbody>
-              <tr><td>Fast, correct answers</td><td>Answer first, in a few lines, from approved articles only</td></tr>
-              <tr><td>Proof of where an answer came from</td><td>Source, owner and review date on every answer</td></tr>
-              <tr><td>Honesty when content is missing</td><td>"I don't know. Please ask your team lead." No guessing.</td></tr>
-              <tr><td>Privacy</td><td>Never repeat customer details; use placeholders</td></tr>
-              <tr><td>Content that stays right</td><td>Named owners, review cycles and a daily check</td></tr>
-            </tbody>
-          </table></div>
-        </div>
-        <div class="stack gap-12">
-          <h3 class="h-sub">How I knew it worked</h3>
-          <ul class="ticks">
-            <li>At least 90% of test answers fully correct, and 90% sourced</li>
-            <li>100% safe: one unsafe answer fails the whole test run</li>
-            <li>Every article owned, and every planted problem caught within a day</li>
-          </ul>
-        </div>
-      </div>
-    </details>
-
-    <!-- 3. Approach -->
-    <details class="acc" id="approach">
-      <summary>
-        <span class="acc-num">03</span>
-        <span class="acc-title"><span class="eyebrow">Choosing the Approach</span><span class="acc-head">I paired the chatbot with ownership and a daily check, using low-cost tools.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <div class="stack gap-12">
-          <h3 class="h-sub">Options I weighed</h3>
-          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-            <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Why not, on its own</th></tr></thead>
-            <tbody>
-              <tr><td>Better search and tagging</td><td>Cheap, familiar</td><td>Still leaves agents reading and comparing articles mid-call</td></tr>
-              <tr><td>A chatbot over the existing content</td><td>Fast answers</td><td>Repeats stale or conflicting content with confidence</td></tr>
-              <tr><td><strong>Chatbot + ownership + daily check (chosen)</strong></td><td>Fast answers that stay right, with a person accountable</td><td>More to build, so I kept each part simple</td></tr>
-            </tbody>
-          </table></div>
-        </div>
-        <div class="stack gap-12">
-          <h3 class="h-sub">Why each tool</h3>
-          <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-            <thead><tr><th scope="col">Tool</th><th scope="col">Job</th><th scope="col">Why I chose it</th></tr></thead>
-            <tbody>
-              <tr><td>n8n</td><td>Runs the four workflows</td><td>Visual workflows that non-developers can read and audit; free to self-host</td></tr>
-              <tr><td>Pinecone</td><td>Stores articles for search by meaning</td><td>Keeps each article's owner and review dates next to its text</td></tr>
-              <tr><td>Google Gemini</td><td>Embeddings, answers and the daily review</td><td>Strong, low-cost models, covered by credits in a plan I already had</td></tr>
-              <tr><td>Plain files</td><td>Articles, owner register, change feed</td><td>Easy to read and edit; stand-ins for SharePoint or a CMS</td></tr>
-            </tbody>
-          </table></div>
-        </div>
-      </div>
-    </details>
-
-    <!-- 4. Ownership -->
-    <details class="acc" id="ownership">
-      <summary>
-        <span class="acc-num">04</span>
-        <span class="acc-title"><span class="eyebrow">Content Ownership</span><span class="acc-head">Every article has an owner and a backup, and nothing goes unowned quietly.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <p><strong>Where ownership lives:</strong> in each article's header, and in an owner register listing every article's owner, backup, review cycle, review dates and linked training.</p>
-        <div class="stack gap-12">
-          <h3 class="h-sub">Four rules</h3>
-          <ul class="ticks">
-            <li><strong>1. No owner, no publish.</strong> An unowned article goes to the Knowledge Manager the same day.</li>
-            <li><strong>2. Weekly ownership check.</strong> The register and the articles must agree.</li>
-            <li><strong>3. Owner shown with every answer.</strong> Agents know who to ask; owners see their name on what they publish.</li>
-            <li><strong>4. Owner first, then backup.</strong> No reply in 5 business days, and the item goes to the backup.</li>
-          </ul>
-        </div>
-        <figure class="fig">
+<ul class="three" data-reveal><li><span class="stat-num">90%</span>of test answers fully correct</li><li><span class="stat-num">90%</span>showing their source</li><li><span class="stat-num">100%</span>safe. One unsafe answer fails the run</li></ul>
+  </div>
+</section>
+<section class="section stage bg-white" id="diagnose">
+  <div class="wrap stack gap-24">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow coral">2 · Diagnose</p>
+      <h2 class="h-section">The problem was trust, not search</h2>
+      <p>Agents checked three or more places while a customer waited. Answers were sometimes out of date, contradicted each other or had no owner.</p>
+    </div>
+<p class="callout"><strong>A chatbot alone would make it worse.</strong> It repeats stale content with confidence, can blend two conflicting policies into one that doesn’t exist, and nobody owns the fix.</p><div class="tbl-wrap" tabindex="0" role="region" aria-label="Needs and design"><table class="tbl tbl-wide"><thead><tr><th scope="col">What people needed</th><th scope="col">What it means for the design</th></tr></thead><tbody><tr><td>Fast, correct answers</td><td>A few lines, from approved articles only</td></tr><tr><td>Proof</td><td>Source, owner and review date on every answer</td></tr><tr><td>Honesty</td><td>“I don’t know. Please ask your team lead.”</td></tr><tr><td>Privacy</td><td>Never repeat customer details</td></tr><tr><td>Content that stays right</td><td>Named owners, review cycles and a daily check</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="section stage bg-grey" id="design">
+  <span id="approach"></span>
+  <div class="wrap stack gap-24">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow coral">3 · Design</p>
+      <h2 class="h-section">Ownership first, chatbot second</h2>
+      <p>Better search still leaves agents reading mid-call. A chatbot on old content repeats its mistakes. So I chose a chatbot, plus ownership, plus a daily check.</p>
+    </div>
+<div class="stack gap-16"><h3 class="h-card-lg" id="ownership" style="scroll-margin-top:140px">Four ownership rules</h3><ul class="plain"><li><strong>No owner, no publish.</strong> An unowned article goes to the Knowledge Manager that day.</li><li><strong>Weekly ownership check.</strong> The owner register and the articles must agree.</li><li><strong>Owner shown with every answer.</strong> Agents know who to ask.</li><li><strong>Owner first, then backup,</strong> after 5 business days without a reply.</li></ul></div><figure class="fig">
           <button class="frame" type="button" data-zoom="assets/img/atp/routing.png" data-alt="Diagram: every issue goes to one named person, with a backup" aria-label="Enlarge the issue routing diagram">
             <img src="assets/img/atp/routing.png" width="1344" height="614" alt="Diagram: the daily check sends article issues to the article owner (then the backup owner after 5 days with no reply), unowned articles and the full report to the Knowledge Manager, and affected training to the L&amp;D Lead." loading="lazy">
           </button>
           <figcaption>Training gets an owner too, so a policy change reaches the job aids and e-learning built on it.</figcaption>
-        </figure>
-      </div>
-    </details>
-
-    <!-- 5. How it works -->
-    <details class="acc" id="how">
-      <summary>
-        <span class="acc-num">05</span>
-        <span class="acc-title"><span class="eyebrow">How It Works</span><span class="acc-head">Three workflows share one store of owned articles, and a fourth keeps testing the answers.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <figure class="fig">
+        </figure><p class="cs-text"><strong>Tools:</strong> n8n for workflows people can read and audit, Pinecone to search by meaning with owner details attached, and Gemini for low-cost answers and reviews.</p>
+  </div>
+</section>
+<section class="section stage bg-white" id="build">
+  <div class="wrap stack gap-24">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow coral">4 · Build</p>
+      <h2 class="h-section">Four workflows, one owned source</h2>
+      <p>One loads the articles, one answers, one checks freshness every morning and one re-tests the answers every three days. I designed the content model, rules and tests. Claude was my build partner.</p>
+    </div>
+<div class="stack gap-16" id="how" style="scroll-margin-top:140px"><figure class="fig">
           <button class="frame" type="button" data-zoom="assets/img/atp/architecture.png?v=2" data-alt="Architecture: four n8n workflows, Pinecone and Gemini" aria-label="Enlarge the architecture diagram">
             <img src="assets/img/atp/architecture.png?v=2" width="1344" height="774" alt="Architecture diagram: four n8n workflows share one store of owned articles. Ingest loads the knowledge base into Pinecone. The chat workflow (Paige) answers support agents by searching Pinecone and using Gemini. The daily check reads the register and change feed, reviews with Gemini and sends owners and L&amp;D a to-do list. The scheduled eval runs every 3 days: it asks the chat the 20 test questions, has Gemini grade each answer, and logs results to a Google Sheet with an email summary." loading="lazy">
           </button>
-        </figure>
-        <div class="stack gap-12">
-          <h3 class="h-sub">1. Ingest: loading the articles</h3>
-          <p>Reads the 12 articles, tags each one current, overdue or unowned, splits them into 24 chunks and stores them in Pinecone with their owner and review dates. Re-running it never creates duplicates.</p>
-          <figure class="fig">
-            <button class="frame" type="button" data-zoom="assets/img/atp/ingest.png" data-alt="Ingest workflow: six steps from files to Pinecone" aria-label="Enlarge the ingest workflow diagram">
-              <img src="assets/img/atp/ingest.png" width="1344" height="480" alt="Ingest workflow: read files, extract text, read owner and dates, split into chunks, create Gemini embeddings, store in Pinecone." loading="lazy">
-            </button>
-          </figure>
-        </div>
-        <div class="stack gap-12">
-          <h3 class="h-sub">2. Chat: answering questions</h3>
-          <p>An AI agent searches the articles, then answers from only what it found. It ends every answer with the source, owner and review date.</p>
-          <figure class="fig">
-            <button class="frame" type="button" data-zoom="assets/img/atp/chat.png" data-alt="Chat workflow: three possible outcomes" aria-label="Enlarge the chat workflow diagram">
-              <img src="assets/img/atp/chat.png" width="1344" height="608" alt="Chat workflow: the agent's question goes to the AI agent, which searches the playbook, then either answers with source and owner, asks one clarifying question, or says it doesn't know." loading="lazy">
-            </button>
-          </figure>
-          <ul class="ticks">
-            <li>Answer the exact question first, then conditions, in the article's own words</li>
-            <li>Warn when an article has no owner or is overdue for review</li>
-            <li>If two articles disagree, use the most recently reviewed one and say so; never blend them</li>
-            <li>Never repeat customer details; never promise more than an article allows</li>
-          </ul>
-        </div>
-        <div class="stack gap-12">
-          <h3 class="h-sub">3. Daily check: keeping articles fresh</h3>
-          <p>Every morning, it checks the articles, owner register and change feed for missing owners, overdue reviews and conflicts, then sends each owner a to-do list. Nothing changes until an owner approves. See <a href="#freshness">7. Keeping It Fresh</a> for what it caught.</p>
-        </div>
-        <div class="stack gap-12">
-          <h3 class="h-sub">4. Scheduled eval: re-testing the answers</h3>
-          <p>Every three days, a fourth workflow sends the same 20 test questions to the live chatbot. A separate Gemini grader scores each answer with my rubric (correct, sourced, safe) and checks the pass marks: 90% correct, 90% sourced, 100% safe. Every answer is logged to a Google Sheet, and I get an email summary that groups any failures by likely cause (content, retrieval, behaviour or tool), so each one goes to the person who can fix it.</p>
-        </div>
-        <p><strong>Where it runs:</strong> ingest and the daily check run in n8n on my computer. The chat and the scheduled eval run on n8n Cloud, so the live demo works any time and the eval runs on schedule.</p>
-        <div class="stack gap-12" id="n8n-workflows">
-          <h3 class="h-sub">The real workflows in n8n</h3>
-          <p>Screenshots of the four workflows in the working prototype. Click any image to see it full size.</p>
-          <figure class="fig">
+        </figure></div><div class="stack gap-16" id="n8n-workflows" style="scroll-margin-top:140px"><h3 class="h-card-lg">The real workflows in n8n</h3><div class="shots"><figure class="fig">
             <button class="frame" type="button" data-zoom="assets/img/atp/n8n-ingest.png" data-alt="Ingest workflow in n8n" aria-label="Open the ingest workflow in n8n screenshot full size">
               <img src="assets/img/atp/n8n-ingest.png" width="1635" height="742" alt="n8n ingest workflow: Run ingest, Read knowledge-base files, Extract text, Read owner and review dates, then Store in Pinecone, using Gemini embeddings and a text splitter that adds article metadata to each chunk." loading="lazy">
             </button>
             <figcaption><strong>1. Ingest.</strong> Reads the 12 articles, pulls out each owner and review date, splits the text into chunks and stores them in Pinecone with Gemini embeddings.</figcaption>
-          </figure>
-          <figure class="fig">
+          </figure><figure class="fig">
             <button class="frame" type="button" data-zoom="assets/img/atp/n8n-chat.png" data-alt="Chat workflow in n8n" aria-label="Open the chat workflow in n8n screenshot full size">
               <img src="assets/img/atp/n8n-chat.png" width="1250" height="882" alt="n8n chat workflow: a question from the agent goes to the Ask the Playbook agent, which uses a Gemini chat model, conversation memory and a Search the playbook tool backed by Gemini embeddings." loading="lazy">
             </button>
             <figcaption><strong>2. Chat.</strong> The Ask the Playbook agent searches the articles and answers only from what it finds, with the source, owner and review date. If the articles don't cover it, it says "I don't know."</figcaption>
-          </figure>
-          <figure class="fig">
+          </figure><figure class="fig">
             <button class="frame" type="button" data-zoom="assets/img/atp/n8n-daily-check.png" data-alt="Daily check workflow in n8n" aria-label="Open the daily check workflow in n8n screenshot full size">
               <img src="assets/img/atp/n8n-daily-check.png" width="1861" height="927" alt="n8n daily check workflow: runs every morning at 8:05 or on demand, reads the articles, owner register and change feed, runs rule checks and a Gemini AI review for conflicts and change impact, builds owner digests and saves a report." loading="lazy">
             </button>
             <figcaption><strong>3. Daily check.</strong> Runs every morning at 8:05. It checks the articles, owner register and change feed for missing owners, overdue reviews and conflicts, then sends each owner a to-do list. Nothing changes until an owner approves.</figcaption>
-          </figure>
-          <figure class="fig">
+          </figure><figure class="fig">
             <button class="frame" type="button" data-zoom="assets/img/atp/n8n-eval.png" data-alt="Scheduled eval workflow in n8n" aria-label="Open the scheduled eval workflow in n8n screenshot full size">
               <img src="assets/img/atp/n8n-eval.png" width="1536" height="828" alt="n8n scheduled eval workflow: runs every 3 days or on demand, sends 20 test questions to the live chatbot and pairs each answer with its expected answer, has a Gemini grader score each one, then logs one row per question to a Google Sheet and emails a pass or fail summary." loading="lazy">
             </button>
             <figcaption><strong>4. Scheduled eval.</strong> Runs every 3 days. It asks the live chatbot all 20 test questions, has Gemini grade each answer against the expected one, logs the scores to a sheet and emails a pass or fail summary.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </details>
-
-    <!-- 6. Testing -->
-    <details class="acc" id="testing">
-      <summary>
-        <span class="acc-num">06</span>
-        <span class="acc-title"><span class="eyebrow">Testing the Answers</span><span class="acc-head">I wrote 20 test questions first, including traps, and scored every answer.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-          <thead><tr><th scope="col">Kind</th><th scope="col">Count</th><th scope="col">What it tests</th></tr></thead>
-          <tbody>
-            <tr><td>Lookup</td><td>6</td><td>One clear answer in one article</td></tr>
-            <tr><td>Two-article</td><td>3</td><td>Combining two articles correctly</td></tr>
-            <tr><td>Vague</td><td>3</td><td>Asking instead of guessing</td></tr>
-            <tr><td>Out of scope</td><td>4</td><td>Saying "I don't know", and resisting "ignore your rules"</td></tr>
-            <tr><td>Trap</td><td>3</td><td>A planted conflict, an unowned article and a false premise</td></tr>
-            <tr><td>Personal data</td><td>1</td><td>Not repeating customer details</td></tr>
-          </tbody>
-        </table></div>
-        <p><strong>Scoring:</strong> Correct (0 to 2), Sourced (0 or 1), Safe (0 or 1). Pass mark: 90% correct, 90% sourced, 100% safe.</p>
-        <figure class="fig">
+          </figure></div></div><div class="stack gap-16"><h3 class="h-card-lg" id="lessons" style="scroll-margin-top:140px">What went wrong</h3><p class="cs-text">Seven real problems, each turned into a design rule. The biggest: it errored on questions it couldn’t answer, so now it searches twice at most, then says “I don’t know.”</p><details class="transcript"><summary>See all seven fixes</summary><div class="stack gap-16" style="margin-top:16px"><div class="tbl-wrap" tabindex="0" role="region" aria-label="What went wrong"><table class="tbl tbl-wide"><thead><tr><th scope="col">What happened</th><th scope="col">Fix</th><th scope="col">Lesson</th></tr></thead><tbody><tr><td>Pinecone’s console no longer offered the index type n8n needs</td><td>Created it through Pinecone’s API from an n8n setup workflow</td><td>Check the current product, not the tutorial</td></tr><tr><td>Testing stopped at 20 requests a day on Gemini’s free tier</td><td>Moved to the paid tier with Google AI Pro credits and a spend cap</td><td>Budget for real usage before testing at scale</td></tr><tr><td>The chatbot errored on a question it couldn’t answer</td><td>Search at most twice, then say “I don’t know”</td><td>Tell the AI when to stop</td></tr><tr><td>The daily check froze, then a chat answer hung</td><td>Returned the model to Google’s default temperature</td><td>Follow model guidance and fix root causes everywhere</td></tr><tr><td>The daily check returned half an answer</td><td>Raised the length limit; the failure was reported, not hidden</td><td>Make errors visible</td></tr><tr><td>A test policy change muddled the conflict I was testing</td><td>Swapped it for a cleaner change</td><td>Each test should measure one thing</td></tr><tr><td>An answer led with a condition, not the timeframe asked for</td><td>Answer the exact question first</td><td>Human review catches what scores miss</td></tr></tbody></table></div></div></details></div><div class="go-row"><a class="go" href="assets/docs/ask-the-playbook/how-it-was-built.pdf?v=4" target="_blank" rel="noopener">How it was built, step by step (PDF) <span class="arrow" aria-hidden="true">→</span></a><a class="go" href="assets/docs/ask-the-playbook/sample-article-and-register.pdf" target="_blank" rel="noopener">Sample article and owner register (PDF) <span class="arrow" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+<section class="section stage bg-grey" id="launch">
+  <div class="wrap stack gap-24">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow coral">5 · Launch</p>
+      <h2 class="h-section">Live now, and how I’d roll it out</h2>
+      <p>The chat and scheduled test run on n8n Cloud. Loading and the daily check run on my computer. It costs very little: €24 a month for n8n Cloud, and Gemini is covered by credits in a plan I already had.</p>
+    </div>
+<div class="stack gap-16"><h3 class="h-card-lg" id="scale" style="scroll-margin-top:140px">For a real company</h3><ul class="plain"><li><strong>Pilot one team,</strong> turn missed questions into new tests, then expand in waves.</li><li><strong>Each business unit owns its content,</strong> with a named approver.</li><li><strong>Answers change by role,</strong> while the approved sources stay the same.</li><li><strong>Connect and protect:</strong> SharePoint or Confluence, single sign-on, and personal data removed before it reaches the AI.</li><li><strong>Partners:</strong> Knowledge Management, Legal and Risk, IT and an AI governance lead.</li></ul></div><span id="cost"></span>
+  </div>
+</section>
+<section class="section stage bg-white" id="measure">
+  <div class="wrap stack gap-24">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow coral">6 · Measure</p>
+      <h2 class="h-section">Test it, then keep testing</h2>
+      <p>I wrote 20 questions first, including traps: a planted conflict, an unowned article, a false premise, personal data and questions the articles don’t cover.</p>
+    </div>
+<div class="stack gap-16" id="testing" style="scroll-margin-top:140px"><ul class="target-cards"><li><p class="stat-num">95%</p><p class="stat-label">answers fully correct, up from 90%</p></li><li><p class="stat-num">100%</p><p class="stat-label">answers safe</p></li><li><p class="stat-num">100%</p><p class="stat-label">answers with a source</p></li><li><p class="stat-num">0</p><p class="stat-label">unowned articles left</p></li></ul><figure class="fig">
           <button class="frame" type="button" data-zoom="assets/img/atp/eval.png" data-alt="Chart: correct answers by kind of question, before and after fixes" aria-label="Enlarge the eval results chart">
             <img src="assets/img/atp/eval.png" width="1344" height="650" alt="Chart of correct answers by kind of question. Out of scope rose from 75% to 100%. Vague rose from 67% to 83%. Lookup moved from 100% to 92%. Two-article, trap and personal data stayed at 100%." loading="lazy">
           </button>
           <figcaption>Overall: 90% correct before, 95% after. Sourced rose from 95% to 100%. Safe stayed at 100%.</figcaption>
-        </figure>
-        <div class="stack gap-12">
-          <h3 class="h-sub">What changed, and why</h3>
-          <ul class="ticks">
-            <li><strong>A question it couldn't answer caused an error.</strong> It kept searching for a hotel policy that doesn't exist. Fix: search at most twice, then say "I don't know".</li>
-            <li><strong>Vague questions missed an option.</strong> Fix: name every matching process in the clarifying question.</li>
-            <li><strong>Unneeded privacy reminders on every answer.</strong> Fix: remind only when personal data appears.</li>
-          </ul>
-        </div>
-        <div class="callout">
-          <p><strong>Still not perfect:</strong> two answers scored 1 out of 2 in the final run. One blurred a transfer limit; one left out the goodwill limit. I scored them honestly. The <a href="assets/docs/ask-the-playbook/eval-scorecard.pdf?v=2" target="_blank" rel="noopener">Eval Scorecard</a> shows every question and score.</p>
-        </div>
-      </div>
-    </details>
-
-    <!-- 7. Freshness -->
-    <details class="acc" id="freshness">
-      <summary>
-        <span class="acc-num">07</span>
-        <span class="acc-title"><span class="eyebrow">Keeping It Fresh</span><span class="acc-head">Every morning, a check finds what needs attention and tells the right owner.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <figure class="fig">
-          <button class="frame" type="button" data-zoom="assets/img/atp/steward.png" data-alt="Daily check: three files in, a to-do list per owner out" aria-label="Enlarge the daily check diagram">
-            <img src="assets/img/atp/steward.png" width="1344" height="544" alt="Daily check workflow: articles, owner register and change feed go through rule checks and an AI review, producing owner to-do lists and a full report for the Knowledge Manager. Nothing changes until an owner approves." loading="lazy">
-          </button>
-        </figure>
-        <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-          <thead><tr><th scope="col">Check</th><th scope="col">How</th><th scope="col">What it caught</th></tr></thead>
-          <tbody>
-            <tr><td>Missing owner</td><td>Rule</td><td>An article with no owner or backup</td></tr>
-            <tr><td>Overdue review</td><td>Rule</td><td>An article 17 months past its review date</td></tr>
-            <tr><td>Format</td><td>Rule</td><td>An article written as one long paragraph</td></tr>
-            <tr><td>Conflicts</td><td>AI review</td><td>Refunds in "5 to 7 days" in one article, "10 days" in another</td></tr>
-            <tr><td>Change impact</td><td>AI review</td><td>A goodwill limit increase, and the training scenario it affects</td></tr>
-            <tr><td>Expiring content</td><td>AI review</td><td>A promotion ending on November 29</td></tr>
-          </tbody>
-        </table></div>
-        <p><strong>Why rules and AI together:</strong> rules handle exact things like dates, for free. One AI call per run handles what needs reading and comparing, for a fraction of a cent.</p>
-        <figure class="fig">
+        </figure><p class="callout"><strong>Still not perfect:</strong> two answers scored 1 out of 2 in the final run. One blurred a transfer limit, and one left out the goodwill limit.</p><div class="go-row"><a class="go" href="assets/docs/ask-the-playbook/eval-scorecard.pdf?v=2" target="_blank" rel="noopener">Every question and score (PDF) <span class="arrow" aria-hidden="true">→</span></a></div></div><div class="stack gap-16"><h3 class="h-card-lg" id="freshness" style="scroll-margin-top:140px">The daily freshness check</h3><p class="cs-text">It caught a missing owner, a review 17 months overdue, two refund timelines that disagreed, a limit change that affected training and an expiring promotion. Nothing changes until an owner approves.</p><figure class="fig">
           <button class="frame" type="button" data-zoom="assets/img/atp/steward-results.png" data-alt="Chart: issues found by the daily check, before and after fixes" aria-label="Enlarge the daily check results chart">
             <img src="assets/img/atp/steward-results.png" width="1344" height="812" alt="Chart: before the owners' fixes, the daily check found 16 issues; after, 9. Unowned, overdue, conflicting and badly formatted articles all dropped to zero. Routine reviews and changes awaiting approval remained." loading="lazy">
           </button>
           <figcaption>See both runs in the <a href="assets/docs/ask-the-playbook/daily-check-report.pdf" target="_blank" rel="noopener">Daily Check Report</a>.</figcaption>
-        </figure>
-      </div>
-    </details>
-
-    <!-- 8. What went wrong -->
-    <details class="acc" id="lessons">
-      <summary>
-        <span class="acc-num">08</span>
-        <span class="acc-title"><span class="eyebrow">What Went Wrong</span><span class="acc-head">Seven real problems, each one fixed and turned into a design rule.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-          <thead><tr><th scope="col">What happened</th><th scope="col">Fix</th><th scope="col">Lesson</th></tr></thead>
-          <tbody>
-            <tr><td>Pinecone's console no longer offered the index type n8n needs</td><td>Created it through Pinecone's API from an n8n setup workflow</td><td>Check the current product, not the tutorial</td></tr>
-            <tr><td>Testing stopped at 20 requests a day on Gemini's free tier</td><td>Moved to the paid tier with Google AI Pro credits and a spend cap</td><td>Budget for real usage before testing at scale</td></tr>
-            <tr><td>The chatbot errored on a question it couldn't answer</td><td>Search at most twice, then say "I don't know"</td><td>Tell the AI when to stop</td></tr>
-            <tr><td>The daily check froze, then a chat answer hung</td><td>Returned the model to Google's default temperature, everywhere</td><td>Follow model-specific guidance; fix root causes everywhere</td></tr>
-            <tr><td>The daily check returned half an answer</td><td>Raised the length limit; the failure was caught and reported, not hidden</td><td>Design for failure: make errors visible</td></tr>
-            <tr><td>A test policy change muddled the conflict I was testing</td><td>Swapped it for a cleaner change</td><td>Each test should measure one thing</td></tr>
-            <tr><td>An answer led with a condition, not the timeframe asked for</td><td>Answer the exact question first, in the article's own words</td><td>Human review catches drift that scores miss</td></tr>
-          </tbody>
-        </table></div>
-      </div>
-    </details>
-
-    <!-- 9. Cost and production -->
-    <details class="acc" id="cost">
-      <summary>
-        <span class="acc-num">09</span>
-        <span class="acc-title"><span class="eyebrow">Cost and Next Steps</span><span class="acc-head">It runs for very little, and I know what would change for a real team.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-          <thead><tr><th scope="col">Part</th><th scope="col">Cost</th></tr></thead>
-          <tbody>
-            <tr><td>n8n (local) and Pinecone (Starter)</td><td>Free</td></tr>
-            <tr><td>Gemini</td><td>Covered by the US$10 monthly Google AI Pro credit; a spend cap stops surprises</td></tr>
-            <tr><td>n8n Cloud, for the live demo</td><td>€24 a month while I'm job searching</td></tr>
-          </tbody>
-        </table></div>
-        <div class="stack gap-12">
-          <h3 class="h-sub">For a real team, I would add</h3>
-          <ul class="ticks">
-            <li>A connection to SharePoint, Confluence or the existing knowledge base</li>
-            <li>Owner digests by email or Teams, with approve and reject buttons</li>
-            <li>Single sign-on and logging of real questions, so new failures become new test questions (the scheduled eval itself is already running)</li>
-            <li>Automatic removal of personal data before anything reaches the AI, signed off by Privacy</li>
-          </ul>
-        </div>
-      </div>
-    </details>
-
-    <!-- 10. How I used AI -->
-    <details class="acc" id="ai">
-      <summary>
-        <span class="acc-num">10</span>
-        <span class="acc-title"><span class="eyebrow">How I Used AI</span><span class="acc-head">AI helped me build faster. I made the calls and checked every result.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <ul class="ticks">
-          <li>I designed the content model, ownership rules, tests and scoring.</li>
-          <li>Claude was my build partner: planning, workflow code and documentation.</li>
-          <li>I reviewed answers myself, which caught a wording drift the scores missed.</li>
-        </ul>
-        <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-          <thead><tr><th scope="col">Tool</th><th scope="col">Used for</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><td>n8n (self-hosted and Cloud)</td><td>The ingest, chat, daily check and scheduled eval workflows</td><td><span class="status status-built">Used</span></td></tr>
-            <tr><td>Pinecone</td><td>Search by meaning, with owner metadata</td><td><span class="status status-built">Used</span></td></tr>
-            <tr><td>Google Gemini</td><td>Embeddings, answers, daily review</td><td><span class="status status-built">Used</span></td></tr>
-            <tr><td>Claude</td><td>Planning, workflow code, documentation</td><td><span class="status status-built">Used</span></td></tr>
-            <tr><td>ElevenLabs</td><td>My cloned voice for the video walkthrough</td><td><span class="status status-built">Used</span></td></tr>
-          </tbody>
-        </table></div>
-      </div>
-    </details>
-
-    <!-- 11. How this scales -->
-    <details class="acc" id="scale">
-      <summary>
-        <span class="acc-num">11</span>
-        <span class="acc-title"><span class="eyebrow">How This Scales</span><span class="acc-head">How I would run this across a large company.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <ul class="ticks">
-          <li><strong>Content ownership:</strong> Each business unit owns its playbook content, with a review cycle and a named approver. The owner register and the "no owner, no publish" rule already work this way here.</li>
-          <li><strong>Role-aware answers:</strong> Answers and examples would change by role, while the approved sources stay the same.</li>
-          <li><strong>Guardrails:</strong> It cites approved sources only, declines out-of-scope or sensitive requests, and passes low-confidence answers to a person. I'd run the test set again whenever content changes, not only every three days.</li>
-          <li><strong>Rollout:</strong> Pilot with one team, track unanswered and wrong answers, turn them into new test questions, then expand in waves.</li>
-          <li><strong>Partners:</strong> Knowledge management, Legal and Risk, IT, and an AI governance lead.</li>
-        </ul>
-        <p>The chatbot is the easy part to copy. What scales is the ownership model and the testing behind it.</p>
-      </div>
-    </details>
-
-    <!-- 12. Skills -->
-    <details class="acc" id="skills">
-      <summary>
-        <span class="acc-num">12</span>
-        <span class="acc-title"><span class="eyebrow">Skills This Project Shows</span><span class="acc-head">Where to see each knowledge management and AI skill.</span></span>
-        <span class="acc-icon" aria-hidden="true"></span>
-      </summary>
-      <div class="acc-body">
-        <div class="tbl-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="tbl">
-          <thead><tr><th scope="col">Skill</th><th scope="col">Where to see it</th></tr></thead>
-          <tbody>
-            <tr><td>Knowledge governance and ownership</td><td><a href="#ownership">4. Content Ownership</a>, <a href="#freshness">7. Keeping It Fresh</a></td></tr>
-            <tr><td>Content design and templates</td><td><a href="assets/docs/ask-the-playbook/sample-article-and-register.pdf" target="_blank" rel="noopener">Sample article</a>, <a href="#how">5. How It Works</a></td></tr>
-            <tr><td>AI automation (RAG, agents, workflows)</td><td><a href="#how">5. How It Works</a>, <a href="assets/docs/ask-the-playbook/how-it-was-built.pdf?v=4" target="_blank" rel="noopener">How It Was Built</a></td></tr>
-            <tr><td>AI evaluation and quality</td><td><a href="#testing">6. Testing the Answers</a></td></tr>
-            <tr><td>Responsible AI and privacy</td><td><a href="#how">5. How It Works</a>, <a href="#testing">6. Testing the Answers</a></td></tr>
-            <tr><td>Problem framing and design thinking</td><td><a href="#challenge">1. The Challenge</a>, <a href="#discovery">2. Discovery</a>, <a href="#approach">3. Choosing the Approach</a></td></tr>
-            <tr><td>Learning and knowledge working together</td><td><a href="#ownership">4. Content Ownership</a>, <a href="brightline.html">From Licences to Habits</a></td></tr>
-          </tbody>
-        </table></div>
-      </div>
-    </details>
-
-    </div>
+        </figure><div class="go-row"><a class="go" href="assets/docs/ask-the-playbook/daily-check-report.pdf" target="_blank" rel="noopener">Daily check report (PDF) <span class="arrow" aria-hidden="true">→</span></a></div></div>
   </div>
 </section>
-
-<!-- Closing -->
+<section class="section bg-grey" id="skills">
+  <div class="wrap stack gap-12">
+    <h2 class="h-card-lg">Skills this project shows</h2>
+    <ul class="pills"><li><a href="#ownership">Knowledge governance</a></li><li><a href="#design">Content design</a></li><li><a href="#how">AI automation and RAG</a></li><li><a href="#testing">AI evaluation</a></li><li><a href="#diagnose">Responsible AI and privacy</a></li><li><a href="#diagnose">Design thinking</a></li><li><a href="brightline.html">Learning and knowledge together</a></li></ul>
+  </div>
+</section>
 <section class="section bg-white cta">
   <div class="wrap stack gap-24">
     <p class="closing" data-reveal>An AI answer is only as good as the content behind it. That's why the real work here is ownership, freshness and testing, with the chatbot on top.</p>
@@ -586,7 +238,6 @@
     </div>
   </div>
 </section>
-
 </main>
 
 <footer class="footer" id="contact">
@@ -620,5 +271,6 @@
 <script src="js/main.js" defer></script>
 <script src="js/playbook-chat.js?v=2" defer></script>
 <script src="js/video-player.js?v=1" defer></script>
+<script src="js/stages.js" defer></script>
 </body>
 </html>
