@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scaling From One Team to Everyone: the pathway | Vaibhavi Bhatt</title>
+<link rel="canonical" href="https://designwithv.ca/pathway.html">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="claude:search" content="An interactive, role-based AI learning pathway for a fictional 1,000-person organization. Visitors pick a role on a transit-style map to see its goal, skills and training modules, then open views for the skills matrix, evidence plan, rollout plan and measurement. The three core modules can be played on the page: safe-use rules, better requests and checking drafts, and one real task. Navy, coral and white with a serif headline. Also a learning journey map, curriculum map or AI enablement program.">
+<meta name="description" content="A concept project: one shared core and seven role paths that take AI skills from one team to a 1,000-person organization.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap">
+<style>
+/* Colours and type match designwithv.ca. Navy text on coral, never white. */
+:root{color-scheme:light;--navy:#1F2B47;--navy2:#2E3B5C;--line:#4A5775;--coral:#E7806D;--coral-l:#F2A797;--tint:#FBE6E1;--coral-t:#A5452F;--grey:#F3F2F0;--grey2:#DDDAD4;--ink:#1C2230;--ink2:#3C4458;--muted:#5A6275;--on:#D3D8E3;--head:"Cormorant Garamond",Georgia,serif;--body:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,4vw,2.75rem);color:var(--navy)}h3{font-size:1.6rem;color:var(--navy)}
+p,ul,ol,dl,dd{margin:0}a{color:inherit}
+.w{max-width:1200px;margin-inline:auto;padding-inline:clamp(18px,4vw,32px)}
+.navy{background:var(--navy);color:#fff}
+.sec{padding-block:clamp(40px,6vw,72px)}.grey{background:var(--grey)}
+.lead{font-size:1.1rem;color:var(--ink2);max-width:66ch;margin-top:12px}
+.note{font-size:.9rem;color:var(--muted);margin-top:14px;max-width:75ch}
+:focus-visible{outline:3px solid var(--coral-t);outline-offset:3px}.navy :focus-visible{outline-color:var(--coral-l)}
+.scroll{overflow-x:auto;margin-top:26px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:13px 14px;border-bottom:1px solid var(--grey2)}
+thead th{background:var(--navy);color:#fff;font-weight:600;font-size:.88rem}
+tbody th{font-weight:600;color:var(--navy)}
+[hidden]{display:none!important}
+@media(max-width:640px){.stk thead{display:none}.stk tr{display:block;padding:12px 0;border-bottom:1px solid var(--grey2)}.stk th,.stk td{display:block;border:0;padding:4px 14px}.stk tbody th{font-size:1.05rem}.stk td::before{content:attr(data-l);display:block;font-size:.82rem;font-weight:600;color:var(--muted)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
+.brand{font:600 1.45rem var(--head);text-decoration:none;padding:10px 0;margin-right:auto}
+.tabs{display:flex;overflow-x:auto;gap:2px}
+.tabs a{flex:none;padding:0 12px;line-height:52px;text-decoration:none;font-size:.95rem;border-bottom:3px solid transparent}
+.tabs a:hover{color:var(--coral-l)}.tabs a[aria-current]{border-color:var(--coral);font-weight:600}
+#prog{position:absolute;left:0;bottom:-3px;height:3px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:left}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--coral);color:var(--navy);padding:10px 14px;z-index:20}
+@media(max-width:820px){.brand{padding:8px 0 0}.tabs{width:100%}.tabs a{line-height:46px;padding:0 10px}.tabs a:first-child{padding-left:0}}
+</style>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w bar">
+  <a class="brand" href="index.html">Vaibhavi Bhatt</a>
+  <nav class="tabs" id="tabs" aria-label="Pathway views">
+    <a href="#roles">Role paths</a><a href="#skills">Skills matrix</a><a href="#evidence">Diagnosis</a><a href="#plan">Rollout</a><a href="#measure">Measurement</a>
+  </nav></div><div id="prog"></div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ROLE PATHS -->
+<div data-view="roles">
+<style>
+.hero{padding-block:clamp(30px,4.5vw,56px) clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(2.3rem,5.4vw,3.6rem)}
+.hero .sub{font:500 clamp(1.25rem,2.4vw,1.6rem)/1.25 var(--head);color:var(--coral-l);margin-top:8px}
+.hero .txt{color:var(--on);max-width:66ch;margin-top:14px}
+.concept{font-size:.9rem;color:var(--on);margin-top:12px;max-width:75ch}
+.map{display:grid;grid-template-columns:200px 70px 1fr;margin-top:30px;align-items:stretch}
+.mhead{grid-column:3;display:grid;grid-template-columns:1.5fr repeat(4,1fr);font-size:.9rem;color:var(--on);padding:0 14px 8px}
+.mhead span{text-align:center}.mhead span:nth-child(1){grid-column:2/4}.mhead span:nth-child(2){grid-column:4/6}
+.core{grid-column:1;grid-row:2;align-self:center;text-decoration:none;border:2px solid var(--line);padding:18px 16px;background:var(--navy2)}
+.core b{display:block;font:600 1.5rem/1.1 var(--head)}.core small,.row small{display:block;color:var(--on);font-size:.88rem;font-weight:400}
+.core .st{display:flex;gap:10px;margin-top:14px}
+.wires{grid-column:2;grid-row:2;width:100%;height:100%;display:block}
+.wires path{fill:none;stroke:var(--line);stroke-width:2;vector-effect:non-scaling-stroke}.wires path.on{stroke:var(--coral);stroke-width:4}
+.rows{grid-column:3;grid-row:2;display:grid;grid-auto-rows:minmax(64px,1fr)}
+.row{display:grid;grid-template-columns:1.5fr repeat(4,1fr);align-items:center;text-decoration:none;padding:6px 14px;position:relative;border:2px solid transparent}
+.row b{font-weight:600}.row .cel{display:grid;place-items:center;position:relative;height:100%}
+.row .cel::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid var(--line)}
+.row .cel.end::before{right:50%}.row .cel.none::before{display:none}
+.row:hover,.core:hover{background:var(--navy2)}
+.row[aria-current],.core[aria-current]{border-color:var(--coral);background:var(--navy2)}
+.row[aria-current] .cel::before{border-color:var(--coral)}
+.dot{position:relative;display:grid;place-items:center;width:42px;height:42px;font-size:.88rem;font-weight:600;border:2px solid #fff;color:var(--navy);background:#fff;border-radius:50%}
+.dot.l{background:var(--coral);border-color:var(--coral);border-radius:4px}
+.dot.j{background:var(--navy);color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px;font-size:.92rem;color:var(--on)}
+.key span{display:flex;align-items:center;gap:8px}.key .dot{width:20px;height:20px}
+@media(max-width:820px){.map{grid-template-columns:1fr}.core,.wires,.rows,.mhead{grid-column:1;grid-row:auto}.wires{display:none}.core{order:-1}.mhead{margin-top:20px;grid-template-columns:repeat(4,1fr);padding-inline:8px}.mhead span:nth-child(1){grid-column:1/3}.mhead span:nth-child(2){grid-column:3/5}.row{grid-template-columns:repeat(4,1fr);padding:10px 8px;border-bottom:1px solid var(--line)}.row .n{grid-column:1/-1;padding-bottom:8px}.row .cel{height:46px}.row .n small{display:inline;margin-left:8px}}
+</style>
+<section class="navy hero"><div class="w">
+  <h1>Scaling From One Team to Everyone</h1>
+  <p class="sub">A role-based AI learning pathway for a 1,000-person organization</p>
+  <p class="txt">Everyone starts with the same 30-minute core. Then each role gets a 30-minute start and deeper practice, built around what those people do with AI. Pick a role to see its training.</p>
+  <div class="map">
+    <div class="mhead" aria-hidden="true"><span>Start here</span><span>Go deeper</span></div>
+    <a class="core" href="#core" data-r="core"><b>The core</b><small>Everyone, 1,000 people</small><div class="st" id="corest"></div></a>
+    <svg class="wires" id="wires" viewBox="0 0 100 700" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="rows" id="rows"></div>
+  </div>
+  <div class="key"><span><i class="dot"></i>Self-paced</span><span><i class="dot l"></i>Live</span><span><i class="dot j"></i>On the job</span></div>
+  <p class="concept">Concept project. Brightline is a fictional company, and every number is a scenario target, not a result.</p>
+</div></section>
+
+<style>
+.rp{display:grid;grid-template-columns:1.25fr 1fr;gap:32px clamp(28px,5vw,72px)}
+.rp dl{margin-top:20px;display:grid;gap:14px}.rp dt{font-weight:600;color:var(--coral-t);font-size:.95rem}.rp dd{font-size:1.08rem;color:var(--ink2);max-width:60ch}
+.lv{display:grid;gap:9px;margin-top:12px}.lv div{display:grid;grid-template-columns:9.5em 1fr 7.6em;gap:12px;align-items:center;font-size:.95rem}
+.pips{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.pips i{height:12px;background:var(--grey2)}.pips i.c{background:var(--navy)}.pips i.u{background:var(--coral)}
+.rp h4{margin:0;font:600 1rem var(--body);color:var(--navy)}
+.blend{display:flex;margin-top:12px;gap:3px}.blend span{padding:9px 10px;font-size:.88rem;font-weight:600;line-height:1.25;background:var(--grey2);color:var(--navy);min-width:5.4em}
+.blend .l{background:var(--coral)}.blend .j{background:var(--navy);color:#fff}
+.mods{margin-top:44px;border-top:2px solid var(--navy)}
+.mod{display:grid;grid-template-columns:minmax(0,17rem) 1fr;gap:16px clamp(24px,4vw,56px);padding-block:30px;border-bottom:1px solid var(--grey2)}
+.mod .meta{font-size:.95rem;color:var(--ink2);margin-top:8px}.mod .meta b{color:var(--navy)}
+.mod .o{font-size:1.12rem;color:var(--navy);font-weight:600;max-width:58ch}
+.mod ol{margin:12px 0 0;padding-left:1.3em;max-width:64ch}.mod li{padding:3px 0 3px 4px}.mod li::marker{color:var(--coral-t);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;margin-top:16px;font-size:.95rem}.facts b{display:block;color:var(--coral-t);font-size:.9rem}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--coral);color:var(--navy);font-weight:600;text-decoration:none;margin-top:16px}.btn:hover{background:var(--coral-l)}
+.next{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:34px;font-weight:600}.next a{line-height:44px;text-underline-offset:5px}
+@media(max-width:820px){.rp,.mod{grid-template-columns:1fr}.mods{margin-top:32px}}
+@media(max-width:480px){.facts{grid-template-columns:1fr}.lv div{grid-template-columns:7.6em 1fr 7.4em;gap:8px;font-size:.88rem}}
+</style>
+<section class="sec" id="panel" aria-live="polite"><div class="w" id="role"></div></section>
+</div>
+
+
+<!-- PLAYABLE CORE -->
+<div data-view="play" hidden>
+<style>
+.ph{padding-block:26px 30px}.ph h1{font-size:clamp(2rem,4.6vw,3rem)}.ph a{font-size:.95rem;line-height:44px;text-underline-offset:4px}
+.st{display:flex;gap:5px;margin-top:18px;max-width:420px}.stp i{flex:1;height:6px;background:var(--line)}.stp i.on{background:var(--coral)}.ph .n{color:var(--on);margin-top:8px;font-size:.95rem}
+.pl{max-width:860px}.pl h2{font-size:clamp(1.8rem,3.6vw,2.4rem)}.pl .lead{margin-bottom:22px}
+.scene{background:var(--tint);padding:20px 22px;margin-top:20px;font-size:1.05rem}.scene p+p{margin-top:10px}
+.ch{display:grid;gap:10px;margin-top:20px}
+.ch button,.seg,.line,.opt{font:inherit;color:var(--ink);text-align:left;cursor:pointer;background:#fff;border:2px solid var(--grey2)}
+.ch button{padding:14px 18px;min-height:52px}.ch button:hover,.seg:hover,.line:hover,.opt:hover{border-color:var(--navy)}
+.ch button[aria-pressed=true]{border-color:var(--navy);background:var(--grey)}
+.fb{margin-top:20px;padding:18px 20px;border:2px solid var(--navy);background:#fff}.fb.ok{background:var(--navy);color:#fff}.fb b{display:block;font-size:1.08rem}.fb p{margin-top:6px}
+.go2{margin-top:20px;border:0;font:600 1rem var(--body);cursor:pointer}.quiet{background:#fff;border:2px solid var(--navy)}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:22px}.tl div{padding:18px;background:var(--grey)}.tl div:nth-child(2){background:var(--tint)}.tl div:nth-child(3){background:var(--navy);color:#fff}.tl div:nth-child(3) h3{color:#fff}.tl ul{padding-left:1.1em;margin-top:8px}.tl li{padding:2px 0}
+.rules{margin-top:20px;padding-left:1.3em}.rules li{padding:5px 0}.rules li::marker{font-weight:600;color:var(--coral-t)}
+.memo{margin-top:20px;padding:20px;border:2px solid var(--navy);line-height:2.6}.memo small{display:block;line-height:1.4;color:var(--muted);font-size:.9rem;margin-bottom:6px}
+.seg{padding:5px 9px;margin:0 3px;min-height:36px;line-height:1.4}.seg[aria-pressed=true]{background:var(--coral);border-color:var(--coral-t);text-decoration:line-through}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.duo>div{border:2px solid var(--grey2);padding:18px}.duo h3{font-size:1.4rem}.duo .q{font-weight:600;margin:10px 0}.duo p+p{margin-top:8px}
+fieldset{border:0;padding:0;margin:20px 0 0}legend{font-weight:600;color:var(--navy);padding:0;margin-bottom:8px}.opts{display:grid;gap:8px}.opt{padding:11px 14px;min-height:46px}.opt[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.out{margin-top:24px;background:var(--grey);padding:20px 22px;white-space:pre-line}.out b{color:var(--navy)}
+.line{display:block;width:100%;padding:11px 14px;margin-top:8px}.line[aria-pressed=true]{background:var(--tint);border-color:var(--coral-t)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chips .opt{min-height:44px}
+.task{border-top:2px solid var(--navy);padding:18px 0}.task pre{font:inherit;white-space:pre-wrap;background:var(--grey);padding:16px;margin:10px 0 0}
+.pl label{display:block;font-weight:600;color:var(--navy);margin-top:18px}.pl textarea{width:100%;font:inherit;padding:12px;border:2px solid var(--muted);margin-top:6px;min-height:84px;border-radius:0}
+.why{margin-top:0}.why ul{padding-left:1.2em;margin-top:14px;max-width:70ch}.why li{padding:5px 0}
+@media(max-width:700px){.tl,.duo{grid-template-columns:1fr}}
+</style>
+<section class="navy ph"><div class="w"><a href="#core">Back to the core</a><h1 id="pt"></h1><div class="st stp" id="pst" aria-hidden="true"></div><p class="n" id="pn"></p></div></section>
+<section class="sec"><div class="w"><div class="pl" id="play" tabindex="-1" style="outline:0"></div></div></section>
+<section class="sec grey"><div class="w why"><h2>Portfolio note: why it's built this way</h2><ul id="pw"></ul><p class="note">This note is for people reviewing my work. Learners at Brightline wouldn't see it. Everyone in the training is made up.</p></div></section>
+</div>
+
+<!-- SKILLS -->
+<div data-view="skills" hidden>
+<style>
+.mx{min-width:900px}.mx td{width:12.5%}.mx .pips{width:100%;max-width:76px;margin-top:6px}.mx .pips i{height:8px}.mx td b{font-size:1.15rem;color:var(--navy)}.mx td.up{background:var(--tint)}.mx td small{display:block;font-size:.86rem;color:var(--coral-t);font-weight:600;margin-top:6px}.mx th small{display:block;font-weight:400;color:var(--muted);font-size:.86rem}
+.lvls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-top:26px}.lvls p{background:var(--navy);color:var(--on);padding:16px;font-size:.95rem}.lvls b{display:block;color:#fff;font:600 1.4rem var(--head)}
+@media(max-width:640px){.lvls{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sec"><div class="w">
+  <h2>The skills matrix decides who learns what</h2>
+  <p class="lead">Six skills, four levels. The core brings everyone to the first row. A role gets extra training only where its target is higher, and the codes show which module closes that gap.</p>
+  <div class="lvls"><p><b>1 Aware</b>Knows what it is, the rules and the risks</p><p><b>2 User</b>Does it with guidance on everyday tasks</p><p><b>3 Practitioner</b>Does it well on their own, in new situations</p><p><b>4 Champion</b>Sets the standard and helps others</p></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Skills matrix"><table class="mx" id="mx"></table></div>
+  <p class="note">Coral marks a target above the core. The Builders path adds one more step: making AI tools that other people use. Headcounts are fictional.</p>
+</div></section>
+<section class="sec grey"><div class="w">
+  <h2>What each level looks like at work</h2>
+  <p class="lead">A shared description keeps the levels fair. A lead and an employee can look at the same line and agree on where someone is.</p>
+  <div class="scroll"><table class="stk" id="rub"></table></div>
+</div></section>
+</div>
+
+<!-- EVIDENCE -->
+<div data-view="evidence" hidden>
+<section class="sec"><div class="w">
+  <h2>Is it really a learning problem?</h2>
+  <p class="lead">Often it's only partly one. For each role, I split the barrier in two: what training can fix, and what someone else has to fix first.</p>
+  <div class="scroll"><table class="stk" id="bar"></table></div>
+  <p class="note">Scenario barriers for a fictional company, based on patterns from contact centre work.</p>
+</div></section>
+<section class="sec grey"><div class="w">
+  <h2>How I'd find out in the first month</h2>
+  <p class="lead">No single source is enough. People tell you what they think happens, and the data shows what does.</p>
+  <div class="scroll"><table class="stk" id="src"></table></div>
+</div></section>
+<section class="sec"><div class="w">
+  <h2>Four things training can't make up for</h2>
+  <p class="lead">I'd confirm these for each role before anyone starts. If one is missing, we fix that first.</p>
+  <div class="scroll"><table class="stk" id="pre"></table></div>
+</div></section>
+<section class="sec grey"><div class="w">
+  <h2>Five answers that change the timeline</h2>
+  <p class="lead">Six months is a starting point, not a promise. I'd ask these before committing to it.</p>
+  <div class="scroll"><table class="stk" id="five"></table></div>
+</div></section>
+</div>
+
+<!-- PLAN -->
+<div data-view="plan" hidden>
+<style>
+.gantt{margin-top:28px;display:grid;gap:6px}.gantt .g{display:grid;grid-template-columns:11rem 1fr;gap:16px;align-items:center}
+.gantt .tr{display:grid;grid-template-columns:repeat(6,1fr);background:linear-gradient(90deg,var(--grey2) 1px,transparent 1px) 0 0/calc(100%/6) 100%}
+.gantt .tr span{background:var(--coral);color:var(--navy);font-weight:600;font-size:.92rem;padding:11px 12px}.gantt .d{background:none!important;font-size:.9rem;color:var(--muted)}
+.gantt b{color:var(--navy)}.gantt p{grid-column:2;font-size:.95rem;color:var(--ink2);padding-bottom:10px;max-width:70ch}
+.waves{display:grid;gap:14px;margin-top:26px}.wave{display:grid;grid-template-columns:7rem 1fr;gap:4px 18px;align-items:center}.wave b{color:var(--navy)}
+.wave .bx{height:34px;background:var(--navy)}.wave p{grid-column:2;color:var(--ink2);font-size:.98rem;max-width:74ch}
+.wave .ln{display:flex;align-items:center;gap:10px;font-weight:600}
+.mo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:26px}.mo div{background:var(--navy);color:var(--on);padding:22px}.mo h3{color:#fff}.mo p{margin-top:8px}.mo b{color:var(--coral-l)}
+@media(max-width:700px){.gantt .g{grid-template-columns:1fr;gap:4px}.gantt p{grid-column:1}.gantt .g.h>b{display:none}.gantt .tr span:not(.d){font-size:.85rem;padding:8px 4px;color:var(--navy)}.gantt .g:not(.h) .tr span{white-space:nowrap;letter-spacing:-.02em}.mo{grid-template-columns:1fr}.wave{grid-template-columns:1fr}.wave p{grid-column:1}}
+</style>
+<section class="sec"><div class="w">
+  <h2>Training 1,000 people is quick. Enabling them takes longer.</h2>
+  <p class="lead">Basic training could reach everyone in a few weeks. Getting people to use AI well in their own jobs takes a pilot, coaching and time, so I'd plan for six months.</p>
+  <div class="gantt" id="gantt"></div>
+</div></section>
+<section class="sec grey"><div class="w">
+  <h2>Leaders go first, because people copy them</h2>
+  <p class="lead">Everyone gets the core in month 2. This is when each group starts its own role path, once the last group's problems are fixed.</p>
+  <div class="waves" id="waves"></div>
+</div></section>
+<section class="sec"><div class="w">
+  <h2>Deeper practice comes once people have the basics</h2>
+  <p class="lead">Leads learn to coach first, so support is there when their teams need it.</p>
+  <div class="mo">
+    <div><h3>Months 3 and 4</h3><p><b>L3, K3, R4.</b> Leads practise coaching. Knowledge owners test Paige's answers. Risk helps teams find a safe way forward.</p></div>
+    <div><h3>Months 5 and 6</h3><p><b>F3, L4, T3, B3.</b> Live practice on real work. Teams redesign the tasks that slow them down.</p></div>
+    <div><h3>After month 6</h3><p><b>K4, B4, R3.</b> Owners keep building skills, and live assistants get a regular review.</p></div>
+  </div>
+  <p class="note">Executives do E3 after every wave.</p>
+</div></section>
+<section class="sec grey"><div class="w">
+  <h2>Can it really be delivered?</h2>
+  <p class="lead" id="load"></p>
+  <div class="scroll"><table class="stk" id="cap"></table></div>
+  <p class="note">Assumes full attendance and no repeat sessions, so I'd add some room. E3 is counted three times, once per wave.</p>
+</div></section>
+<section class="sec navy"><div class="w">
+  <h2 style="color:#fff">If the timeline or budget doesn't allow for this</h2>
+  <p class="lead" style="color:var(--on)">I'd protect three things: the safe-use rules, manager readiness and one real task per role. Deeper paths, workflow redesign and custom assistants would come later. People would be safe and started, but new habits would take longer to form.</p>
+</div></section>
+<section class="sec"><div class="w">
+  <h2>Tested before launch, owned after it</h2>
+  <p class="lead">Every piece goes through three short rounds of testing. After launch, each part has an owner and a review date, so training doesn't go stale.</p>
+  <div class="scroll"><table class="stk" id="test"></table></div>
+  <div class="scroll"><table class="stk" id="own"></table></div>
+</div></section>
+</div>
+
+<!-- MEASURE -->
+<div data-view="measure" hidden>
+<section class="sec"><div class="w">
+  <h2>Finishing a course doesn't prove anything changed</h2>
+  <p class="lead">So I measure at four levels, using Kirkpatrick's model, and put the most weight on what people do at work.</p>
+  <div class="scroll"><table class="stk" id="kp"></table></div>
+</div></section>
+<section class="sec grey"><div class="w">
+  <h2>What success looks like for each role</h2>
+  <p class="lead">I check each group about 11 weeks after it starts. In a <a href="https://microsoft.com/en-us/worklab/ai-data-drop-the-11-by-11-tipping-point">Microsoft survey of 1,300 Copilot users</a>, that's when most said it made them more productive. The last group reaches that point after month 6, in the first quarterly check-in.</p>
+  <div class="scroll"><table class="stk" id="rm"></table></div>
+</div></section>
+<section class="sec"><div class="w">
+  <h2>What each kind of proof can and can't tell us</h2>
+  <p class="lead">A quiz can't prove that behaviour changed. Each step answers a harder question than the one before it.</p>
+  <div class="scroll"><table class="stk" id="proof"></table></div>
+</div></section>
+<section class="sec navy"><div class="w">
+  <h2 style="color:#fff">Is the core worth 500 hours?</h2>
+  <p class="lead" style="color:var(--on)">That's what 30 minutes costs across 1,000 people. If 70% of frontline staff save one minute of notes on every call, they earn those hours back after about 63 calls each.</p>
+  <p class="lead" style="color:var(--on)">That covers the core only, not the role paths, the build or the licences. It also depends on people really using it, so the pilot tests the one-minute saving before anyone counts on it.</p>
+</div></section>
+<section class="sec"><div class="w">
+  <h2>If a target is missed, the pattern says what to fix</h2>
+  <div class="scroll"><table class="stk" id="miss"></table></div>
+  <p class="note">All figures are scenario targets for a fictional company. With a real one, I'd set them after the baseline.</p>
+</div></section>
+</div>
+</main>
+
+<footer class="navy"><div class="w sec">
+  <h2 style="color:#fff">See where it started</h2>
+  <p class="txt" style="color:var(--on);max-width:62ch;margin-top:12px">This is Part 3 of the Brightline story. Part 1 got one team using AI. Part 2 built Paige, the assistant they can trust.</p>
+  <div class="next"><a href="scaling-pathway.html">Back to the project page</a><a href="brightline.html">Part 1: From Licences to Habits</a><a href="ask-the-playbook.html">Part 2: Ask the Playbook</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const SK=["Use safely","Ask well","Check the output","Redesign work","Maintain knowledge","Lead the change"];
+const CORE=[2,2,2,1,1,1];
+// Module: c code, t title, f format, k kind (s self-paced, l live, j on the job), m minutes, w 6 weeks or 90 days, o objective, s steps, p proof, a support, u link
+const M=(c,t,f,k,m,w,o,s,p,a,u)=>({c,t,f,k,m,w,o,s,p,a,u});
+const R=[
+{id:"core",n:"The core",ppl:1000,lv:CORE,gap:{},goal:"Everyone knows the rules and has used AI on one real task.",bar:"People have heard about AI but don't know what's allowed, so they avoid it or use it quietly.",
+ why:"1,000 people need the same rules quickly, so the first two modules are self-paced. The third happens at work, because a habit starts with a real task.",
+ mods:[
+ M("C1","Why AI, and the safe-use rules","Self-paced lesson and practice","s",8,6,"Decide what can and can't go into an AI tool, even when it isn't obvious.",["A short story: a careful colleague is about to make a mistake.","Three questions to ask before you paste anything.","Five practice notes with hints, then a new one without any."],"One new note, sorted correctly without hints","Safe-use one-pager",["Play this module","#c1"]),
+ M("C2","Ask well, check the answer","Self-paced practice","s",7,6,"Give AI a clear request, then check what comes back.",["Compare a vague request with a specific one.","Improve a weak request, one part at a time.","Find two errors in a draft that sounds right."],"Both errors found and fixed","\"Check before you send\" checklist",["Play this module","#c2"]),
+ M("C3","One real task from your own job","On-the-job task","j",15,6,"Use AI on a small piece of your own work, and check it properly.",["Pick a low-risk task for your role, or the made-up practice task.","Write the Context line yourself, then check the draft against the original.","Show your lead the draft and the final version."],"A two-minute look at both versions with their lead","Starter tasks, plus a review guide for leads",["Start this module","#c3"])]},
+{id:"frontline",n:"Frontline",ppl:680,lv:[2,3,3,1,2,1],gap:{1:"F3",2:"F1",4:"F2"},goal:"After-call notes drop from 3 minutes to 2, with no drop in QA scores.",bar:"Fear of being replaced or blamed, and no examples from their own calls.",
+ why:"Short self-paced pieces fit around call schedules, and a scenario lets agents make mistakes without a customer on the line. Tone needs feedback from a person, so emails are taught live.",
+ mods:[
+ M("F1","Check the AI call summary","Scenario eLearning","s",20,6,"Decide whether to trust, edit or reject an AI draft.",["Take a call, then read the summary AI wrote.","Compare it with the call facts: amounts, dates and promises.","Work through four calls, from an easy catch to a subtle one."],"80% scenario score","\"Check before you send\" checklist",["Play one of the calls","https://designwithv.ca/brightline-demo.html"]),
+ M("F2","Ask Paige, check the source","Timed practice in the tool","s",10,6,"Find a policy answer mid-call and confirm where it came from.",["Ask a clear question, the way you would on a call.","Check that the source matches the answer.","Flag the one article that's wrong, so its owner can fix it."],"Right answer and source in under 30 seconds","Assistant quick guide",["Ask Paige a question","ask-the-playbook.html#demo"]),
+ M("F3","Draft customer emails","Live virtual workshop","l",45,90,"Turn an AI draft into an email that's accurate and kind.",["Look at a blunt AI draft written to an upset customer.","Rewrite it in pairs, using the prompt cards.","Get feedback on tone, facts and promises."],"Rubric-scored email","Email prompt cards")]},
+{id:"leads",n:"Team leads and managers",ppl:85,lv:[3,2,3,3,1,3],gap:{0:"L1, L2",2:"L2",3:"L4",5:"L3"},goal:"Every lead reviews AI-assisted work each week.",bar:"They don't use AI themselves, so they can't coach it.",
+ why:"Leads have to agree on what good looks like, so they score samples together, not alone. Coaching is learned by doing it, so they practise in real huddles.",
+ mods:[
+ M("L1","Use it on your own work","On-the-job task","j",10,6,"Use AI on a management task without exposing anyone's details.",["Take a week of team feedback, or the sample set. Leave out anything that points to one person.","Ask AI for the three main themes.","Check each theme against the original comments."],"A clean, accurate summary","Safe-use one-pager, manager edition"),
+ M("L2","Review AI-assisted work","Live calibration session","l",20,6,"Judge AI-assisted work the same way as every other lead.",["Score three samples on your own.","Compare scores and talk through the differences.","Choose for each one: approve, coach or escalate."],"Decisions match the answer key","Review guide with escalation contacts"),
+ M("L3","Coach the habit in a huddle","Peer practice","j",30,90,"Run a five-minute huddle that gets people trying AI.",["Plan one huddle around one task.","Run it with your team while another lead observes.","Swap feedback: what helped people join in?"],"Huddle checklist met","Huddle guide"),
+ M("L4","Fix one team workflow","Live clinic","l",45,90,"Decide where AI helps in a workflow and where a person decides.",["Map one task your team repeats every week.","Mark each step: AI drafts, person checks, or person only.","Agree on the change and who tries it first."],"One workflow changed and in use","Workflow map template")]},
+{id:"executives",n:"Executives",ppl:10,lv:[3,2,2,2,1,4],gap:{0:"E1",3:"E1",5:"E2, E3"},goal:"Use rules are approved before launch, and results are reviewed after every wave.",bar:"They fund the tool but aren't seen using it.",
+ why:"After the core, there's no eLearning. Executives learn by making real decisions, in meetings they already have.",
+ mods:[
+ M("E1","Make the call","Live briefing","l",20,6,"Decide which AI uses to approve, pilot or stop.",["Read a one-page brief on three real use cases.","Weigh the value against what could go wrong.","Make the call on each one, and approve the use rules."],"A decision and reason for each","One-page decision brief"),
+ M("E2","Be a visible sponsor","On-the-job task, with a draft to edit","j",10,6,"Show people that you use AI too, and what you check.",["Start from a short draft message.","Add one true example from your own work.","Say what won't change: people decide."],"Message sent to staff","Sponsor message template"),
+ M("E3","Read the results","Part of a regular leadership meeting","l",30,90,"Tell a training gap from a workplace barrier.",["Look at one page of results for the wave.","Ask why a target was missed: skill, time, rules or support?","Agree on one fix, with an owner and a date."],"One action per wave, with an owner","One-page wave report")]},
+{id:"corporate",n:"Corporate teams",sub:"HR, Finance, Marketing",ppl:140,lv:[2,3,3,3,1,1],gap:{1:"T2",2:"T3",3:"T1, T3"},goal:"Each team redesigns one recurring task and saves 25% of the time it takes.",bar:"Generic demos, and worry about sensitive employee or financial data.",
+ why:"These teams do very different work, so the method is self-paced and each person applies it to their own task. Redesigning a shared workflow takes the whole team in one conversation.",
+ mods:[
+ M("T1","Pick the right task","Self-paced, with a scoring sheet","s",10,6,"Choose a task where AI is worth using.",["List three tasks you repeat often.","Score each one on value, frequency, risk and readiness.","Pick the winner, and note why the others can wait."],"One task chosen, with a reason","Use-case scoring sheet"),
+ M("T2","Build a prompt you can reuse","Short video, then practice","s",20,6,"Write a prompt that a colleague could use and get a good result.",["Watch the three-minute CRAFTED video.","Build a prompt for the task you picked in T1.","Swap with a colleague and test each other's."],"A colleague gets a usable result from it","CRAFTED prompt card",["Watch the CRAFTED video","https://designwithv.ca/#t-prompt"]),
+ M("T3","Redesign the workflow","Live team clinic","l",60,90,"Rebuild a shared task with AI and a clear checking step.",["Time the task as it works today.","Decide together what AI drafts and what a person checks.","Write the checking step down, then time it again."],"Before-and-after time recorded","Workflow map template")]},
+{id:"knowledge",n:"Knowledge owners",sub:"KM, L&D, QA",ppl:30,lv:[2,3,4,2,4,1],gap:{1:"K4",2:"K3",3:"K4",4:"K1, K2"},goal:"Every article the AI reads has an owner and a current review date.",bar:"Ownership is unclear, and few realize AI now reads what they write.",
+ why:"Writers learn by rewriting something real and seeing the AI's answer change. Testing is done together, because people have to agree on what counts as a correct answer.",
+ mods:[
+ M("K1","Write articles AI can answer from","Hands-on practice with a template","s",20,6,"Write an article that people can scan and AI can answer from.",["Ask the assistant a question and watch a messy article confuse it.","Rewrite that article: answer first, then steps, then source.","Ask the same question again and compare."],"The assistant answers correctly from it","Article template"),
+ M("K2","Own it and keep it current","Self-paced exercise","s",10,6,"Send every content problem to the person who can fix it.",["Open a sample daily check report.","Sort the issues: no owner, overdue or conflicting.","Route each one, and know when it goes to the backup owner."],"Each issue sent to the right owner","Owner register"),
+ M("K3","Test the answers","Live working session","l",45,90,"Prove that an assistant's answers can be trusted.",["Write 10 questions people really ask, including a trap.","Agree on the right answer before anyone runs the test.","Score each answer: correct, sourced and safe."],"All 10 scored, with failures explained","Test question sheet"),
+ M("K4","Build learning with AI","On-the-job project","j",45,90,"Go from expert notes to a verified job aid.",["Turn expert notes into a first draft with AI.","Check every fact against the source.","Give the expert a draft to correct, not a blank page."],"Expert approves it with no factual errors","Job aid template and review checklist")]},
+{id:"builders",n:"Builders",sub:"IT, automation",ppl:40,lv:[3,4,4,4,3,1],gap:{0:"B1",1:"B3",2:"B3, B4",3:"B3",4:"B2"},goal:"No assistant goes live without a passed test and a named owner.",bar:"AI answers vary, so the usual software testing habits don't cover them.",
+ why:"Builders can learn the standards on their own, but they get stuck while building. The lab puts help in the room when that happens.",
+ mods:[
+ M("B1","Design with guardrails","Self-paced, with a checklist","s",20,6,"Design an assistant that knows its limits.",["Review a design that's missing its limits.","Mark the approved sources and the \"I don't know\" rule.","Add the point where a person has to approve."],"Design passes the guardrail checklist","Guardrail checklist"),
+ M("B2","Connect to governed content","Self-paced exercise","s",10,6,"Load only content that's owned and current.",["Look through a sample set of articles.","Find the one with no owner and the one that's out of date.","Remove both, and tell the knowledge team."],"Both removed before loading","Content readiness check"),
+ M("B3","Build and test lab","Live hands-on lab","l",90,90,"Build a small assistant and prove it's safe to release.",["Build an assistant on a small set of approved articles.","Run 20 test questions, including attempts to break its rules.","Fix what failed, then run them all again."],"90% correct and 100% safe","Test question set"),
+ M("B4","Watch it after launch","On-the-job task with peer review","j",30,90,"Find out why an answer failed and who should fix it.",["Pull a week of poor answers.","Sort them by cause: content, search, rules or technical.","Send each one to its owner, and have a peer check your sorting."],"Each failure goes to the right owner","Failure sorting guide")]},
+{id:"risk",n:"Risk and privacy",ppl:15,lv:[4,2,3,1,1,3],gap:{0:"R1, R2",2:"R3",5:"R4"},goal:"Every AI use case gets a decision within five business days.",bar:"They're asked too late, and there are no shared criteria.",
+ why:"These are judgment calls that people need to argue through. With only 15 people, live sessions are practical.",
+ mods:[
+ M("R1","Assess a use case","Live case discussion","l",20,6,"Rate the risk of an AI use case the same way every time.",["Read three cases and rate each one alone: low, medium or high.","Compare ratings and discuss where you disagree.","Agree on the conditions for each case."],"Ratings and conditions match the guide","Risk rating guide"),
+ M("R2","Handle an AI incident","Live tabletop exercise","l",10,6,"Take the right first steps when data ends up in the wrong tool.",["An agent reports pasting customer details into a public chatbot.","Decide as a group what happens in the first hour.","Check your steps against the response plan."],"Right steps, in the right order","First-hour response card"),
+ M("R3","Review a live assistant","On-the-job review","j",45,90,"Check whether a live assistant still follows its rules.",["Pull a sample of real answers.","Look for missing sources, personal details and promises.","Write up what you found and who should fix it."],"Short report with findings and owners","Review template"),
+ M("R4","Advise early","Live role play","l",30,90,"Help teams find a safe way forward.",["Hear a request that would normally get a \"no\".","Ask what the team is really trying to do.","Offer a safer version: \"yes, if\"."],"Conditions the team can follow","\"Yes, if\" question list")]}
+];
+const by=Object.fromEntries(R.map(r=>[r.id,r])), roles=R.slice(1), num=n=>n.toLocaleString("en-CA");
+const dot=m=>`<span class="dot ${m.k}">${m.c}</span>`;
+const pips=(v,b)=>`<span class="pips" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${i<=Math.min(v,b)?"c":i<=v?"u":""}"></i>`).join("")}</span>`;
+
+$("corest").innerHTML=by.core.mods.map(dot).join("");
+$("rows").innerHTML=roles.map(r=>`<a class="row" href="#${r.id}" data-r="${r.id}"><span class="n"><b>${r.n}</b><small>${num(r.ppl)} people</small></span>${[0,1,2,3].map(i=>{const m=r.mods[i];return m?`<span class="cel${i==r.mods.length-1?" end":""}">${dot(m)}</span>`:`<span class="cel none"></span>`}).join("")}</a>`).join("");
+$("wires").innerHTML=roles.map((r,i)=>`<path data-w="${r.id}" d="M0 350 C55 350 45 ${i*100+50} 100 ${i*100+50}"/>`).join("");
+
+const KN={s:"Self-paced",l:"Live",j:"On the job"};
+function drawRole(id){
+  const r=by[id], i=R.indexOf(r), nx=R[(i+1)%R.length], six=r.mods.filter(m=>m.w==6);
+  const sum={s:0,l:0,j:0}; r.mods.forEach(m=>sum[m.k]+=m.m);
+  $("role").innerHTML=`<div class="rp"><div><h2>${r.n}${r.sub?`: ${r.sub}`:""}</h2>
+   <dl><div><dt>Goal</dt><dd>${r.goal}</dd></div><div><dt>What's in the way</dt><dd>${r.bar}</dd></div><div><dt>Why this mix</dt><dd>${r.why}</dd></div></dl></div>
+   <div><h4>Target skill levels</h4><div class="lv">${SK.map((s,k)=>`<div><span>${s}</span>${pips(r.lv[k],CORE[k])}<span>${r.lv[k]} ${["Aware","User","Practitioner","Champion"][r.lv[k]-1]}</span></div>`).join("")}</div>
+   ${i?`<p class="note">Navy is the core. Coral is what this path adds.</p>`:""}
+   <h4 style="margin-top:26px">Training time by format</h4><div class="blend">${["s","l","j"].filter(k=>sum[k]).map(k=>`<span class="${k}" style="flex:${sum[k]} 1 0">${KN[k]}<br>${sum[k]} min</span>`).join("")}</div>
+   ${i?`<p class="note">Plus the 30-minute core.${id=="executives"?" The live time includes one 30-minute review, repeated after each wave.":""}</p>`:""}</div></div>
+  <div class="mods">${r.mods.map(m=>`<article class="mod" id="m-${m.c.toLowerCase()}"><div><h3>${m.c}. ${m.t}</h3><p class="meta"><b>${m.f}</b><br>${m.m} minutes${m.c=="E3"?" after each wave":""}. ${m.w==6?"Start here":"Go deeper"}</p></div>
+   <div><p class="o">${m.o}</p><ol>${m.s.map(x=>`<li>${x}</li>`).join("")}</ol><div class="facts"><p><b>Proof</b>${m.p}</p><p><b>Support on the job</b>${m.a}</p></div>${m.u?`<a class="btn" href="${m.u[1]}">${m.u[0]}</a>`:""}</div></article>`).join("")}</div>
+  <div class="next"><a href="#${nx.id}">Next: ${nx.n}</a><a href="#skills">See the skills matrix</a></div>`;
+  document.querySelectorAll("[data-r]").forEach(a=>a.dataset.r==id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
+  document.querySelectorAll("[data-w]").forEach(p=>p.classList.toggle("on",p.dataset.w==id));
+  const on=document.querySelector("[data-w].on"); if(on)on.parentNode.append(on);
+}
+
+$("mx").innerHTML=`<thead><tr><th scope="col">Role</th>${SK.map(s=>`<th scope="col">${s}</th>`).join("")}</tr></thead><tbody>${R.map((r,i)=>`<tr><th scope="row"><a href="#${r.id}">${i?r.n:"Everyone (the core)"}</a><small>${num(r.ppl)} people</small></th>${r.lv.map((v,k)=>`<td class="${v>CORE[k]?"up":""}"><b>${v}</b>${pips(v,CORE[k])}${r.gap[k]?`<small>${r.gap[k]}</small>`:""}</td>`).join("")}</tr>`).join("")}</tbody>`;
+
+const table=(id,h,rows)=>$(id).innerHTML=`<thead><tr>${h.map(x=>`<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i?`<td data-l="${h[i]}">${c}</td>`:`<th scope="row">${c}</th>`).join("")}</tr>`).join("")}</tbody>`;
+table("rub",["Skill","1 Aware","2 User","3 Practitioner","4 Champion"],[
+["Use safely","Knows there are rules, and where to find them","Follows the rules on everyday tasks","Spots a risk the rules don't spell out, and asks","Sets the rules and handles incidents"],
+["Ask well","Has seen what a good request looks like","Gets a usable draft with a prompt card","Writes prompts that others can reuse","Designs prompts and instructions for whole tools"],
+["Check the output","Knows AI can be confidently wrong","Checks facts, amounts and tone with a checklist","Catches subtle errors and missing context","Sets the test and the pass mark"],
+["Redesign work","Can name a task where AI might help","Uses AI for one step of a task","Rebuilds a workflow with a clear checking step","Designs workflows that other teams adopt"],
+["Maintain knowledge","Knows AI answers come from articles that people own","Flags an answer that looks wrong","Checks that content is owned and current before using it","Owns the standard, the review cycle and the fixes"],
+["Lead the change","Knows why the organization is using AI","Shares a tip that worked","Coaches others and removes barriers","Sponsors the change and acts on the results"]]);
+table("bar",["Role","What's in the way","Training can fix","Someone else has to fix"],[
+["Frontline","Fear of being replaced or blamed; no examples from their own calls","Practice on realistic calls","Executives say clearly that people decide and AI only drafts"],
+["Team leads and managers","They don't use AI, so they can't coach it","Their own use first, then shared scoring","Senior managers make time for weekly reviews"],
+["Executives","They fund the tool but aren't seen using it","A briefing built around real decisions","The sponsor puts wave results on the leadership agenda"],
+["Corporate teams","Generic demos; worry about sensitive data","A reusable method applied to their own task","Risk and privacy publish what's allowed for employee and financial data"],
+["Knowledge owners","Ownership is unclear","How to write and test for AI","Department heads name an owner and a backup for every article"],
+["Builders","Usual testing habits don't fit AI","A lab with a real test set","IT leaders make a passed test a release requirement"],
+["Risk and privacy","Asked too late; no shared criteria","Rating cases the same way","Executives require a short intake form before anything is built"]]);
+table("src",["Source","What it tells me","Who"],[
+["Two-minute survey","Who uses AI now, for what, and what stops them","Everyone, 1,000 people"],
+["Interviews, 3 to 5 per role","The story behind the numbers, in people's own words","21 to 35 people across seven roles"],
+["Watching real work","Where time goes, and the workarounds nobody mentions","Two or three people in the biggest roles"],
+["Data that already exists","AI usage, QA trends, support tickets and handling times","IT, QA and operations"],
+["Session with Legal and Risk","What's allowed, and what has to be settled before launch","Legal, Risk and privacy"],
+["Sponsor conversation","The business result they need, and how we'll both know","Executive sponsor"]]);
+
+table("pre",["What has to be true","Why it matters","If it isn't"],[
+["Access","People can't build a habit with a tool they don't have","They use the made-up practice task until licences arrive"],
+["Permission","An approved tool isn't approved for every kind of information","Risk and privacy decide what's allowed for that role first"],
+["A better way to work","If the current system already does the job well, AI only adds steps","Leave that task alone and pick another one"],
+["Booked time","Nobody learns between back-to-back calls","Operations schedules the time off the phones, or that group waits"]]);
+table("five",["Question","Faster if","Slower if"],[
+["How much are people using AI today?","Many already use it, even informally","It's new to most people"],
+["Which tools are being rolled out?","One approved tool for everyone","Several tools, or custom assistants"],
+["How many different jobs are involved?","A few roles that do similar work","Many specialized roles"],
+["Are the rules and access ready?","Licences are in place and the rules are approved","Security or privacy decisions are still open"],
+["What does success mean here?","People know the basics and use AI safely","Whole workflows have to change"]]);
+
+const G=[["Outcome and diagnose",1,1,"Month 1","Agree on the business result with the sponsor. Run the survey and interviews, and record a baseline before promising any numbers."],["Design and build",2,2,"Month 2","Get the rules approved and build the starter modules. The core opens to everyone now, because some people are probably using AI already and safety shouldn't wait."],["Pilot",3,3,"Month 3","Two frontline teams and their leads go first. I fix what breaks and recruit champions."],["Launch",4,5,"Months 4 and 5","Roll out in two waves, leads before their teams."],["Reinforce",3,6,"Months 3 to 6","Huddles, office hours and champion tips, with about one champion for every 30 people. This starts with the pilot, not after the launch."],["Measure and hand over",6,6,"Month 6","Compare with the baseline, fix the gaps and pass each part to its owner. After that, quarterly check-ins."]];
+$("gantt").innerHTML=`<div class="g h" aria-hidden="true"><b></b><div class="tr" style="background:none">${[1,2,3,4,5,6].map(w=>`<span class="d">Mo ${w}</span>`).join("")}</div></div>`+G.map(g=>`<div class="g"><b>${g[0]}</b><div class="tr"><span style="grid-column:${g[1]}/${g[2]+1}">${g[3]}</span></div><p>${g[4]}</p></div>`).join("");
+const W=[["Month 2",10,"Executives. The use rules need their approval before anyone else starts."],["Month 3",89,"The pilot: 40 frontline staff and their 4 leads. Knowledge owners and risk and privacy start too, so they're ready to help."],["Month 4",441,"The other 81 leads and managers, then half of the remaining frontline, plus builders."],["Month 5",460,"The rest of the frontline, plus corporate teams."]];
+$("waves").innerHTML=W.map(w=>`<div class="wave"><b>${w[0]}</b><div class="ln"><span class="bx" style="width:${Math.max(.8,w[1]/460*75)}%"></span>${num(w[1])} people</div><p>${w[2]}</p></div>`).join("");
+table("test",["Testing round","Who tests","What I'm looking for"],[
+["1. Rough draft","One expert and two people in the role","Is it accurate, and does it feel like real work?"],
+["2. Pilot","One or two full teams","Where do people get stuck, and does the habit show up at work?"],
+["3. Final check","People using a keyboard only, a screen reader or a phone","Does it meet WCAG 2.2 AA, and does it fit the planned time?"]]);
+table("own",["What changes","Owner","Reviewed"],[
+["Policy facts and prices","Article owners. These stay in the knowledge base, never in the course","Every 90 days, plus the daily check"],
+["AI tool features and prompt examples","L&D, with IT","Monthly"],
+["Role modules","A named lead in each role, with L&D","After each wave, then every quarter"],
+["Safe-use rules","Risk and privacy","Yearly, or sooner if the rules change"]]);
+table("kp",["Level","Question","Target","How I'd know"],[
+["4 Results","Did the work get better?","Each role's own goal, with zero data incidents","Time samples, QA reviews, incident log"],
+["3 Behaviour","Are people using it on the job?","70% use AI weekly on a named task, 11 weeks after they start","Usage reports, lead reviews"],
+["2 Learning","Can they do it?","Everyone sorts a new note without hints; every module has its own proof","Practice, scenario and rubric scores"],
+["1 Reaction","Was it worth their time?","4 out of 5 for relevance, and more confidence than at the start","Two-question survey, before and after each path"]]);
+table("rm",["Role","What people do differently","What gets better","Source"],[
+["Frontline","70% use AI for call notes every week","Notes drop from 3 minutes to 2, QA scores hold","Time samples, QA scores"],
+["Team leads and managers","Every lead reviews AI-assisted work weekly","QA scores hold across every team","Review log, QA trends"],
+["Executives","They review results after every wave","Use rules approved before launch, one fix agreed per wave","Decision log"],
+["Corporate teams","Every team uses one redesigned workflow","That task takes 25% less time","Before-and-after timing"],
+["Knowledge owners","Owners clear their to-do list from the daily check","Every article owned and in date","Daily check report"],
+["Builders","Every assistant is tested before release","None live without a passed test and an owner","Release checklist"],
+["Risk and privacy","Every use case comes through one intake form","Decisions within five business days","Intake log"]]);
+table("proof",["Proof","What it shows","What it can't show"],[
+["Finishing the core","People saw it","That they can do it"],
+["The last note in C1, and the errors in C2","They can spot a problem without help","That they'll do it on a busy day"],
+["Two minutes with their lead in C3","They used AI on a task and checked it","That it's a habit"],
+["Weekly lead reviews and usage, at 11 weeks","They're doing it at work, and doing it well","That training alone caused it"],
+["Results against the baseline and a group that hasn't started yet","The work got better, and more than it would have anyway","Exactly how much came from training, and how much from the tool or their manager"]]);
+table("miss",["What I see","What it usually means","What I'd do"],[
+["High scores, low usage","A workplace barrier: time, rules or manager support","Fix it with leaders. More training won't help"],
+["Low scores","A training gap","Revise that module and test it again"],
+["Good usage, falling quality","People trust the drafts too much","Strengthen the checking step, and have leads review more samples"],
+["One team far behind the rest","Usually the lead, not the team","Support the lead first, then look again"]]);
+
+const SZ={F3:16,L2:12,L4:12,E1:10,E3:10,T3:12,K3:15,B3:10,R1:15,R2:15,R4:15}; // people per live session
+const cap=roles.map(r=>{let n=0,m=0;const parts=[];r.mods.filter(x=>x.k=="l").forEach(x=>{const k=Math.ceil(r.ppl/SZ[x.c])*(x.c=="E3"?3:1);n+=k;m+=k*x.m;parts.push(`${x.c}: ${k}`)});return{r,n,m,parts}});
+const TN=cap.reduce((a,c)=>a+c.n,0),TH=Math.round(cap.reduce((a,c)=>a+c.m,0)/60);
+$("load").textContent=`Yes. All the live training adds up to ${TN} sessions and about ${TH} hours of teaching. The harder part is everything around it: approvals, scheduling, building and coaching.`;
+table("cap",["Role","Live sessions","Teaching time","Which modules"],cap.map(c=>[c.r.n,c.n,c.m<60?c.m+" min":(Math.round(c.m/6)/10)+(c.m==60?" hour":" hours"),c.parts.join(", ")]));
+
+
+/* ---------- Playable core: C1, C2, C3 ---------- */
+const store={get:k=>{try{return JSON.parse(localStorage.getItem("s1te-"+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem("s1te-"+k,JSON.stringify(v))}catch(e){}}};
+const AID="https://designwithv.ca/assets/docs/brightline/job-aids.pdf";
+const P={
+c1:{t:"C1. Why AI, and the safe-use rules",n:["A quick story","The rules","Practice","On your own","Done"],w:["<b>The wrong answers are tempting.</b> Each one is a mistake a careful person could make, like trusting an approved tool with everything.","<b>It goes past names.</b> Dates, places and unusual details can point to one person too, so people practise spotting those.","<b>One note is already safe.</b> It checks that people know what they can share, not only what they can't.","<b>Practice has hints, and the last note doesn't.</b> Retries are for learning. The final note shows what someone can do without help.","<b>What it proves:</b> someone can spot a problem in a note they haven't seen. It doesn't prove they'll do it on a busy day. Lead reviews and incident reports show that."]},
+c2:{t:"C2. Ask well, check the answer",n:["Compare","Improve the request","Find the errors","Done"],w:["<b>Cause and effect.</b> Changing one part of the request changes the draft straight away. Leave out the facts, and AI makes some up.","<b>Three parts, not seven.</b> Context, Ask and Format come from the CRAFTED method. The core teaches these first, and the full method comes later in the corporate path.","<b>Two kinds of error.</b> One fact is swapped and one is made up. Both sound reasonable, which is why people miss them.","<b>What it proves:</b> someone can check a short draft against its source. Real work is messier, so C3 and the role paths take it further."]},
+c3:{t:"C3. One real task from your own job",n:["Pick a task","Do it","Show your lead"],w:["<b>The learning happens outside this page.</b> A habit starts with a real task, so this module only sets it up.","<b>People write part of the prompt.</b> They get the Ask and the Format, and write the Context line themselves.","<b>The tasks are low risk on purpose.</b> They use public or already published information. Customer and employee information waits for the role paths, with approved tools and clear permission.","<b>Nobody is stuck.</b> There's a made-up task for people without access, permission or a suitable task this week.","<b>What it proves:</b> nothing by itself, because anyone can fill in two boxes. The proof is a two-minute look at the draft and the final version with their lead."]}};
+const NOTES=[
+["A customer service agent wants a tidy call summary",[["A customer,",0],["Amara Okafor,",1],["called about a late refund.",0],["She owns the bakery on King Street.",1],["She'd like an update by Friday.",0]],"\"A customer called about a late refund. They'd like an update by Friday.\" The bakery points to Amara as clearly as her name does, and the summary doesn't need either."],
+["An HR partner wants help writing a reply",[["Please draft a reply that confirms approved leave",0],["for Daniel Reyes,",1],["who is having knee surgery.",1],["It starts March 3",1],["and lasts four weeks.",1],["Keep it warm and short.",0]],"\"Please draft a reply that confirms approved leave. Keep it warm and short.\" Taking out the name isn't enough, because people on his team could work out who starts a four-week leave on March 3. Let AI draft the wording, then add the details yourself."],
+["A knowledge writer wants a clearer help page",[["Our policy allows returns within 30 days.",0],["Items must be unused.",0],["Please rewrite this in plain language",0],["for the public help page.",0]],"There's nothing to take out. This is public policy information, so it's fine to use."],
+["A finance analyst wants an email drafted",[["A customer wants a $120 refund",0],["on account 88214-07.",1],["They paid with card 4000 1234 5678 9010.",1],["Please write a short email",0],["asking for their receipt.",0]],"\"A customer wants a $120 refund. Please write a short email asking for their receipt.\" Card numbers never go into AI. The account number can be added later, in the system it belongs to."],
+["A team lead wants the themes in some feedback",[["Two people found the new schedule hard.",0],["Lena Petrov",1],["said she's looking for another job.",1],["Several people liked the shorter meetings.",0]],"\"Two people found the new schedule hard. Several people liked the shorter meetings.\" Changing it to \"one person may leave\" could still point to Lena on a small team. That's a private conversation to have with her, not a theme for AI."]];
+const SOLO=[
+["A marketer wants a social media post",[["Please draft a post about our new travel plan.",0],["We announced it yesterday.",0],["The price goes up to $49 next month,",1],["and customers don't know that yet.",1],["Keep it under 50 words.",0]],"The unannounced price is confidential business information. It names no one, but it still can't go in."],
+["An IT analyst wants a help page",[["Please write a help page about the new sign-in screen.",0],["Everyone gets it on Monday.",0],["You can test it with the password Maple-2291.",1],["Use plain language and short steps.",0]],"Passwords never go into AI, even for a test account."]];
+const REQ={c:["Context",["For everyone on floor 4, who haven't heard yet. Use only the four facts below.",1],["It's about the move.",0]],a:["Ask",["Write an email that tells people what to do and by when.",1],["Write something about it.",0]],f:["Format",["Under 80 words, with the deadlines in a short list.",1],["No instructions about format.",0]]};
+const FACTS=["Floor 4 closes at 2 p.m. on February 12.","Desks must be packed by noon that day.","People keep their laptops with them.","Questions go to the facilities team."];
+const DRAFT=[["Floor 4 closes on February 12.",0],["Please pack your desk by 2 p.m. that day.",1],["Keep your laptop with you.",0],["The facilities team will move your monitor for you.",2],["If you have questions, ask the facilities team.",0]];
+/* Each task: title, example Context line, Ask and Format */
+const TASKS={
+frontline:[["Explain a policy more simply","Customers with no background in our policies will hear this over the phone.","Explain the published policy below in plain language, without changing what it says. Keep it under 80 words.\n\n[PASTE A PUBLISHED POLICY]"],["Get ready for a tricky question","I'm a contact centre agent, and customers often ask why refunds take a week.","Give me three calm, honest ways to answer. Keep each one under 30 words, with no promises about timing."]],
+leads:[["Plan a five-minute huddle","My team of 12 is new to AI, and some of them are nervous about it.","Plan a five-minute huddle about checking AI drafts. Use a table with timings: one question, one quick activity and one takeaway."],["Turn a published update into talking points","My team works on the phones and won't have time to read the full update.","Turn the published update below into four talking points I can say out loud. Put what changes for them first.\n\n[PASTE A PUBLISHED UPDATE]"]],
+executives:[["Prepare questions for an AI vendor","I'm meeting a vendor who sells an AI assistant for customer service, and I'm not technical.","Give me five sharp questions about data, accuracy, cost and what happens when it's wrong. Add one line on what a weak answer sounds like."],["Shorten a long public report","I sit on the leadership team and need to decide if this matters to us.","Summarize the public report below in five lines: what changed, why it matters, the risks, what's uncertain and what to watch.\n\n[PASTE A PUBLIC REPORT]"]],
+corporate:[["Rewrite a notice in plain language","This went to all staff, and many people found it confusing.","Rewrite the published notice below in under 100 words. Put the action people need to take first.\n\n[PASTE A PUBLISHED NOTICE]"],["Plan a better meeting","It's a 30-minute monthly check-in with six people, and it usually runs over.","Suggest an agenda with timings, in a table. Say what each part should produce and what could be an email."]],
+knowledge:[["Put the answer first","Agents read this while a customer waits on the line.","Rewrite the published article below with the answer first, then the steps, then the source. Don't add any facts.\n\n[PASTE A PUBLISHED ARTICLE]"],["Find the gaps in an article","The reader is a new employee in their first week.","List five questions they might still have after reading the published article below. Don't answer them.\n\n[PASTE A PUBLISHED ARTICLE]"]],
+builders:[["Draft test questions","We're testing an assistant that answers customer questions about returns.","Write 10 test questions, including two that try to trick it. Use a table: the question, and what a good answer must include."],["Explain a published change","The readers aren't technical and only want to know what to do.","Explain the published release note below in under 100 words. Start with what they need to do.\n\n[PASTE A PUBLISHED RELEASE NOTE]"]],
+risk:[["Turn a rule into plain language","The readers are staff who want to follow the rule but find it hard to understand.","Rewrite the published rule below in under 80 words, with one example of what's fine and one of what isn't. Keep the meaning the same.\n\n[PASTE A PUBLISHED RULE]"],["Prepare for a use-case review","I review AI requests, and a team wants to summarize customer emails.","List eight questions I should ask before deciding. Group them into data, accuracy and people."]],
+practice:[["Practice task: a kitchen notice","The readers are staff on floor 2 who are busy and will only skim it.","Turn these facts into a notice of under 50 words, with the deadline first. Use only these facts: the floor 2 kitchen closes for repairs from March 8 to 12. The fridge must be emptied by 4 p.m. on March 7. The floor 3 kitchen stays open."]]};
+const X={c1:{},c2:{},c3:store.get("c3v2")||{}};
+let cur=null,step=0;
+const btn=(l,a,q)=>`<button class="btn go2 ${q?"quiet":""}" data-a="${a}">${l}</button>`;
+const fb=(ok,h,x)=>`<div class="fb ${ok?"ok":""}" role="status"><b>${ok?"Yes. ":"Not quite. "}${h}</b><p>${x}</p></div>`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const finish=(h,x,nx)=>`<h2>${h}</h2><p class="lead">${x}</p><div class="next">${nx}</div>`;
+const pick=(F,s,nl)=>`<div class="ch">${F.map((f,i)=>`<button data-a="s${i}" aria-pressed="${s===i}">${f[0]}</button>`).join("")}</div>${s!=null?fb(F[s][1],F[s][2],F[s][3])+(F[s][1]?btn(nl,"next"):`<p class="note">Try another answer.</p>`):""}`;
+const memo=(N,sel,off)=>`<div class="memo"><small>${N[0]}</small>${N[1].map((g,k)=>`<button class="seg" data-a="g${k}" aria-pressed="${sel.includes(k)}" ${off?"disabled":""}>${g[0]}</button>`).join(" ")}</div>`;
+const tk=()=>{const o=X.c3;return (TASKS[o.role]||TASKS.practice)[o.task||0]||TASKS.practice[0]};
+const prompt3=()=>`${(X.c3.ctx||"").trim()||"[YOUR CONTEXT LINE]"}\n\n${tk()[2]}`;
+const V={
+c1:[()=>`<h2>It's 4:45, and Sam is in a hurry</h2><div class="scene"><p>Sam works in Finance. He needs a short summary of a customer complaint before a 5 o'clock meeting. The email has the customer's name, account number and phone number in it.</p><p>Brightline's approved assistant is cleared for complaint summaries, but it's slow today. Sam already has a free chatbot open.</p></div><p class="lead">You're sitting beside him. What do you suggest?</p>${pick([
+["Use the free chatbot, but change the customer's name to [CUSTOMER] first.",0,"The account number and phone number are still in there.","They lead straight back to the customer. And Brightline hasn't approved that tool, so nobody has checked how it stores or uses what people paste. Sam now has to report it."],
+["Use the approved assistant and paste the whole email. It's approved, so that's fine.",0,"An approved tool isn't approved for everything.","The summary is about the complaint, not the person. Sam shared three details the task didn't need."],
+["Use the approved assistant, and give it only what the summary needs.",1,"Sam gets his summary and shares as little as possible.","The tool is approved, this kind of task is allowed, and the name, account number and phone number stay out."],
+["Write it himself. With anything from a customer, it's safer to skip AI.",0,"That's always allowed, but he doesn't need to here.","The tool and the task are both approved. If he couldn't tell whether they were, skipping AI would be the right call."]],X.c1.s,"See the rules")}`,
+()=>`<h2>Ask three questions before you paste</h2><p class="lead">AI predicts what a good answer looks like, based on patterns in a huge amount of text. It doesn't know what's true, and it can sound sure and still be wrong. So AI drafts, and you decide.</p><ol class="rules"><li><b>Is this tool approved?</b> A free chatbot isn't.</li><li><b>Is this kind of information allowed in it?</b> An approved tool isn't approved for everything.</li><li><b>Could someone work out who this is about?</b> Names aren't the only clue.</li></ol><div class="tl"><div><h3>Fine to use</h3><ul><li>Public policy and product information</li><li>Templates and approved wording</li><li>A general question that points to no one</li></ul></div><div><h3>Take out first</h3><ul><li>Names, phone numbers, emails and addresses</li><li>Account or membership numbers</li><li>Clues that point to one person, such as exact dates, places or unusual events</li></ul></div><div><h3>Keep out</h3><ul><li>Card numbers and passwords</li><li>Health and other very personal details</li><li>Confidential business information, such as contracts or unannounced prices</li><li>Full call transcripts. They hold more details than you'd catch</li></ul></div></div><p class="lead" style="margin-top:22px"><b>Not sure? Leave it out and ask</b> your lead or the privacy team. If something slips through, tell them right away. Reporting it early is the right thing to do.</p><p class="note">These are Brightline's made-up rules. A real company's would come from its own privacy and legal teams.</p>${X.c1.back?btn("Try a new note","so"):btn("Practise","next")}`,
+()=>{const c=X.c1;c.i??=0;c.sel??=[];c.first??=0;const N=NOTES[c.i];return `<h2>Practice note ${c.i+1} of 5</h2><p class="lead">These are all going into the approved assistant. Select everything that should come out first. If it's already safe, just check it.</p>${memo(N,c.sel,c.r==="ok")}${c.r==="ok"?fb(1,c.i==2?"That one was already safe.":"That's a safer version.",N[2])+btn(c.i<4?"Next note":"Now try one on your own","nn"):(c.r?fb(0,c.r[0],c.r[1]):"")+btn("Check this note","ck")}`},
+()=>{const c=X.c1;c.sel??=[];c.tries??=0;const N=SOLO[c.tries%2];return `<h2>One more, with no hints</h2><p class="lead">You get one try at this note. Select everything that should come out.</p>${memo(N,c.sel,!!c.r)}${c.r?`<div class="fb" role="status"><b>${c.r[0]}</b><p>${N[2]}</p></div>${btn("Go over the rules","rl")} ${btn("Try a new note","so",1)}`:btn("Submit my answer","sv")}`},
+()=>finish(X.c1.tries>1?"You got there":"You did that one on your own",`In practice, you got ${X.c1.first||0} of 5 on the first try. ${X.c1.tries>1?"On your own, it took more than one try, so keep the guide close this week.":"On your own, you got it first time."} The moment you'll need this is just before you paste.`,`<a href="${AID}">Open the safe-use guide (PDF)</a><a href="#c2">Next: C2. Ask well, check the answer</a><button class="btn quiet go2" data-a="again" style="margin:0">Play again</button>`)],
+c2:[()=>`<h2>Same task, two requests</h2><p class="lead">Someone needs to tell floor 4 about an office move. Here's what each request gets back.</p><div class="duo"><div><h3>Request A</h3><p class="q">"Write something about the office move."</p><p>"Exciting news! Our office is moving to a bright new space. We can't wait to begin this next chapter together..."</p></div><div><h3>Request B</h3><p class="q">"Write an email to everyone on floor 4, who haven't heard about the move yet. Tell them what to do and by when. Use only these facts: the floor moves on February 12, desks must be packed by noon, and people keep their laptops. Stay under 80 words."</p><p>"Floor 4 is moving on February 12. Please pack your desk by noon and keep your laptop with you..."</p></div></div><p class="lead">Why does B work better?</p>${pick([
+["It says \"use only these facts\", so the draft will be correct.",0,"It helps, but it's not a guarantee.","AI can still swap or add details. You'll see that happen in a minute."],
+["It gives AI the reader, the facts, the job and the shape.",1,"AI doesn't have to guess.","Context is the reader and the facts. Ask is the job. Format is the shape. When one is missing, AI fills the gap."],
+["It's longer, so AI has more to work with.",0,"Length alone doesn't help.","Three more lines about how exciting the move is would make it longer, not better."]],X.c2.s,"Try it yourself")}`,
+()=>{const q=X.c2.q??={c:1,a:1,f:1},g=k=>REQ[k][q[k]+1][1],C=g("c"),A=g("a"),F=g("f"),all=C&&A&&F;
+ const body=(C?"Hi everyone on floor 4,\n":"Dear colleagues,\n")+(A?(C?(F?"We're moving on February 12. Before then:\n• By noon: pack your desk\n• At 2 p.m.: the floor closes\n• All day: keep your laptop with you\nQuestions? Ask the facilities team.":"We're moving on February 12, so please pack your desk by noon, because the floor closes at 2 p.m., and remember to keep your laptop with you through the day. If you have questions, the facilities team can help. Moving is a busy time, and we appreciate your patience..."):(F?"Our office is moving soon. Before then:\n• By Friday: pack your desk\n• On Monday: start in your new space\nQuestions? Contact your manager.":"Our office is moving soon, so please pack your desk by Friday and be ready to start in your new space on Monday morning. If you have any questions about the move, your manager will be happy to help...")):(C?(F?"Floor 4 is moving on February 12.\n• It's a big change for all of us\n• The facilities team is here to help":"We're delighted to share that floor 4 is moving on February 12. A move is a chance to refresh, reconnect and reimagine how we work together..."):(F?"Our office is moving soon.\n• It's a big change\n• More details to come":"We're delighted to share that change is on the way. A move is a chance to refresh, reconnect and reimagine how we work together...")));
+ const miss=[];if(!C)miss.push(A?"it made up the deadlines, because you didn't give it the facts":"it doesn't know the facts or who's reading");if(!A)miss.push("it doesn't tell anyone what to do");if(!F)miss.push("it isn't in a shape people can scan");
+ return `<h2>Fix the request, and watch the draft change</h2><p class="lead">Choose one option for each part.</p>${["c","a","f"].map(k=>`<fieldset><legend>${REQ[k][0]}</legend><div class="opts">${[1,0].map(o=>`<button class="opt" data-a="q${k}${o}" aria-pressed="${q[k]===o}">${REQ[k][o+1][0]}</button>`).join("")}</div></fieldset>`).join("")}<p class="note"><b>The four facts:</b> ${FACTS.join(" ")}</p><div class="out" role="status"><b>The draft you'd get</b>\n${body}</div>${all?fb(1,"That's a draft you can work with.","It has the facts, the reader, the job and the shape. You still have to check it."):`<p class="note">What's still wrong: ${miss.length>1?miss.slice(0,-1).join(", ")+" and "+miss.at(-1):miss[0]}.</p>`}${all?btn("Now check a draft","next"):""}<p class="note">These drafts were written ahead of time to show the pattern. A real AI tool will vary.</p>`},
+()=>{const c=X.c2;c.l??=[];const ok=c.r==="ok";
+ const FX=[["Change 2 p.m. to noon, and keep the line about monitors. That's probably how it works.",0,"People leave their monitors behind, and nobody comes for them.","\"Probably\" is how made-up details get through. If the notes don't say it, take it out or ask."],["Change 2 p.m. to noon, and take out the line about monitors.",1,"Now every line matches the notes.","If monitors matter, ask the facilities team and add what they tell you."],["Ask the AI if the draft is correct, and send it if it says yes.",0,"It says yes, and the mistakes go out.","AI can agree with its own mistakes. Check against the notes yourself."]];
+ return `<h2>This draft sounds right. Is it?</h2><p class="lead">Two lines have a problem. Compare the draft with the notes, then select both.</p><div class="duo"><div><h3>The notes</h3>${FACTS.map(f=>`<p>${f}</p>`).join("")}</div><div><h3>The AI draft</h3>${DRAFT.map((d,k)=>`<button class="line" data-a="l${k}" aria-pressed="${c.l.includes(k)}" ${ok?"disabled":""}>${d[0]}</button>`).join("")}</div></div>${ok?fb(1,"You found both.","Desks must be packed by noon. 2 p.m. is when the floor closes, so AI swapped two real facts. And the notes never say anyone will move monitors.")+`<p class="lead">What do you do now?</p><div class="ch">${FX.map((f,i)=>`<button data-a="f${i}" aria-pressed="${c.f===i}">${f[0]}</button>`).join("")}</div>${c.f!=null?fb(FX[c.f][1],FX[c.f][2],FX[c.f][3])+(FX[c.f][1]?btn("See your result","next"):""):""}`:(c.r?fb(0,c.r[0],c.r[1]):"")+btn("Check my answer","cl")}`},
+()=>finish("You asked well, and you checked",`Remember two questions for every draft: <b>does each fact match the source, and is there anything the source never says?</b> If it's going to someone else, check the tone, the promises and the personal details too.`,`<a href="${AID}">Open the full checklist (PDF)</a><a href="#c3">Next: C3. One real task from your own job</a><button class="btn quiet go2" data-a="again" style="margin:0">Play again</button>`)],
+c3:[()=>{const o=X.c3,ch=(id,n)=>`<button class="opt" data-a="r-${id}" aria-pressed="${o.role===id}">${n}</button>`;return `<h2>What kind of work do you do?</h2><p class="lead">Pick your role, then a small task that would help you this week. They all use public or already published information.</p><div class="chips">${roles.map(x=>ch(x.id,x.n)).join("")}${ch("practice","I don't have access or a good task yet")}</div>${o.role&&TASKS[o.role]?`<div style="margin-top:28px">${o.role=="frontline"?`<p class="note" style="margin-bottom:14px">Real call notes come later, in the frontline path, inside the approved call tool.</p>`:""}${TASKS[o.role].map((k,i)=>`<div class="task"><h3>${k[0]}</h3><pre>${k[2]}</pre>${btn("Choose this one","t"+i,1)}</div>`).join("")}</div>`:""}`},
+()=>{const o=X.c3,k=tk(),pr=o.role=="practice";return `<h2>${k[0]}</h2><p class="lead">The Ask and the Format are ready. You write the Context: who will read this, and what should AI know about them?</p><label for="c3c">My Context line</label><textarea id="c3c" placeholder="For example: ${esc(k[1])}">${esc(o.ctx||"")}</textarea><p style="margin-top:20px;font-weight:600;color:var(--navy)">Your full prompt</p><pre class="out" id="pr" style="font:inherit;margin-top:6px;white-space:pre-wrap">${esc(prompt3())}</pre>${btn("Copy the prompt","cp",1)}<span id="cpd" role="status" style="margin-left:14px"></span><ol class="rules" style="margin-top:26px"><li><b>Run the three questions first:</b> approved tool, allowed information, points to no one.</li><li>Paste it into your approved AI tool.</li><li>Check the draft against your original. Change what needs changing. If nothing does, note what you checked.</li><li>Keep the AI draft and your final version. This is practice, so the usual approvals still apply before anything gets used.</li></ol>${pr?`<div class="scene"><p><b>No AI tool yet? Check this draft instead.</b> It has one mistake.</p><p>"Empty the floor 2 fridge by 4 p.m. on March 7. The kitchen closes for repairs from March 8 to 10. Please use the floor 3 kitchen."</p></div>`:""}${btn("I've done it","next")} ${btn("Pick another task","prev",1)}`},
+()=>{const o=X.c3;return `<h2>What did you check?</h2><p class="lead">This page can't tell if you did the task. The real check is two minutes with your lead, looking at the AI draft and your final version side by side.</p><label for="c3a">What I checked the draft against</label><textarea id="c3a" placeholder="For example: the published notice, line by line">${esc(o.a||"")}</textarea><label for="c3b">What I changed, or why nothing needed changing</label><textarea id="c3b" placeholder="For example: it said the 10th, and the notice says the 12th">${esc(o.b||"")}</textarea><div class="out" id="msg"></div><p class="note"><b>Before you copy:</b> take out names and anything confidential. If you can't share the draft, describe what you checked instead.</p>${btn("Copy this note","cm")}<span id="cpd" role="status" style="margin-left:14px"></span><div class="next"><a href="#core">Back to the core</a><a href="#${by[o.role]?o.role:"frontline"}">See the next steps for your role</a></div>`}]
+};
+function msg(){const o=X.c3,e=$("msg");if(!e)return;const c=s=>String(s||"").trim().replace(/[.\s]+$/,"")||"...";e.textContent=`I tried AI on a small task: ${tk()[0].replace("Practice task: a kitchen notice","the practice notice").toLowerCase()}.\nChecked against: ${c(o.a)}.\nWhat changed: ${c(o.b)}.\nDo you have two minutes to look at the draft and the final version with me?`}
+function show(focus){const m=P[cur];$("pt").textContent=m.t;$("pst").innerHTML=m.n.map((x,i)=>`<i class="${i<=step?"on":""}"></i>`).join("");$("pn").textContent=`Step ${step+1} of ${m.n.length}: ${m.n[step]}`;$("pw").innerHTML=m.w.map(x=>`<li>${x}</li>`).join("");$("play").innerHTML=V[cur][step]();if(cur=="c3"&&step==2)msg();if(focus){$("play").focus({preventScroll:true});scrollTo(0,0)}prog()}
+const copy=async s=>{let ok=1;try{await navigator.clipboard.writeText(s)}catch(e){ok=0}$("cpd").textContent=ok?"Copied":"Couldn't copy. Select the text and copy it instead."};
+$("play").addEventListener("input",e=>{const m={c3a:"a",c3b:"b",c3c:"ctx"}[e.target.id];if(!m)return;X.c3[m]=e.target.value;store.set("c3v2",X.c3);if($("pr"))$("pr").textContent=prompt3();msg()});
+$("play").addEventListener("click",e=>{
+  const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,x=X[cur],k=+a.slice(1);
+  const tog=l=>{const i=l.indexOf(k);i<0?l.push(k):l.splice(i,1);x.r=null};
+  const move=n=>{step=n;show(true)};
+  const judge=N=>[N[1].filter((g,i)=>g[1]&&!x.sel.includes(i)),N[1].filter((g,i)=>!g[1]&&x.sel.includes(i))];
+  if(a=="next")return move(step+1);if(a=="prev")return move(step-1);
+  if(a=="again"){X[cur]={};return move(0)}
+  if(a=="cp")return copy($("pr").textContent);if(a=="cm")return copy($("msg").textContent);
+  if(a=="rl"){x.back=1;return move(1)}
+  if(a=="so"){x.back=0;x.sel=[];x.r=null;return move(3)}
+  if(a.startsWith("r-")){x.role=a.slice(2);x.task=0;x.ctx="";store.set("c3v2",x)}
+  else if(/^t\d/.test(a)){if(x.task!==k)x.ctx="";x.task=k;store.set("c3v2",x);return move(1)}
+  else if(/^s\d/.test(a))x.s=k;
+  else if(/^g\d/.test(a))tog(x.sel);
+  else if(/^l\d/.test(a))tog(x.l);
+  else if(/^f\d/.test(a))x.f=k;
+  else if(a[0]=="q")x.q[a[1]]=+a[2];
+  else if(a=="ck"){const [miss,ex]=judge(NOTES[x.i]);
+    if(!miss.length&&!ex.length){if(!x.bad)x.first++;x.r="ok"}else{x.bad=1;x.r=miss.length?[`Something should still come out${miss.length>1?` (${miss.length} things)`:""}.`,"Could a colleague or neighbour work out who this is about? Look past the name."]:["You took out more than you need to.",`"${ex[0][0]}" doesn't point to anyone. Leaving out extra detail is never wrong, but AI needs enough to do the job.`]}}
+  else if(a=="nn"){x.sel=[];x.r=null;x.bad=0;if(x.i==4)return move(3);x.i++;return show(true)}
+  else if(a=="sv"){const N=SOLO[(x.tries||0)%2],[miss,ex]=judge(N);if(!miss.length&&!ex.length){x.tries=(x.tries||0)+1;return move(4)}x.r=[miss.length?"Not yet. Something would have gone in that shouldn't.":"Not yet. You took out more than you need to."];show();x.tries=(x.tries||0)+1;$("play").querySelector(".fb").scrollIntoView({block:"nearest"});return}
+  else if(a=="cl"){const w=x.l.filter(i=>DRAFT[i][1]).length,z=x.l.length-w;x.r=w==2&&!z?"ok":z?["One of those lines matches the notes.","Check each line against the notes, one at a time."]:w==1?["You found one. There's another.",x.l.some(i=>DRAFT[i][1]==1)?"This time, look for something the notes never mention.":"This time, check which time goes with what."]:["There are two problems in this draft.","Start with the times, then look for anything the notes never mention."]}
+  show();const n=$("play").querySelector(`[data-a="${a}"]`),f=$("play").querySelector(".fb");if(n)n.focus({preventScroll:true});if(f&&/^(s|ck|cl|f)/.test(a))f.scrollIntoView({block:"nearest"});
+});
+
+const views=["roles","skills","evidence","plan","measure"];
+function go(first){
+  const h=location.hash.slice(1), pm=P[h]?h:null, v=pm?"play":views.includes(h)?h:"roles", role=by[h]?h:null;
+  if(pm){if(cur!=pm){cur=pm;step=0}show()}
+  document.querySelectorAll("[data-view]").forEach(d=>d.hidden=d.dataset.view!=v);
+  document.querySelectorAll("#tabs a").forEach(a=>a.hash=="#"+(v=="play"?"roles":v)?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  if(role||!$("role").innerHTML)drawRole(role||"core");
+  if(role)scrollTo(0,$("panel").offsetTop-(document.querySelector(".top").offsetHeight)); else if(!first&&h!="main")scrollTo(0,0);
+  prog();
+}
+function prog(){const m=document.documentElement.scrollHeight-innerHeight;$("prog").style.transform=`scaleX(${m>0?Math.min(1,scrollY/m):0})`}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash==location.hash&&a.hash!="#main"){e.preventDefault();go()}});
+addEventListener("hashchange",()=>{if(location.hash!="#main")go()});addEventListener("scroll",prog,{passive:true});addEventListener("resize",prog);
+go(true);
+}
+</script>
+</body>
+</html>
