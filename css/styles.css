@@ -855,3 +855,45 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .path .p-extra { font-size: 0.8125rem; }
 .path .p-star .p-thumb { outline: 1px solid var(--navy-line); }
 @media (max-width: 960px) { .p-thumb { flex: 0 0 calc(100% + 32px); margin: -14px -16px 8px; } .p-thumb img { aspect-ratio: 2 / 1; } .path .p-extra { flex-basis: 100%; margin-top: 4px; } }
+/* Home: video pop-up */
+.vmodal { width: min(880px, calc(100vw - 32px)); max-height: calc(100vh - 32px); border: 0; border-radius: 12px; padding: 16px; background: var(--white); color: var(--ink); }
+.vmodal::backdrop { background: rgba(31, 43, 71, 0.8); }
+.vmodal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.vmodal-head h2 { margin: 0; font-size: 1.5rem; }
+.vmodal { width: min(880px, calc(100vw - 32px), calc((100vh - 140px) * 16 / 9 + 32px)); overflow-x: hidden; }
+.vmodal .cover { width: 100%; max-width: 100%; margin: 0; aspect-ratio: 16 / 9; min-width: 0; transform: none; }
+.vmodal .cover video { width: 100%; height: 100%; max-width: 100%; object-fit: contain; transform: none; }
+.vmodal .cover video { display: block; }
+
+/* Home: proof numbers and card thumbnails */
+.proof { list-style: none; margin: 0; padding: 18px 24px; background: var(--white); border-radius: 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px 28px; }
+.proof li { display: flex; align-items: center; gap: 14px; }
+.proof strong { font-family: 'Cormorant Garamond', serif; font-size: 2.25rem; line-height: 1; color: #1F2B47; white-space: nowrap; }
+.proof span { font-size: 14px; line-height: 1.4; color: #4A5266; }
+.thumb { display: block; margin: -24px -24px 4px; border-radius: 12px 12px 0 0; overflow: hidden; }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.thumb { border: 0; padding: 0; background: none; cursor: pointer; width: calc(100% + 48px); }
+.thumb:focus-visible { outline: 3px solid #1F2B47; outline-offset: -3px; }
+.vmodal-more { margin: 10px 0 0; font-size: 14px; }
+
+/* Shorter home page */
+@media (min-width: 900px) {
+  .hero-photo .ph { height: clamp(280px, min(28vw, 100svh - 380px), 370px); }
+  .hero-inner { padding-top: 32px; }
+  .hero-text { gap: 16px; padding-bottom: 28px; }
+}
+.after-hero { padding-top: 60px; }
+.thumb img { aspect-ratio: 2 / 1; }
+/* Prototypes in the same card style */
+.bg-grey-proto { background: var(--white); }
+.pgrid { max-width: 1160px; margin: 0 auto; }
+.pcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
+.pcard { background: #F3F2F0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.pcard h3 { margin: 0; font-family: Inter, sans-serif; font-size: 1.25rem; color: #1F2B47; }
+.pcard p { margin: 0; }
+.pc-eye { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5A6275; }
+.pc-chip { align-self: flex-start; background: #FBE6E1; color: #1F2B47; font-weight: 600; font-size: 14px; padding: 6px 10px; border-radius: 6px; }
+.pc-desc { font-size: 14px; color: #4A5266; line-height: 1.55; }
+.pc-tools { font-size: 12.5px; color: #5A6275; }
+a.thumb { width: auto; }
+.pcard .go-row { margin-top: auto; }
