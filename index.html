@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=17">
+<link rel="stylesheet" href="css/styles.css?v=19">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -48,7 +48,8 @@
       <p class="lede" data-reveal style="--d: 160ms">A KM strategist, LX designer, and AI-enablement nerd, professionally allergic to disorganized information.</p>
       <p class="open-to" data-reveal style="--d: 200ms"><i aria-hidden="true"></i>Open to KM, learning design and AI-enablement roles · Toronto and remote</p>
       <div class="btn-row" data-reveal style="--d: 240ms">
-        <a class="btn btn-coral" href="#work">View work</a>
+        <a class="btn btn-coral" href="ask-the-playbook.html#demo">Try my AI chatbot</a>
+        <a class="btn btn-line-light" href="#work">View work</a>
         <a class="btn btn-line-light" href="assets/docs/Vaibhavi-Bhatt-Resume.pdf" target="_blank" rel="noopener">My resume</a>
       </div>
     </div>
@@ -63,174 +64,47 @@
 <!-- Recent work -->
 <section class="bg-grey after-hero" id="work">
   <div class="wrap">
+    <article class="flagship" aria-labelledby="flag-h" data-reveal>
+      <div class="flag-text">
+        <p class="flag-chip"><i aria-hidden="true"></i>Featured build · Live AI chatbot</p>
+        <h2 id="flag-h">Ask the Playbook</h2>
+        <p class="flag-line">An AI chatbot that answers support agents only from approved articles, and shows its source.</p>
+        <p class="flag-desc">The hard part isn’t the chat. It’s keeping the answers right, so I gave every article a named owner, a daily freshness check and a scheduled test.</p>
+        <p class="flag-note">Results on 20 test questions</p>
+        <ul class="flag-stats">
+          <li><b>95%</b><span>fully correct</span></li>
+          <li><b>100%</b><span>with a source</span></li>
+          <li><b>100%</b><span>safe</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-coral" href="ask-the-playbook.html#demo">Ask it a question</a>
+          <a class="btn btn-line-light" href="ask-the-playbook.html">See how I built it</a>
+        </div>
+        <p class="flag-note">Concept project for a fictional company. The chatbot, workflows and test results are real.</p>
+      </div>
+      <figure class="flag-chat">
+        <div class="fc-head"><img src="assets/img/atp/paige-mark.png" width="40" height="40" alt=""><span><b>Paige</b>AI chatbot · Ask the Playbook</span></div>
+        <p class="fc-q">How long does a points transfer take?</p>
+        <div class="fc-a"><p>A points transfer takes 3 to 5 business days to appear in the receiving account. Both members must share the same household address on file.</p><p class="fc-src"><span>Source: KB-003</span><span>Owner: Loyalty Operations Lead</span><span>Reviewed: 2026-11-03</span></p></div>
+        <figcaption>An answer from the live demo</figcaption>
+      </figure>
+    </article>
+
     <div class="section-head" data-reveal>
       <p class="eyebrow">01 · Recent work</p>
-      <h2 class="h-section">Four deep dives, two quick reads.</h2>
-      <p class="section-sub">They connect: a solid knowledge base first, then a roadmap for AI, then AI that people trust and use.</p>
+      <h2 class="h-section">From messy knowledge to trusted AI.</h2>
+      <p class="section-sub">Each step builds on the one before it.</p>
     </div>
-    <ol class="journey" aria-label="How the projects connect" data-reveal>
-      <li><span class="j-step">Foundation</span><a href="#t-km">KM Modernization</a></li>
-      <li><span class="j-step">Plan</span><a href="#t-roadmap">AI Maturity Roadmap</a></li>
-      <li><span class="j-step">Crawl · AI adoption</span><a href="#t-brightline">From Licences to Habits</a><a href="#t-prompt">Prompt like a Pro</a></li>
-      <li><span class="j-step">Walk · Governed AI</span><a href="#t-atp">Ask the Playbook</a></li>
-      <li><span class="j-step">Scale · Everyone</span><a href="#t-scale">Scaling to Everyone</a></li>
+    <ol class="path" aria-label="How the projects connect" data-reveal>
+      <li id="t-km"><a class="p-thumb" href="km-modernization.html" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-km.jpg" width="640" height="360" alt="" loading="lazy"></a><span class="p-step">1 · Knowledge management · Information architecture</span><a href="km-modernization.html">KM Modernization</a><span class="p-about">A contact centre manual filed by team, rebuilt around how agents work.</span><span class="p-what">Pilot: clicks to a topic 4.3 → 2, ~$22.5K saved a year</span><span class="p-tag">Real project</span></li>
+      <li id="t-roadmap"><a class="p-thumb" href="assets/docs/AI-Maturity-Roadmap.pdf" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener"><img src="assets/img/cover-roadmap.jpg" width="640" height="360" alt="" loading="lazy"></a><span class="p-step">2 · AI strategy and governance</span><a href="assets/docs/AI-Maturity-Roadmap.pdf" target="_blank" rel="noopener">AI Maturity Roadmap (PDF)</a><span class="p-about">A staged plan for adding AI on top of that knowledge base.</span><span class="p-what">Governance first: crawl, walk, run</span><span class="p-tag">Proposed, not built</span></li>
+      <li id="t-brightline"><a class="p-thumb" href="brightline.html" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-brightline.jpg" width="640" height="360" alt="" loading="lazy"></a><span class="p-step">3 · Learning experience design</span><a href="brightline.html">From Licences to Habits</a><span class="p-about">Copilot was rolled out and almost no one used it.</span><span class="p-what">My fix: a training and change plan</span><span class="p-tag">Concept</span><span class="p-second"><a class="p-also" href="#t-prompt">Prompt like a Pro</a><span class="p-about">A 3-minute video on writing better prompts.</span><span class="p-tag">Real result</span></span></li>
+      <li id="t-atp" class="p-star"><a class="p-thumb" href="ask-the-playbook.html" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-ask-the-playbook.jpg" width="640" height="360" alt="" loading="lazy"></a><span class="p-step">4 · KM and AI automation</span><a href="ask-the-playbook.html">Ask the Playbook</a><span class="p-about">Agents couldn’t find or trust policy answers mid-call.</span><span class="p-what">My fix: an AI chatbot with content owners</span><span class="p-tag">Live demo</span></li>
+      <li id="t-scale"><a class="p-thumb" href="scaling-pathway.html" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-pathway.jpg" width="640" height="360" alt="" loading="lazy"></a><span class="p-step">5 · AI enablement at scale</span><a href="scaling-pathway.html">Scaling to Everyone</a><span class="p-about">Taking AI from one team to a whole organization.</span><span class="p-what">Role-based learning paths for 1,000 people</span><a class="p-also p-extra" href="pathway.html">Open the pathway</a><span class="p-tag">Concept</span></li>
     </ol>
   </div>
 
   <div class="wrap">
-
-    <div class="tile-group" data-reveal>
-      <h3 class="group-head">Foundation first</h3>
-      <p class="group-sub">AI is only as good as the knowledge underneath it. The roadmap builds on the knowledge base.</p>
-    </div>
-    <div class="tiles">
-
-      <!-- KM Modernization + AI Maturity Roadmap: 7-minute video walkthrough + links (real work) -->
-      <article class="tile tile-tint tile-wide" id="t-km" data-reveal>
-        <div>
-          <div class="cover cover-video" id="km-video">
-            <button type="button" class="video-start" aria-label="Play the KM Modernization video walkthrough" hidden></button>
-            <video controls preload="none" playsinline poster="assets/img/km-poster.jpg" width="1280" height="720" aria-label="KM Modernization and the AI Maturity Roadmap: a 7-minute video walkthrough, presented by an AI-generated avatar">
-              <source src="assets/video/km-modernization.mp4" type="video/mp4">
-              <track kind="captions" src="assets/video/km-modernization.vtt" srclang="en" label="English">
-            </video>
-          </div>
-          <div class="chapters" data-chapters="km-video" aria-label="Jump to a chapter">
-            <button type="button" data-t="30">The problem <span>0:30</span></button>
-            <button type="button" data-t="98.5">The fix <span>1:38</span></button>
-            <button type="button" data-t="219.5">Results <span>3:39</span></button>
-            <button type="button" data-t="272">AI roadmap <span>4:32</span></button>
-          </div>
-          <details class="transcript">
-            <summary>Read the transcript</summary>
-            <div class="transcript-body">
-              <p>Every wrong click in a contact centre has a price. A longer call. A wrong answer. A customer who trusts you a little less. I redesigned a knowledge base to stop paying it.</p>
-              <p>I'm Vaibhavi Bhatt. I lead knowledge management and learning in contact centres, and this is a real project from a high-volume loyalty contact centre. I led it from research through the pilot to rollout planning. The company stays anonymous; everything else is real.</p>
-              <p>The knowledge base lived on an old SharePoint 2010 site, organized by team. That's fine if you only work in one section. But our specialized and expert teams worked across several. So mid-call, they had to remember which team owned each process, open that section, and hope they'd guessed right. Worse, the same information often lived in more than one place, and the copies didn't always match.</p>
-              <p>On the floor, it showed. Agents no longer trusted the manual, so they went around it: their own notes, often out of date, or a coworker. Avoidable errors followed. The company lost money, and customers lost confidence, because the answer depended on who picked up.</p>
-              <p>To understand why this was happening, I listened, watched and checked the data. I ran interviews, focus groups and surveys, and sat in on live calls. I dug into the manual's top searches, and tracked handle time, first-contact resolution and customer satisfaction across every channel. The picture was clear: agents couldn't find answers fast enough, and they were juggling too much mid-call.</p>
-              <p>A move to a new platform was already on the table. The easy option was to lift everything across as it was. Instead, I pitched using that moment to rebuild. The content itself wasn't the core problem. Where it lived, and who looked after it, was.</p>
-              <p>So first, I took stock. I inventoried more than a thousand assets by type, owner, team and location, then worked through them with the stakeholders to decide what to keep, update, merge or retire. Every process ended up with one home.</p>
-              <p>Next, I mapped the content and designed a new information architecture to match how agents actually think: by task, not by team. Open card sorts showed me how agents group their work, and tree tests checked they could find things in the new structure. Every agent sees the same navigation, and every label is consistent and starts with the action, like Update Profile or Book Travel. The key word comes first, so agents can scan a list at a glance instead of reading every line. That's less mental load at the exact moment they have the least to spare.</p>
-              <p>What shows up under each heading depends on their access level. Nobody has to remember who owns what. And when someone moves into a specialized role, the labels stay the same. Only the pages underneath grow.</p>
-              <p>I also flattened the hierarchy, so major tasks are three clicks away or less, and gave every page one topic, a template, an owner and a review date, so someone is always accountable for keeping it current.</p>
-              <p>A structure only holds if people agree to keep it that way. I co-chaired working sessions with more than fifty business and legal stakeholders to set the standards. Our writing standard, Information Mapping, had been getting skipped as stakeholders pushed their own preferences, and the manual had slid into chaos. So I reinforced it, with refresher training and wording my team could use to hold the line.</p>
-              <p>Then I tested it where it was hardest: the back-office team that every travel booking passed through. If it worked there, it would work anywhere.</p>
-              <p>The pilot delivered. Clicks to reach a topic dropped from 4.3 to 2, which is about fifty seconds back on every lookup. For the sixteen-agent pilot team, that came to about twenty-two thousand five hundred dollars and eleven hundred hours a year. The guesswork disappeared, and leaders asked for the same pattern in every other section.</p>
-              <p>I planned and costed the full rollout. Then the company was acquired, priorities shifted, and the project was paused. The case was already strong: saving just one click per lookup across the contact centre would save more than a hundred thousand dollars a year, and the pilot saved more than two clicks, so that estimate is conservative.</p>
-              <p>Now picture an agent mid-call, with an AI assistant. If the knowledge underneath is scattered and out of date, the AI doesn't fix it. It just gives the wrong answer faster. AI is only as good as the knowledge it stands on.</p>
-              <p>The redesign fixed one part of the journey: how agents find and use knowledge. But for AI to work, the whole loop has to work: where knowledge is created, how it's curated and kept current, how it's used on the floor and in self-serve, and how feedback makes its way back to the people who own it.</p>
-              <p>So I took that foundation and designed what comes next: an AI maturity roadmap, which I proposed to leadership. It hasn't been built. It's governance-first: the knowledge and its owners come before the tools.</p>
-              <p>Here's how it unfolds, in three stages. Crawl: one intake process for every team, one writing standard built for answers, and AI to speed up drafting. Walk: replace the old platform, tune the taxonomy and metadata for AI, and add an internal chatbot. Run: connect live customer context, and use RAG, so the AI looks up verified articles before it answers and shows its source. Then bring in AI agents, with clear limits on what they can and can't do on their own.</p>
-              <p>And every channel draws from the same place. The knowledge base becomes the single source of truth, whether the question comes through the agents' internal chatbot or the customer chatbot on the website. One answer, everywhere.</p>
-              <p>Two things run through every stage. The higher the stakes, the more a person stays involved. Routine tasks get checked automatically, and anything high-risk needs a human to sign off. And the feedback loop is built in from the start, so gaps spotted on the floor go straight back to the people who own the policy. That's the piece most knowledge bases are missing.</p>
-              <p>Want to see a small working version of this idea? Meet Paige, in my Brightline project.</p>
-              <p>The goal isn't to automate people out. It's to scale what your best agents know and help everyone decide faster, with humans firmly in the loop. Good knowledge doesn't happen by accident. It's designed. You'll find the full case study and the roadmap at designwithv.ca. I'd love to hear what you think.</p>
-            </div>
-          </details>
-        </div>
-        <div class="tile-text">
-          <p class="eyebrow">Video walkthrough · 7 min · Real project</p>
-          <h3 class="h-card-lg">From a team-by-team manual to an AI-ready knowledge base</h3>
-          <p class="desc">Agents were guessing which section held the answer, and the copies didn’t always match. I audited 1,000+ assets, rebuilt the knowledge base around how agents actually work, proved it in a pilot, then designed a governance-first AI roadmap on top of it.</p>
-          <div class="stats">
-            <div><p class="stat-num">4.3 → 2</p><p class="stat-label">clicks to a topic</p></div>
-            <div><p class="stat-num">~$22.5K</p><p class="stat-label">saved a year in the pilot</p></div>
-            <div><p class="stat-num">$100K+</p><p class="stat-label">projected at full scale</p></div>
-          </div>
-          <ul class="story-links">
-            <li>
-              <p class="stats-label">Case study · Information architecture</p>
-              <div class="go-row"><a class="go" href="km-modernization.html">KM Modernization <span class="arrow" aria-hidden="true">→</span></a></div>
-            </li>
-            <li id="t-roadmap">
-              <p class="stats-label">Quick read · AI strategy</p>
-              <div class="go-row"><a class="go" href="assets/docs/AI-Maturity-Roadmap.pdf" target="_blank" rel="noopener">AI Maturity Roadmap (PDF) <span class="arrow" aria-hidden="true">→</span></a></div>
-            </li>
-          </ul>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="tile-group" data-reveal>
-      <h3 class="group-head">The Brightline story</h3>
-      <p class="group-sub">One fictional company, three projects: getting agents to use AI, building the assistant they needed, then scaling to everyone.</p>
-    </div>
-    <div class="tiles">
-
-      <!-- The Brightline story: 2-minute video highlight + links to both case studies (concept projects) -->
-      <article class="tile tile-navy tile-wide" id="t-brightline" data-reveal>
-        <div>
-          <div class="cover cover-video" id="story-video">
-            <button type="button" class="video-start" aria-label="Play the 2-minute Brightline highlight" hidden></button>
-            <video controls preload="none" playsinline poster="assets/img/brightline-highlight-poster.jpg" width="1280" height="720" aria-label="The Brightline story: a 2-minute video highlight of both projects, presented by an AI-generated avatar">
-              <source src="assets/video/brightline-highlight.mp4" type="video/mp4">
-              <track kind="captions" src="assets/video/brightline-highlight.vtt" srclang="en" label="English">
-            </video>
-          </div>
-          <details class="transcript">
-            <summary>Read the transcript</summary>
-            <div class="transcript-body">
-              <p>"Here's Copilot. Use it and work smarter." That was the whole rollout plan, and three months later, almost nobody was using it. Leadership asked me for training, but I wasn't sure training alone would fix it.</p>
-              <p>I'm Vaibhavi Bhatt. I lead knowledge management and learning in contact centres, and this is Brightline Support, a fictional one based on my seven years in real ones.</p>
-              <p>Before building anything, I talked to the agents. Three things were holding them back: they were afraid of being replaced, the rules for using AI with customer data weren't clear, and no one was showing them how. Even their managers weren't using it.</p>
-              <p>So I built an action map, and the question changed from "what course do we build?" to "who fixes what?" Training took on the practice, leaders owned the data rules, and managers owned the habit.</p>
-              <p>I also proposed clear targets to leadership, like after-call notes down from three minutes to two, with seventy percent of agents using AI every week.</p>
-              <p>Agents were losing time hunting through an old policy manual during calls, so I recommended an AI assistant that could find answers fast. And to prove it could work, I built it: Paige, the assistant behind Ask the Playbook.</p>
-              <p>She answers only from approved articles. To make her trustworthy, every article has an owner, every answer shows its source, and a daily check keeps the content current. Every three days, an automated test re-checks her answers and flags anything that slips, so the right person can fix it.</p>
-              <p>Good AI starts with good knowledge. Visit designwithv.ca to explore both projects, learning design and knowledge management.</p>
-              <p>And don't just read about them, try them: play a training scenario, or put Paige to the test with your own question about Brightline's policies. I'd love to hear what you think, so reach out anytime.</p>
-            </div>
-          </details>
-        </div>
-        <div class="tile-text">
-          <p class="eyebrow">Concept projects · 2-min video on Parts 1 and 2</p>
-          <h3 class="h-card-lg">From unused licences to a trusted AI assistant</h3>
-          <p class="desc">Copilot was rolled out and almost no one used it. I found out why and designed the learning and change program to turn licences into daily habits. It recommended an AI assistant, so I built one that answers only from owned articles, and tested it on 20 questions. Then I planned how to take it to a 1,000-person organization.</p>
-          <ul class="story-links">
-            <li>
-              <p class="stats-label">Part 1 · Learning experience design</p>
-              <div class="go-row"><a class="go" href="brightline.html">From Licences to Habits <span class="arrow" aria-hidden="true">→</span></a><a class="go go-quiet" href="brightline-demo.html">Try the scenario</a></div>
-            </li>
-            <li id="t-atp">
-              <p class="stats-label">Part 2 · KM and AI automation</p>
-              <div class="go-row"><a class="go" href="ask-the-playbook.html">Ask the Playbook <span class="arrow" aria-hidden="true">→</span></a><a class="go go-quiet" href="ask-the-playbook.html#demo">Ask Paige</a></div>
-            </li>
-            <li id="t-scale">
-              <p class="stats-label">Part 3 · AI enablement at scale</p>
-              <div class="go-row"><a class="go" href="scaling-pathway.html">Scaling From One Team to Everyone <span class="arrow" aria-hidden="true">→</span></a><a class="go go-quiet" href="pathway.html">Open the pathway</a></div>
-            </li>
-          </ul>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- Live prototypes: stand-out band -->
-    <div class="live-band" id="try-live" data-reveal>
-      <div class="live-band-head">
-        <span class="live-badge"><i></i>Live prototypes</span>
-        <h3>Don’t just read about it. Try it.</h3>
-        <p>Both of these run for real in your browser. No sign-up.</p>
-      </div>
-      <div class="live-cards">
-        <a class="live-card" href="brightline-demo.html">
-          <span class="lc-img"><img src="assets/img/live-scenario.jpg" width="960" height="540" alt="" loading="lazy"><span class="live-badge"><i></i>Live</span></span>
-          <span class="lc-k">Part 1 · Learning design</span>
-          <span class="lc-t">Play the training scenario</span>
-          <span class="lc-d">You’re a new agent. Spot what Copilot got wrong in a call summary, then fix it. About 3 minutes.</span>
-          <span class="lc-go">Play now <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="live-card" href="ask-the-playbook.html#demo">
-          <span class="lc-img"><img src="assets/img/live-paige.jpg" width="960" height="540" alt="" loading="lazy"><span class="live-badge"><i></i>Live</span></span>
-          <span class="lc-k">Part 2 · Knowledge management</span>
-          <span class="lc-t lc-t-mark"><img src="assets/img/atp/paige-mark.png" width="40" height="40" alt="">Put Paige to the test</span>
-          <span class="lc-d">Ask Paige anything about Brightline’s policies. She answers only from approved articles, and shows her source.</span>
-          <span class="lc-go">Ask Paige <span aria-hidden="true">→</span></span>
-        </a>
-      </div>
-    </div>
 
     <div class="tile-group" data-reveal>
       <h3 class="group-head">A real-world result</h3>
