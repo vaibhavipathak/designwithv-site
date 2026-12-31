@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+AI Maturity Roadmap. Proposed, not built.
+
+00:00:02.950 --> 00:00:06.758
+Now picture an agent mid-call, with an AI assistant.
+
+00:00:06.788 --> 00:00:11.852
+If the knowledge underneath is scattered and out of
+date, the AI doesn't fix it.
+
+00:00:11.882 --> 00:00:14.292
+It just gives the wrong answer faster.
+
+00:00:14.322 --> 00:00:17.773
+AI is only as good as the knowledge it stands on.
+
+00:00:17.803 --> 00:00:23.160
+The redesign fixed one part of the journey: how
+agents find and use knowledge.
+
+00:00:23.189 --> 00:00:30.176
+But for AI to work, the whole loop has to work:
+where knowledge is created, how it's curated and
+kept current,
+
+00:00:30.206 --> 00:00:37.121
+how it's used on the floor and in self-serve, and
+how feedback makes its way back to the people who
+own it.
+
+00:00:37.151 --> 00:00:41.583
+So I took that foundation and designed what comes
+next:
+
+00:00:41.613 --> 00:00:46.165
+an AI maturity roadmap, which I proposed to
+leadership.
+
+00:00:46.195 --> 00:00:47.880
+It hasn't been built.
+
+00:00:47.910 --> 00:00:53.996
+It's governance-first: the knowledge and its owners
+come before the tools.
+
+00:00:54.026 --> 00:00:57.477
+Here's how it unfolds, in three stages.
+
+00:00:57.506 --> 00:01:00.281
+Crawl: one intake process for every team,
+
+00:01:00.311 --> 00:01:05.052
+one writing standard built for answers, and AI to
+speed up drafting.
+
+00:01:05.082 --> 00:01:10.959
+Walk: replace the old platform, tune the taxonomy
+and metadata for AI, and add an internal chatbot.
+
+00:01:10.989 --> 00:01:14.056
+Run: connect live customer context, and use RAG,
+
+00:01:14.086 --> 00:01:19.079
+so the AI looks up verified articles before it
+answers and shows its source.
+
+00:01:19.109 --> 00:01:24.915
+Then bring in AI agents, with clear limits on what
+they can and can't do on their own.
+
+00:01:24.945 --> 00:01:27.923
+And every channel draws from the same place.
+
+00:01:27.953 --> 00:01:30.844
+The knowledge base becomes the single source of
+truth,
+
+00:01:30.874 --> 00:01:36.536
+whether the question comes through the agents'
+internal chatbot or the customer chatbot on the
+website.
+
+00:01:36.566 --> 00:01:38.622
+One answer, everywhere.
+
+00:01:38.652 --> 00:01:41.051
+Two things run through every stage.
+
+00:01:41.081 --> 00:01:44.405
+The higher the stakes, the more a person stays
+involved.
+
+00:01:44.434 --> 00:01:50.313
+Routine tasks get checked automatically, and
+anything high-risk needs a human to sign off.
+
+00:01:50.343 --> 00:01:53.023
+And the feedback loop is built in from the start,
+
+00:01:53.053 --> 00:01:57.512
+so gaps spotted on the floor go straight back to the
+people who own the policy.
+
+00:01:57.542 --> 00:02:00.324
+That's the piece most knowledge bases are missing.
+
+00:02:00.354 --> 00:02:03.015
+Want to see a small working version of this idea?
+
+00:02:03.045 --> 00:02:05.600
+Meet Paige, in my Brightline project.
+
+00:02:05.630 --> 00:02:08.151
+The goal isn't to automate people out.
+
+00:02:08.181 --> 00:02:12.979
+It's to scale what your best agents know and help
+everyone decide faster,
+
+00:02:13.009 --> 00:02:15.149
+with humans firmly in the loop.
+
+00:02:15.179 --> 00:02:17.764
+Good knowledge doesn't happen by accident.
+
+00:02:17.794 --> 00:02:19.024
+It's designed.
+
+00:02:19.054 --> 00:02:23.755
+You'll find the full case study and the roadmap at
+designwithv.ca.
+
+00:02:23.785 --> 00:02:25.554
+I'd love to hear what you think.

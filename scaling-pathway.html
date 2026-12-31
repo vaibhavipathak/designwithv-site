@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=17">
+<link rel="stylesheet" href="css/styles.css?v=25">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -45,6 +45,7 @@
     <a class="back" href="index.html#work"><span aria-hidden="true">←</span> All work</a>
     <p class="eyebrow" data-reveal>Concept project · Brightline, Part 3 · AI enablement</p>
     <h1 class="h-page" data-reveal>Scaling From One Team to Everyone</h1>
+    <button type="button" class="watch" data-open="scale-modal"><img src="assets/img/thumb-part3-video.jpg" width="640" height="360" alt=""><span>Watch the walkthrough · 3 min</span></button>
     <p class="cs-subtitle" data-reveal>A role-based AI learning pathway for a 1,000-person organization</p>
     <p class="lede" data-reveal>Brightline got one team using AI. Then leaders asked, “Can we do this for everyone?” Here’s how I’d do it, as the in-house AI enablement lead.</p>
     <p class="small" data-reveal>5-minute read · 6 stages. Brightline is a fictional company, and every number is a scenario target, not a result.</p>
@@ -143,6 +144,7 @@
  <li class="wave-on"><strong>Months 4–5</strong>Two launch waves, leads before their teams.</li>
  <li><strong>Month 6</strong>Measure, fix the gaps and hand over. Then quarterly check-ins.</li>
  </ol>
+    <p class="cs-text" data-reveal><strong>Wave gate.</strong> The next wave starts when the last group’s problems are fixed, its leads are reviewing AI-assisted work each week, weekly use is rising and there are no open data incidents.</p>
   </div>
 </section>
 
@@ -153,7 +155,9 @@
       <h2 class="h-section">Track behaviour, not completions</h2>
       <p>High scores with low usage point to a workplace barrier, not a training gap. Each result says what to fix next, and feeds the next diagnosis.</p>
     </div>
-    <div class="tbl-wrap" tabindex="0" role="region" aria-label="Four measures"><table class="tbl tbl-wide"><thead><tr><th scope="col">Measure</th><th scope="col">Target</th><th scope="col">If it’s missed</th></tr></thead><tbody><tr><td>Did the work get better?</td><td>Each role’s own goal, with zero data incidents</td><td>If usage is good but quality falls, strengthen the checking step</td></tr><tr><td>Are people using it?</td><td>70% use AI weekly on a named task, 11 weeks after they start</td><td>Fix time, rules or manager support. More training won’t help</td></tr><tr><td>Can they do it?</td><td>Every module has its own proof of skill</td><td>Revise that module and test it again</td></tr><tr><td>Was it worth their time?</td><td>4 out of 5 for relevance</td><td>Ask what didn’t match their work, then change the examples</td></tr></tbody></table></div><div class="go-row"><a class="go" href="pathway.html#measure">Full measurement plan <span class="arrow" aria-hidden="true">→</span></a></div>
+    <div class="tbl-wrap" tabindex="0" role="region" aria-label="Four measures"><table class="tbl tbl-wide"><thead><tr><th scope="col">Measure</th><th scope="col">Target</th><th scope="col">If it’s missed</th></tr></thead><tbody><tr><td>Did the work get better?</td><td>Each role’s own goal, with zero data incidents</td><td>If usage is good but quality falls, strengthen the checking step</td></tr><tr><td>Are people using it?</td><td>70% use AI weekly on a named task, 11 weeks after they start</td><td>Fix time, rules or manager support. More training won’t help</td></tr><tr><td>Can they do it?</td><td>Every module has its own proof of skill</td><td>Revise that module and test it again</td></tr><tr><td>Was it worth their time?</td><td>4 out of 5 for relevance</td><td>Ask what didn’t match their work, then change the examples</td></tr></tbody></table></div>
+    <p class="cs-text" data-reveal><strong>Where the data comes from.</strong> Usage reports, lead reviews, QA reviews, time samples and the incident log.</p>
+    <p class="cs-text" data-reveal><strong>After month 6.</strong> Each part has an owner and a review date, so training doesn’t go stale.</p><div class="go-row"><a class="go" href="pathway.html#measure">Full measurement plan <span class="arrow" aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
@@ -190,6 +194,38 @@
 </section>
 
 </main>
+<dialog class="vmodal" id="scale-modal" aria-labelledby="scale-modal-h">
+  <div class="vmodal-head"><h2 id="scale-modal-h">Scaling From One Team to Everyone</h2><button class="btn btn-sm btn-line" type="button" data-close>Close</button></div>
+  <div class="cs-video">
+      <div class="cover cover-video" id="scale-video">
+        <button type="button" class="video-start" aria-label="Play the Scaling to Everyone video" hidden></button>
+        <video controls preload="none" playsinline poster="assets/img/part3-poster.jpg" width="1280" height="720" aria-label="Scaling From One Team to Everyone: a 3-minute narrated walkthrough in an AI-generated voice">
+          <source src="assets/video/brightline-part3.mp4" type="video/mp4">
+          <track kind="captions" src="assets/video/brightline-part3.vtt" srclang="en" label="English">
+        </video>
+      </div>
+      <p class="small muted">Narrated slides · about 3 min · AI-generated version of my voice · Brightline is fictional</p>
+      <details class="transcript">
+        <summary>Read the transcript</summary>
+        <div class="transcript-body">
+          <p>Part one got one support team using AI. Part two gave them an assistant they could trust. Then leaders asked: can we do this for everyone?</p>
+          <p>I’m Vaibhavi Bhatt. In this concept project, I’m Brightline’s in-house AI enablement lead, and this is my plan to take AI from one team to a thousand people. Brightline is a fictional company, and every number here is a target, not a result.</p>
+          <p>Scaling is where most AI rollouts stall. Buying licences is the easy part. Without a plan, a few enthusiasts race ahead, most people never really start, and some paste in information that should never leave the building. The money is spent, but the work doesn’t change.</p>
+          <p>Brightline has seen this once already. When Copilot first rolled out, almost no one used it. Fixing that took work with one team. Doing it for a thousand people takes a plan.</p>
+          <p>A good enablement plan ties AI to real tasks in each role, sets the rules before people get access, and brings managers on board first. Here’s how I’d build it, in six steps.</p>
+          <p>“Train everyone on AI” tells you what to do, not what should change. So I’d start by sitting down with leadership to agree on what success looks like. For example: seventy percent using AI every week on a named task, everyone through the safe-use core before they get access, and zero data incidents.</p>
+          <p>Next, I’d find out what’s stopping each role. Often it isn’t a learning problem. If the rules are unclear, leadership needs to make a decision, and a course won’t fix that. And if people don’t see what’s in it for them, or they’re worried about their jobs, they need honest answers, manager support and early wins.</p>
+          <p>That shows me where training can make a difference, so that’s where I’d focus the design. Everyone starts with the same thirty-minute core, then takes a path that fits their work. I’d group people by what they do with AI, not by department: seven paths, from frontline agents to executives.</p>
+          <p>The format depends on the skill. For safe-use rules, a short lesson and quiz is enough. For judgment, people need a scenario to work through, and tone is best practised in a live session. Habits come from using it on the job.</p>
+          <p>I’d use AI to get to a first draft faster. Then experts check that it’s right, and people who do the job try each piece before it launches.</p>
+          <p>You can train a thousand people fairly quickly. Helping them actually use it takes longer, so I’d plan for about six months: a pilot first, then waves, with managers going before their teams.</p>
+          <p>Once it’s running, I’d look at what people do, not just who finished the course. If they can use AI but don’t, more training won’t help. I’d check whether they have the time, clear rules and a manager who supports them.</p>
+          <p>One team showed me where to start. With the right enablement plan, AI can become everyday work for everyone.</p>
+        </div>
+      </details>
+  </div>
+</dialog>
+
 
 <footer class="footer" id="contact">
   <div class="wrap">
@@ -216,5 +252,6 @@
 
 <script src="js/main.js" defer></script>
 <script src="js/stages.js" defer></script>
+<script src="js/video-modal.js" defer></script>
 </body>
 </html>

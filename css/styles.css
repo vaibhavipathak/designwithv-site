@@ -897,3 +897,21 @@ figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }
 .pc-tools { font-size: 12.5px; color: #5A6275; }
 a.thumb { width: auto; }
 .pcard .go-row { margin-top: auto; }
+
+/* Project pages: small walkthrough tile */
+.cs-head { position: relative; }
+.watch { display: flex; flex-direction: column; gap: 8px; width: min(260px, 100%); padding: 0; border: 0; background: none; color: inherit; font: inherit; font-size: 0.85rem; font-weight: 600; line-height: 1.35; text-align: left; cursor: pointer; }
+.watch img { width: 100%; height: auto; border-radius: 10px; }
+.watch:hover span { text-decoration: underline; }
+.watch-inline { color: var(--ink); }
+@media (min-width: 1000px) {
+  .cs-head > .watch { position: absolute; top: 56px; right: 32px; }
+  .cs-head > .watch ~ .lede, .cs-head > .watch ~ .cs-subtitle, .cs-head > h1 { max-width: calc(100% - 300px); }
+  .ba.ba-wide { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+}
+.ba-gif { display: block; width: 100%; padding: 0; border: 0; background: var(--white); cursor: zoom-in; }
+.ba-gif img { width: 100%; height: auto; }
+@media (max-width: 999px) { .cs-head > .watch { margin-block: 4px 10px; } }
+.next-row { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 40px; }
+.next-row > a { flex: 1 1 320px; min-width: 0; }
+.next-row > a { font-size: clamp(1.4rem, 2.8vw, 2.25rem); }

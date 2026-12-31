@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=17">
+<link rel="stylesheet" href="css/styles.css?v=25">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -45,6 +45,7 @@
     <a class="back" href="index.html#work"><span aria-hidden="true">←</span> All work</a>
     <p class="eyebrow" data-reveal>Concept project · Learning experience design and change management</p>
     <h1 class="h-page" data-reveal style="--d: 60ms">From Licences to Habits</h1>
+    <button type="button" class="watch" data-open="story-modal"><img src="assets/img/thumb-part1-v2.jpg" width="640" height="360" alt=""><span>Watch the walkthrough · 2½ min</span></button>
     <p class="cs-subtitle" data-reveal style="--d: 100ms">An AI enablement program for contact centre agents</p>
     <p class="lede" data-reveal style="--d: 140ms">Copilot was rolled out and almost no one used it. I found out why, designed the change and learning program, and set clear targets to measure success.</p>
     <p class="small" data-reveal>5-minute read · 6 stages. Brightline is a fictional company, and every number is a scenario target, not a result.</p>
@@ -58,34 +59,7 @@
 </section>
 <section class="section bg-white snap">
   <div class="wrap stack gap-32">
-    <div class="cs-video" data-reveal>
-      <div class="cover cover-video" id="part1-video">
-        <button type="button" class="video-start" aria-label="Play the From Licences to Habits video" hidden></button>
-        <video controls preload="none" playsinline poster="assets/img/brightline-part1-short-poster.jpg" width="1280" height="720" aria-label="From Licences to Habits: a 2-minute video walkthrough, presented by an AI-generated avatar">
-          <source src="assets/video/brightline-part1-short.mp4" type="video/mp4">
-          <track kind="captions" src="assets/video/brightline-part1-short.vtt" srclang="en" label="English">
-        </video>
-      </div>
-      <p class="small muted">Video walkthrough · about 2½ min · presented by an AI-generated avatar of me, in my cloned voice</p>
-      <details class="transcript">
-        <summary>Read the transcript</summary>
-        <div class="transcript-body">
-          <p>“Here’s Copilot. Use it and work smarter.”</p>
-          <p>Imagine that’s all you’re told. You’ve just finished a difficult call, there’s a new tool on your screen, and you’re wondering, “Is this here to replace me?”</p>
-          <p>That’s life at Brightline Support, a fictional contact centre based on my seven years in real ones. I’m Vaibhavi Bhatt, and this is part one of the Brightline story.</p>
-          <p>Leadership had invested in Copilot licences expecting efficiency gains. But with little to show for it after three months, they asked me to teach agents how to use it. Nobody was fighting it. Agents just weren’t using it.</p>
-          <p>Training might help. But first, I needed to know what was holding them back. My research uncovered a few reasons. Agents were worried about losing their jobs to AI. They were also afraid of getting in trouble, because they weren’t sure what customer information was safe to put in Copilot. And no one had shown them how this helps on a real call.</p>
-          <p>A course could fix some of that, but not all of it. So I built an action map, starting with the business goal and working back to what agents need to do, and what’s stopping them. It made one thing clear: this was a change problem as much as a training problem.</p>
-          <p>The map showed me what needed to change. To plan how people would get there, I used ADKAR, which follows how a person actually comes around to something new.</p>
-          <p>First, awareness and desire: “Why are we doing this, and what’s in it for me?” Leaders answer that early and honestly, including the question about jobs.</p>
-          <p>Then knowledge and ability. This is where training comes in: safety rules first, then practice on real cases where the AI gets something wrong, and a one-page job aid to use in the middle of a call.</p>
-          <p>Finally, reinforcement, because new habits fade without support. Managers use AI in their own huddles, and champions share what’s working.</p>
-          <p>How would we know it worked? Finishing the course wouldn’t be proof enough. I proposed three signs: seventy percent of agents using AI every week, after-call notes taking two minutes instead of three, and quality holding steady.</p>
-          <p>That still left one problem: finding answers while a customer waits. So I built an assistant called Paige, and then planned how to take this beyond one team.</p>
-          <p>Because “work smarter” isn’t a rollout plan. Helping people feel ready is.</p>
-        </div>
-      </details>
-    </div>
+    
     <div class="try-it is-live" data-reveal>
       <div class="stack gap-8">
         <span class="live-badge"><i></i>Live prototype</span>
@@ -235,6 +209,38 @@
   </div>
 </footer>
 
+<dialog class="vmodal" id="story-modal" aria-labelledby="story-modal-h">
+  <div class="vmodal-head"><h2 id="story-modal-h">From Licences to Habits</h2><button class="btn btn-sm btn-line" type="button" data-close>Close</button></div>
+  <div class="cs-video">
+      <div class="cover cover-video" id="part1-video">
+        <button type="button" class="video-start" aria-label="Play the From Licences to Habits video" hidden></button>
+        <video controls preload="none" playsinline poster="assets/img/brightline-part1-short-poster.jpg" width="1280" height="720" aria-label="From Licences to Habits: a 2-minute video walkthrough, presented by an AI-generated avatar">
+          <source src="assets/video/brightline-part1-short.mp4" type="video/mp4">
+          <track kind="captions" src="assets/video/brightline-part1-short.vtt" srclang="en" label="English">
+        </video>
+      </div>
+      <p class="small muted">Video walkthrough · about 2½ min · presented by an AI-generated avatar of me, in my cloned voice</p>
+      <details class="transcript">
+        <summary>Read the transcript</summary>
+        <div class="transcript-body">
+          <p>“Here’s Copilot. Use it and work smarter.”</p>
+          <p>Imagine that’s all you’re told. You’ve just finished a difficult call, there’s a new tool on your screen, and you’re wondering, “Is this here to replace me?”</p>
+          <p>That’s life at Brightline Support, a fictional contact centre based on my seven years in real ones. I’m Vaibhavi Bhatt, and this is part one of the Brightline story.</p>
+          <p>Leadership had invested in Copilot licences expecting efficiency gains. But with little to show for it after three months, they asked me to teach agents how to use it. Nobody was fighting it. Agents just weren’t using it.</p>
+          <p>Training might help. But first, I needed to know what was holding them back. My research uncovered a few reasons. Agents were worried about losing their jobs to AI. They were also afraid of getting in trouble, because they weren’t sure what customer information was safe to put in Copilot. And no one had shown them how this helps on a real call.</p>
+          <p>A course could fix some of that, but not all of it. So I built an action map, starting with the business goal and working back to what agents need to do, and what’s stopping them. It made one thing clear: this was a change problem as much as a training problem.</p>
+          <p>The map showed me what needed to change. To plan how people would get there, I used ADKAR, which follows how a person actually comes around to something new.</p>
+          <p>First, awareness and desire: “Why are we doing this, and what’s in it for me?” Leaders answer that early and honestly, including the question about jobs.</p>
+          <p>Then knowledge and ability. This is where training comes in: safety rules first, then practice on real cases where the AI gets something wrong, and a one-page job aid to use in the middle of a call.</p>
+          <p>Finally, reinforcement, because new habits fade without support. Managers use AI in their own huddles, and champions share what’s working.</p>
+          <p>How would we know it worked? Finishing the course wouldn’t be proof enough. I proposed three signs: seventy percent of agents using AI every week, after-call notes taking two minutes instead of three, and quality holding steady.</p>
+          <p>That still left one problem: finding answers while a customer waits. So I built an assistant called Paige, and then planned how to take this beyond one team.</p>
+          <p>Because “work smarter” isn’t a rollout plan. Helping people feel ready is.</p>
+        </div>
+      </details>
+    </div>
+</dialog>
+<script src="js/video-modal.js" defer></script>
 <script src="js/main.js" defer></script>
 <script src="js/video-player.js?v=1" defer></script>
 <script src="js/stages.js" defer></script>
